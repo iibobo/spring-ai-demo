@@ -1,1 +1,83 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Spring AI 学习实验室</title><style>body{font:16px system-ui;max-width:880px;margin:48px auto;padding:0 20px;background:#f5f7fb;color:#17243a}h1{font-size:28px}textarea,input,select,button{font:inherit;padding:12px;margin:8px 0;box-sizing:border-box}textarea{width:100%;min-height:100px}button{background:#254bd0;color:white;border:0;border-radius:8px;cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:24px;border-radius:12px;min-height:120px}.hint{color:#58677e}label{display:block}</style><body><p class="hint">SPRING AI · 开发者知识助手</p><h1>第4章 · 观察流式回答</h1><p>逐段接收 token，结束时关闭连接。</p><textarea id="question">请用中文解释 Spring AI 的调用链</textarea><button id="start">开始生成</button> <button id="stop">停止</button><pre id="output" aria-live="polite">等待请求</pre><script>let stream;const out=document.querySelector('#output');document.querySelector('#stop').onclick=()=>{stream?.close();out.textContent+='\n[已停止]'};document.querySelector('#start').onclick=()=>{stream?.close();out.textContent='';stream=new EventSource('/stream?question='+encodeURIComponent(document.querySelector('#question').value));stream.addEventListener('token',e=>out.textContent+=e.data);stream.addEventListener('done',()=>stream.close());stream.addEventListener('failure',e=>{out.textContent+='\n'+e.data;stream.close()});stream.onerror=()=>{out.textContent+='\n连接中断';stream.close()}};</script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spring AI 学习实验室</title>
+<style>body {
+    font: 16px system-ui;
+    max-width: 880px;
+    margin: 48px auto;
+    padding: 0 20px;
+    background: #f5f7fb;
+    color: #17243a
+}
+
+h1 {
+    font-size: 28px
+}
+
+textarea, input, select, button {
+    font: inherit;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px
+}
+
+button {
+    background: #254bd0;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    min-height: 120px
+}
+
+.hint {
+    color: #58677e
+}
+
+label {
+    display: block
+}</style>
+<body><p class="hint">SPRING AI · 开发者知识助手</p>
+<h1>第4章 · 观察流式回答</h1>
+<p>逐段接收 token，结束时关闭连接。</p><textarea id="question">请用中文解释 Spring AI 的调用链</textarea>
+<button id="start">开始生成</button>
+<button id="stop">停止</button>
+<pre id="output" aria-live="polite">等待请求</pre>
+<script>let stream;
+const out = document.querySelector('#output');
+document.querySelector('#stop').onclick = () => {
+    stream?.close();
+    out.textContent += '\n[已停止]'
+};
+document.querySelector('#start').onclick = () => {
+    stream?.close();
+    out.textContent = '';
+    stream = new EventSource('/stream?question=' + encodeURIComponent(document.querySelector('#question').value));
+    stream.addEventListener('token', e => out.textContent += e.data);
+    stream.addEventListener('done', () => stream.close());
+    stream.addEventListener('failure', e => {
+        out.textContent += '\n' + e.data;
+        stream.close()
+    });
+    stream.onerror = () => {
+        out.textContent += '\n连接中断';
+        stream.close()
+    }
+};</script>
+</body>
+</html>
