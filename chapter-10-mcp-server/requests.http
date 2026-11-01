@@ -1,0 +1,3 @@
+@base = http://localhost:8110
+
+# MCP 需先初始化协议会话，请使用第11章 Client 进行验证。

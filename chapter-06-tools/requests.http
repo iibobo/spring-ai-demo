@@ -1,0 +1,10 @@
+@base = http://localhost:8106
+
+### 正常请求
+POST {{base}}/tools/chat
+Content-Type: application/json
+
+{
+  "question": "查询rag课程的内容，再读取demo的演示学习进度"
+}
+

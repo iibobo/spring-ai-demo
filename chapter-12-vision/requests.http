@@ -1,0 +1,12 @@
+@base = http://localhost:8112
+
+### 上传截图（替换文件路径）
+POST {{base}}/vision
+Content-Type: multipart/form-data; boundary=CourseBoundary
+
+--CourseBoundary
+Content-Disposition: form-data; name="image"; filename="error.png"
+Content-Type: image/png
+
+< /absolute/path/error.png
+--CourseBoundary--

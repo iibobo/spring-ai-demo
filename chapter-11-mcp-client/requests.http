@@ -1,0 +1,12 @@
+@base = http://localhost:8111
+
+### 正常请求
+POST {{base}}/mcp/chat
+Content-Type: application/json
+
+{
+  "question": "通过工具查询mcp课程并读取demo进度"
+}
+
+### 查看发现的工具
+GET {{base}}/mcp/tools

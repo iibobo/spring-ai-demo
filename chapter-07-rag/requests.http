@@ -1,0 +1,19 @@
+@base = http://localhost:8107
+
+### 入库（可重复执行）
+POST {{base}}/knowledge/ingest
+
+### 正常请求
+POST {{base}}/knowledge/ask
+Content-Type: application/json
+
+{
+  "question": "ChatMemory能保存完整聊天历史吗"
+}
+
+
+### 导入自己的文本或 Markdown（同 documentId 覆盖）
+POST {{base}}/knowledge/documents
+Content-Type: application/json
+
+{"documentId":"java-notes","text":"# 我的Java学习笔记\n依赖注入由容器负责创建和装配对象。"}

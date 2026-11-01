@@ -1,0 +1,7 @@
+**/target/
+.env
+.idea/
+*.iml
+.DS_Store
+.mvn/apache-maven-*/
+**/__pycache__/

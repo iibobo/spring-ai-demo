@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    ports:
+      - "127.0.0.1:5433:5432"
+    environment:
+      POSTGRES_DB: spring_ai
+      POSTGRES_USER: student
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-student-local}
+    volumes:
+      - course_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U student -d spring_ai"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+volumes:
+  course_pgdata:

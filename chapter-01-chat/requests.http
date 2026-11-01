@@ -1,0 +1,10 @@
+@base = http://localhost:8101
+
+### 正常请求
+POST {{base}}/chat
+Content-Type: application/json
+
+{
+  "question": "用 Java 开发者熟悉的方式解释 ChatClient"
+}
+

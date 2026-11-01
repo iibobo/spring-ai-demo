@@ -1,0 +1,21 @@
+@base = http://localhost:8113
+
+### 正常请求
+POST {{base}}/agent
+Content-Type: application/json
+
+{
+  "question": "查询rag课程，为demo生成下一步学习建议，标明资料来源"
+}
+
+### 固定工作流
+POST {{base}}/workflow
+Content-Type: application/json
+
+{"question":"为我生成RAG学习报告"}
+
+### 自主决策
+POST {{base}}/agent
+Content-Type: application/json
+
+{"question":"查询rag课程并读取demo进度，给出建议"}

@@ -1,0 +1,10 @@
+@base = http://localhost:8103
+
+### 正常请求
+POST {{base}}/plan
+Content-Type: application/json
+
+{
+  "question": "用3个步骤学习 Spring AI"
+}
+

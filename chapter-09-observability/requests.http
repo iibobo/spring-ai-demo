@@ -1,0 +1,18 @@
+@base = http://localhost:8109
+
+### 正常请求
+POST {{base}}/chat
+Content-Type: application/json
+
+{
+  "question": "一句话解释Embedding"
+}
+
+### 健康
+GET {{base}}/actuator/health
+
+### 指标
+GET {{base}}/actuator/metrics
+
+### Prometheus
+GET {{base}}/actuator/prometheus

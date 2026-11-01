@@ -1,0 +1,25 @@
+@base = http://localhost:8105
+
+### 正常请求
+POST {{base}}/conversations/demo/chat
+Content-Type: application/json
+
+{
+  "question": "记住我叫小林，我正在学习Java"
+}
+
+### 同一会话追问
+POST {{base}}/conversations/demo/chat
+Content-Type: application/json
+
+{"question":"我刚才告诉过你什么？"}
+
+### 另一个会话
+POST {{base}}/conversations/another/chat
+Content-Type: application/json
+
+{"question":"我叫什么名字？"}
+
+### 清空记忆
+DELETE {{base}}/conversations/demo
+

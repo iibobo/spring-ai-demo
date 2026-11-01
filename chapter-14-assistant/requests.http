@@ -1,0 +1,61 @@
+@base = http://localhost:8114
+
+### 入库（可重复执行）
+POST {{base}}/knowledge/ingest
+
+### 正常请求
+POST {{base}}/conversations/demo/chat
+Content-Type: application/json
+
+{
+  "question": "帮我查询rag课程并说明怎么开始"
+}
+
+### 同一会话追问
+POST {{base}}/conversations/demo/chat
+Content-Type: application/json
+
+{"question":"我刚才告诉过你什么？"}
+
+### 另一个会话
+POST {{base}}/conversations/another/chat
+Content-Type: application/json
+
+{"question":"我叫什么名字？"}
+
+### 清空记忆
+DELETE {{base}}/conversations/demo
+
+### 固定工作流
+POST {{base}}/workflow
+Content-Type: application/json
+
+{"question":"为我生成RAG学习报告"}
+
+### 自主决策
+POST {{base}}/agent
+Content-Type: application/json
+
+{"question":"查询rag课程并读取demo进度，给出建议"}
+
+### 知识问答
+POST {{base}}/knowledge/ask
+Content-Type: application/json
+
+{"question":"什么是RAG？"}
+
+### 流式
+GET {{base}}/stream?question=解释SpringAI
+Accept: text/event-stream
+
+### 健康检查
+GET {{base}}/actuator/health
+
+### MCP（需 mcp profile）
+GET {{base}}/mcp/tools
+
+### 导入自己的文本或 Markdown（同 documentId 覆盖）
+POST {{base}}/knowledge/documents
+Content-Type: application/json
+
+{"documentId":"java-notes","text":"# 我的Java学习笔记\n依赖注入由容器负责创建和装配对象。"}

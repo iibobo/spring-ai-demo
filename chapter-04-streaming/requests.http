@@ -1,0 +1,6 @@
+@base = http://localhost:8104
+
+### 流式响应
+GET {{base}}/stream?question=解释SpringAI
+Accept: text/event-stream
+

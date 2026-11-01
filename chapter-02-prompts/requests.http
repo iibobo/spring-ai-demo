@@ -1,0 +1,11 @@
+@base = http://localhost:8102
+
+### 正常请求
+POST {{base}}/explain
+Content-Type: application/json
+
+{
+  "topic": "依赖注入",
+  "level": 2
+}
+
