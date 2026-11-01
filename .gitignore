@@ -5,3 +5,4 @@
 .DS_Store
 .mvn/apache-maven-*/
 **/__pycache__/
+logs/

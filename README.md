@@ -68,4 +68,4 @@ python3 scripts/evaluate.py --base http://localhost:8107
 
 离线冒烟验证协议及应用行为，不能代表智谱真实模型效果。真实模型和数据库验证状态见 [验证记录](docs/verification.md)。
 
-阅读 [环境准备](docs/setup.md)、[学习安排](docs/learning-plan.md) 和 [官方资料与版本](docs/references.md)。
+阅读 [环境准备](docs/setup.md)、[学习安排](docs/learning-plan.md)、[全局日志](docs/logging.md) 和 [官方资料与版本](docs/references.md)。
