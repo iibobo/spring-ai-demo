@@ -4,7 +4,7 @@
 2. `MAVEN_CMD=/绝对路径/bin/mvn ./scripts/run.sh chapter-01-chat` 可显式指定 Maven。
 3. 在智谱开放平台确认通用 API 有余额、目标模型可用，复制 `.env.example` 为 `.env`，只在本地填写密钥。
 4. 默认 base URL 是完整 API 根地址 `https://open.bigmodel.cn/api/paas/v4`；2.0 客户端会追加 `/chat/completions` 或 `/embeddings`，不要额外添加 `/v1`。
-5. 默认聊天模型 glm-5.3；若账户未开放，修改 ZHIPU_CHAT_MODEL。视觉与 Embedding 使用各自模型配置。
+5. 默认聊天模型 glm-5.3-flash；若账户未开放，修改 ZHIPU_CHAT_MODEL。视觉与 Embedding 使用各自模型配置。
 6. RAG 前运行 Docker Compose，等待数据库 healthy，再入库。初次入库和提问都会调用云端 Embedding。
 
 ## 为什么没有完整前端工程

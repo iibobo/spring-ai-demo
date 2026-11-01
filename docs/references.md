@@ -10,7 +10,7 @@
 - [pgvector](https://docs.spring.io/spring-ai/reference/api/vectordbs/pgvector.html)
 - [MCP Server](https://docs.spring.io/spring-ai/reference/api/mcp/mcp-server-boot-starter-docs.html)
 - [MCP Client](https://docs.spring.io/spring-ai/reference/api/mcp/mcp-client-boot-starter-docs.html)
-- [智谱 OpenAI 兼容接口](https://docs.bigmodel.cn/cn/guide/develop/openai/introduction)：示例包含 glm-5.3 与通用接口地址；账户实际权限以控制台为准。
+- [智谱 OpenAI 兼容接口](https://docs.bigmodel.cn/cn/guide/develop/openai/introduction)：示例包含 glm-5.3-flash 与通用接口地址；账户实际权限以控制台为准。
 - [Embedding-3](https://docs.bigmodel.cn/cn/guide/models/embedding/embedding-3)
 - [Coding Plan 使用须知](https://docs.bigmodel.cn/cn/coding-plan/usage-notes)
 
