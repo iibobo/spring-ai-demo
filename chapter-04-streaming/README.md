@@ -22,7 +22,9 @@
 2. 阅读 `src/main/resources/application.properties`，与共享的 `course-defaults.properties` 对照。
 3. 从 `src/main/java/dev/learning/chapter/LessonController.java` 的 HTTP 入口开始，跟踪到 Spring AI 调用。
 
-stream().content() 返回 Flux；MVC 可将 Flux 编码为 SSE，无须把所有 Controller 改成 WebFlux。token、done、failure 是页面需要处理的三类事件。
+stream().chatResponse() 返回 Flux；MVC 可将 Flux 编码为 SSE，无须把所有 Controller 改成 WebFlux。status、token、done、failure 分别表示连接/思考进度、正文片段、完成和失败。
+
+推理模型可能先输出 reasoningContent，再输出正文。仅使用 stream().content() 会忽略思考阶段；本章使用 chatResponse() 识别这一阶段，只发送状态提示，不展示思考原文。模型调用总超时为 180 秒，MVC 异步超时为 190 秒。状态提示不会缩短模型实际生成耗时。
 
 ## 运行与观察
 
@@ -50,3 +52,7 @@ curl -N 逐段收到 token，最后收到 done；关闭页面可取消订阅。
 - 429：检查限额，降低调用频率；不要无限重试。
 - 502：检查上游与配套服务。示例有意不向调用方泄露上游原始错误。
 - 本章只用于本机单人学习。身份认证、完整历史审计和租户隔离不在此示例实现范围内。
+
+## 流式回归验证
+
+构建后运行 `python3 scripts/check_streaming.py`（在仓库根目录）。脚本使用本地模拟 OpenAI SSE 服务和真实应用，验证先思考后正文时及时显示进度、正文在结束前到达、最后收到 done，不调用付费模型。

@@ -57,25 +57,32 @@ label {
 <p>逐段接收 token，结束时关闭连接。</p><textarea id="question">请用中文解释 Spring AI 的调用链</textarea>
 <button id="start">开始生成</button>
 <button id="stop">停止</button>
+<p id="status" role="status">等待请求</p>
 <pre id="output" aria-live="polite">等待请求</pre>
 <script>let stream;
 const out = document.querySelector('#output');
+const status = document.querySelector('#status');
 document.querySelector('#stop').onclick = () => {
     stream?.close();
-    out.textContent += '\n[已停止]'
+    status.textContent = '已停止'
 };
 document.querySelector('#start').onclick = () => {
     stream?.close();
     out.textContent = '';
+    status.textContent = '正在连接…';
     stream = new EventSource('/stream?question=' + encodeURIComponent(document.querySelector('#question').value));
-    stream.addEventListener('token', e => out.textContent += e.data);
-    stream.addEventListener('done', () => stream.close());
+    stream.addEventListener('status', e => status.textContent = e.data);
+    stream.addEventListener('token', e => {
+        status.textContent = '正在生成…';
+        out.textContent += e.data;
+    });
+    stream.addEventListener('done', () => { status.textContent = '生成完成'; stream.close(); });
     stream.addEventListener('failure', e => {
-        out.textContent += '\n' + e.data;
+        status.textContent = e.data;
         stream.close()
     });
     stream.onerror = () => {
-        out.textContent += '\n连接中断';
+        status.textContent = '连接中断，请重试';
         stream.close()
     }
 };</script>
