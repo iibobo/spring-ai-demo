@@ -1,6 +1,7 @@
 package dev.learning.chapter;
 
 import dev.learning.common.Question;
+import dev.learning.common.SearchInput;
 import jakarta.validation.Valid;
 import java.util.*;
 import org.springframework.ai.chat.client.ChatClient;
@@ -87,10 +88,11 @@ class KnowledgeController {
   }
 
   @PostMapping("/knowledge/ask")
-  Answer ask(@Valid @RequestBody Question q) {
+  Answer ask(@Valid @RequestBody SearchInput q) {
     List<Document> hits =
         store.similaritySearch(
-            SearchRequest.builder().query(q.question()).topK(3).similarityThreshold(0.3).build());
+              SearchRequest.builder().query(q.question()).topK(q.topK()).similarityThreshold(0.3).build());
+//            SearchRequest.builder().query(q.question()).topK(3).similarityThreshold(0.3).build());
     if (hits == null || hits.isEmpty()) return new Answer("资料不足，无法回答。", List.of());
     var sources =
         hits.stream()

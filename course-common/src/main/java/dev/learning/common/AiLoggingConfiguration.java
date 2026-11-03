@@ -6,6 +6,7 @@ import okhttp3.Interceptor;
 import okhttp3.Request;
 import okhttp3.RequestBody;
 import okhttp3.Response;
+import okhttp3.ResponseBody;
 import okio.Buffer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -53,7 +54,11 @@ public class AiLoggingConfiguration {
       try {
         Response response = chain.proceed(request);
         log.debug("LLM HTTP response: status={}, elapsedMs={}", response.code(), elapsedMs(start));
-        // 不读取响应体，避免提前消费 SSE。响应内容由 SimpleLoggerAdvisor 记录。
+        // 2xx 响应体不读取，避免提前消费 SSE，内容由 SimpleLoggerAdvisor 记录。
+        // 非 2xx 用 peekBody 复制预读内容排障（如余额不足 1113），不影响原流的读取与关闭。
+        if (!response.isSuccessful()) {
+          logErrorBody(response);
+        }
         return response;
       } catch (IOException error) {
         log.debug("LLM HTTP failure: type={}, elapsedMs={}", error.getClass().getSimpleName(), elapsedMs(start));
@@ -82,6 +87,23 @@ public class AiLoggingConfiguration {
       } catch (IOException error) {
         // 记录失败不能阻止原请求正常发送。
         log.debug("LLM request body unavailable: {}", error.getClass().getSimpleName());
+      }
+    }
+
+    private void logErrorBody(Response response) {
+      if (response.header("Content-Type") != null && response.header("Content-Type").contains("event-stream")) {
+        // 错误响应理论上不会是流；一旦出现则 peekBody 可能阻塞等待 64KB，跳过记录。
+        log.debug("LLM error body skipped: event-stream");
+        return;
+      }
+      try (ResponseBody peeked = response.peekBody(MAX_BODY_BYTES)) {
+        long size = peeked.contentLength();
+        String json = peeked.string();
+        log.debug("LLM error body ({} bytes):\n{}{}", size, json,
+            size >= MAX_BODY_BYTES ? "\n[truncated after 65536 bytes]" : "");
+      } catch (IOException error) {
+        // 记录失败不能阻止原响应正常返回。
+        log.debug("LLM error body unavailable: {}", error.getClass().getSimpleName());
       }
     }
 
