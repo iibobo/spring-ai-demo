@@ -6,3 +6,4 @@
 .mvn/apache-maven-*/
 **/__pycache__/
 logs/
+.agents/

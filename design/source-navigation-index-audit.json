@@ -1,0 +1,1365 @@
+{
+  "verification": "IDEA external symbol index lookup; not an actual-open audit",
+  "results": [
+    {
+      "name": "ChatClient",
+      "className": "org.springframework.ai.chat.client.ChatClient",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/ChatClient.java",
+          "startLine": 49,
+          "startColumn": 1,
+          "endLine": 595,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/ChatClientAttributes.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 55,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-chat-client/2.0.2/spring-ai-autoconfigure-model-chat-client-2.0.2-sources.jar!/org/springframework/ai/model/chat/client/autoconfigure/ChatClientAutoConfiguration.java",
+          "startLine": 52,
+          "startColumn": 1,
+          "endLine": 184,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-chat-client/2.0.2/spring-ai-autoconfigure-model-chat-client-2.0.2-sources.jar!/org/springframework/ai/model/chat/client/autoconfigure/ChatClientBuilderConfigurer.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 76,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/ChatClientBuilderCustomizer.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 38,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "DefaultChatClient",
+      "className": "org.springframework.ai.chat.client.DefaultChatClient",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/DefaultChatClient.java",
+          "startLine": 74,
+          "startColumn": 1,
+          "endLine": 1252,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/DefaultChatClientBuilder.java",
+          "startLine": 47,
+          "startColumn": 1,
+          "endLine": 248,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/observation/DefaultChatClientObservationConvention.java",
+          "startLine": 32,
+          "startColumn": 1,
+          "endLine": 142,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/DefaultChatClient.java",
+          "startLine": 761,
+          "startColumn": 2,
+          "endLine": 1250,
+          "endColumn": 3
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/DefaultChatClientUtils.java",
+          "startLine": 36,
+          "startColumn": 1,
+          "endLine": 139,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ChatClientRequestSpec",
+      "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/ChatClient.java",
+          "startLine": 386,
+          "startColumn": 2,
+          "endLine": 494,
+          "endColumn": 3
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/DefaultChatClient.java",
+          "startLine": 761,
+          "startColumn": 2,
+          "endLine": 1250,
+          "endColumn": 3
+        }
+      ]
+    },
+    {
+      "name": "CallResponseSpec",
+      "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/ChatClient.java",
+          "startLine": 236,
+          "startColumn": 2,
+          "endLine": 374,
+          "endColumn": 3
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/DefaultChatClient.java",
+          "startLine": 431,
+          "startColumn": 2,
+          "endLine": 674,
+          "endColumn": 3
+        }
+      ]
+    },
+    {
+      "name": "StreamResponseSpec",
+      "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/ChatClient.java",
+          "startLine": 376,
+          "startColumn": 2,
+          "endLine": 384,
+          "endColumn": 3
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/DefaultChatClient.java",
+          "startLine": 676,
+          "startColumn": 2,
+          "endLine": 759,
+          "endColumn": 3
+        }
+      ]
+    },
+    {
+      "name": "Model",
+      "className": "org.springframework.ai.model.Model",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/Model.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 40,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/ModelDescription.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 50,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/observation/ModelObservationContext.java",
+          "startLine": 25,
+          "startColumn": 1,
+          "endLine": 66,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/ModelOptions.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 31,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/ModelOptionsUtils.java",
+          "startLine": 23,
+          "startColumn": 1,
+          "endLine": 42,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "StreamingModel",
+      "className": "org.springframework.ai.model.StreamingModel",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/StreamingModel.java",
+          "startLine": 21,
+          "startColumn": 1,
+          "endLine": 43,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/StreamingChatModel.java",
+          "startLine": 29,
+          "startColumn": 1,
+          "endLine": 51,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "StreamingChatModel",
+      "className": "org.springframework.ai.chat.model.StreamingChatModel",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/StreamingChatModel.java",
+          "startLine": 29,
+          "startColumn": 1,
+          "endLine": 51,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ChatModel",
+      "className": "org.springframework.ai.chat.model.ChatModel",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/ChatModel.java",
+          "startLine": 30,
+          "startColumn": 1,
+          "endLine": 68,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/StreamingChatModel.java",
+          "startLine": 29,
+          "startColumn": 1,
+          "endLine": 51,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/observation/ChatModelObservationDocumentation.java",
+          "startLine": 34,
+          "startColumn": 2,
+          "endLine": 50,
+          "endColumn": 3
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/ChatModelCallAdvisor.java",
+          "startLine": 45,
+          "startColumn": 2,
+          "endLine": 45,
+          "endColumn": 36
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/ChatModelStreamAdvisor.java",
+          "startLine": 41,
+          "startColumn": 2,
+          "endLine": 41,
+          "endColumn": 36
+        }
+      ]
+    },
+    {
+      "name": "OpenAiChatModel",
+      "className": "org.springframework.ai.openai.OpenAiChatModel",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-openai/2.0.2/spring-ai-openai-2.0.2-sources.jar!/org/springframework/ai/openai/OpenAiChatModel.java",
+          "startLine": 121,
+          "startColumn": 1,
+          "endLine": 1700,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-openai/2.0.2/spring-ai-autoconfigure-model-openai-2.0.2-sources.jar!/org/springframework/ai/model/openai/autoconfigure/OpenAiChatAutoConfiguration.java",
+          "startLine": 60,
+          "startColumn": 2,
+          "endLine": 93,
+          "endColumn": 3
+        }
+      ]
+    },
+    {
+      "name": "OllamaChatModel",
+      "className": "org.springframework.ai.ollama.OllamaChatModel",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-ollama/2.0.2/spring-ai-ollama-2.0.2-sources.jar!/org/springframework/ai/ollama/OllamaChatModel.java",
+          "startLine": 67,
+          "startColumn": 1,
+          "endLine": 576,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "AnthropicChatModel",
+      "className": "org.springframework.ai.anthropic.AnthropicChatModel",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-anthropic/2.0.2/spring-ai-anthropic-2.0.2-sources.jar!/org/springframework/ai/anthropic/AnthropicChatModel.java",
+          "startLine": 119,
+          "startColumn": 1,
+          "endLine": 2077,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "Prompt",
+      "className": "org.springframework.ai.chat.prompt.Prompt",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/Prompt.java",
+          "startLine": 37,
+          "startColumn": 1,
+          "endLine": 333,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/metadata/PromptMetadata.java",
+          "startLine": 85,
+          "startColumn": 2,
+          "endLine": 135,
+          "endColumn": 3
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/PromptTemplate.java",
+          "startLine": 42,
+          "startColumn": 1,
+          "endLine": 275,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/PromptTemplateActions.java",
+          "startLine": 21,
+          "startColumn": 1,
+          "endLine": 31,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/PromptTemplateChatActions.java",
+          "startLine": 24,
+          "startColumn": 1,
+          "endLine": 30,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ChatOptions",
+      "className": "org.springframework.ai.chat.prompt.ChatOptions",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/ChatOptions.java",
+          "startLine": 25,
+          "startColumn": 1,
+          "endLine": 173,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/DefaultChatOptions.java",
+          "startLine": 24,
+          "startColumn": 1,
+          "endLine": 134,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/DefaultChatOptionsBuilder.java",
+          "startLine": 24,
+          "startColumn": 1,
+          "endLine": 161,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/Prompt.java",
+          "startLine": 51,
+          "startColumn": 2,
+          "endLine": 51,
+          "endColumn": 50
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/prompt/Prompt.java",
+          "startLine": 321,
+          "startColumn": 3,
+          "endLine": 324,
+          "endColumn": 4
+        }
+      ]
+    },
+    {
+      "name": "Message",
+      "className": "org.springframework.ai.chat.messages.Message",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/Message.java",
+          "startLine": 21,
+          "startColumn": 1,
+          "endLine": 37,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/MessageType.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 64,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/MessageUtils.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 52,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/AbstractMessage.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 119,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/AssistantMessage.java",
+          "startLine": 30,
+          "startColumn": 1,
+          "endLine": 159,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "AbstractMessage",
+      "className": "org.springframework.ai.chat.messages.AbstractMessage",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/AbstractMessage.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 119,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "SystemMessage",
+      "className": "org.springframework.ai.chat.messages.SystemMessage",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/SystemMessage.java",
+          "startLine": 28,
+          "startColumn": 1,
+          "endLine": 126,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "UserMessage",
+      "className": "org.springframework.ai.chat.messages.UserMessage",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/UserMessage.java",
+          "startLine": 34,
+          "startColumn": 1,
+          "endLine": 132,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "AssistantMessage",
+      "className": "org.springframework.ai.chat.messages.AssistantMessage",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/AssistantMessage.java",
+          "startLine": 30,
+          "startColumn": 1,
+          "endLine": 159,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ToolResponseMessage",
+      "className": "org.springframework.ai.chat.messages.ToolResponseMessage",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/messages/ToolResponseMessage.java",
+          "startLine": 25,
+          "startColumn": 1,
+          "endLine": 104,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ChatResponse",
+      "className": "org.springframework.ai.chat.model.ChatResponse",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/ChatResponse.java",
+          "startLine": 31,
+          "startColumn": 1,
+          "endLine": 201,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/ChatResponse.java",
+          "startLine": 43,
+          "startColumn": 2,
+          "endLine": 43,
+          "endColumn": 58
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/ChatResponse.java",
+          "startLine": 159,
+          "startColumn": 3,
+          "endLine": 159,
+          "endColumn": 68
+        }
+      ]
+    },
+    {
+      "name": "Generation",
+      "className": "org.springframework.ai.chat.model.Generation",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/Generation.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 79,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/ChatResponse.java",
+          "startLine": 45,
+          "startColumn": 2,
+          "endLine": 48,
+          "endColumn": 45
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/ChatResponse.java",
+          "startLine": 188,
+          "startColumn": 3,
+          "endLine": 192,
+          "endColumn": 4
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/ChatResponse.java",
+          "startLine": 157,
+          "startColumn": 3,
+          "endLine": 157,
+          "endColumn": 50
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/model/Generation.java",
+          "startLine": 34,
+          "startColumn": 2,
+          "endLine": 34,
+          "endColumn": 56
+        }
+      ]
+    },
+    {
+      "name": "Advisor",
+      "className": "org.springframework.ai.chat.client.advisor.api.Advisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/Advisor.java",
+          "startLine": 21,
+          "startColumn": 1,
+          "endLine": 47,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/AdvisorChain.java",
+          "startLine": 21,
+          "startColumn": 1,
+          "endLine": 34,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/BaseAdvisor.java",
+          "startLine": 29,
+          "startColumn": 1,
+          "endLine": 98,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/BaseChatMemoryAdvisor.java",
+          "startLine": 26,
+          "startColumn": 1,
+          "endLine": 45,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisor.java",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 34,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "CallAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisor.java",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 34,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisorChain.java",
+          "startLine": 24,
+          "startColumn": 1,
+          "endLine": 56,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisorChain.java",
+          "startLine": 41,
+          "startColumn": 2,
+          "endLine": 45,
+          "endColumn": 38
+        }
+      ]
+    },
+    {
+      "name": "StreamAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/StreamAdvisor.java",
+          "startLine": 24,
+          "startColumn": 1,
+          "endLine": 36,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/StreamAdvisorChain.java",
+          "startLine": 26,
+          "startColumn": 1,
+          "endLine": 59,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/StreamAdvisorChain.java",
+          "startLine": 43,
+          "startColumn": 2,
+          "endLine": 47,
+          "endColumn": 42
+        }
+      ]
+    },
+    {
+      "name": "BaseAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/BaseAdvisor.java",
+          "startLine": 29,
+          "startColumn": 1,
+          "endLine": 98,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/BaseAdvisorChain.java",
+          "startLine": 25,
+          "startColumn": 1,
+          "endLine": 88,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/BaseChatMemoryAdvisor.java",
+          "startLine": 26,
+          "startColumn": 1,
+          "endLine": 45,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "BaseChatMemoryAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.api.BaseChatMemoryAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/BaseChatMemoryAdvisor.java",
+          "startLine": 26,
+          "startColumn": 1,
+          "endLine": 45,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "MessageChatMemoryAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/MessageChatMemoryAdvisor.java",
+          "startLine": 39,
+          "startColumn": 1,
+          "endLine": 207,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "QuestionAnswerAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.java",
+          "startLine": 44,
+          "startColumn": 1,
+          "endLine": 222,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ToolCallingAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/ToolCallingAdvisor.java",
+          "startLine": 47,
+          "startColumn": 1,
+          "endLine": 645,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/AdvisorParams.java",
+          "startLine": 59,
+          "startColumn": 2,
+          "endLine": 77,
+          "endColumn": 3
+        }
+      ]
+    },
+    {
+      "name": "ChatModelCallAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/ChatModelCallAdvisor.java",
+          "startLine": 36,
+          "startColumn": 1,
+          "endLine": 136,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ChatModelStreamAdvisor",
+      "className": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/ChatModelStreamAdvisor.java",
+          "startLine": 33,
+          "startColumn": 1,
+          "endLine": 94,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "CallAdvisorChain",
+      "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisorChain.java",
+          "startLine": 24,
+          "startColumn": 1,
+          "endLine": 56,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "StreamAdvisorChain",
+      "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/api/StreamAdvisorChain.java",
+          "startLine": 26,
+          "startColumn": 1,
+          "endLine": 59,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ChatMemory",
+      "className": "org.springframework.ai.chat.memory.ChatMemory",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/memory/ChatMemory.java",
+          "startLine": 24,
+          "startColumn": 1,
+          "endLine": 62,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-chat-memory/2.0.2/spring-ai-autoconfigure-model-chat-memory-2.0.2-sources.jar!/org/springframework/ai/model/chat/memory/autoconfigure/ChatMemoryAutoConfiguration.java",
+          "startLine": 28,
+          "startColumn": 1,
+          "endLine": 50,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/memory/ChatMemoryRepository.java",
+          "startLine": 23,
+          "startColumn": 1,
+          "endLine": 43,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/memory/MessageWindowChatMemory.java",
+          "startLine": 29,
+          "startColumn": 1,
+          "endLine": 161,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model-chat-memory-repository-jdbc/2.0.2/spring-ai-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/chat/memory/repository/jdbc/HsqldbChatMemoryRepositoryDialect.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 24,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "MessageWindowChatMemory",
+      "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/memory/MessageWindowChatMemory.java",
+          "startLine": 29,
+          "startColumn": 1,
+          "endLine": 161,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ChatMemoryRepository",
+      "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/memory/ChatMemoryRepository.java",
+          "startLine": 23,
+          "startColumn": 1,
+          "endLine": 43,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/memory/InMemoryChatMemoryRepository.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 63,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model-chat-memory-repository-jdbc/2.0.2/spring-ai-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/chat/memory/repository/jdbc/JdbcChatMemoryRepository.java",
+          "startLine": 49,
+          "startColumn": 1,
+          "endLine": 278,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model-chat-memory-repository-jdbc/2.0.2/spring-ai-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/chat/memory/repository/jdbc/HsqldbChatMemoryRepositoryDialect.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 24,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-chat-memory-repository-jdbc/2.0.2/spring-ai-autoconfigure-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/model/chat/memory/repository/jdbc/autoconfigure/JdbcChatMemoryRepositoryAutoConfiguration.java",
+          "startLine": 33,
+          "startColumn": 1,
+          "endLine": 69,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "InMemoryChatMemoryRepository",
+      "className": "org.springframework.ai.chat.memory.InMemoryChatMemoryRepository",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/chat/memory/InMemoryChatMemoryRepository.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 63,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "JdbcChatMemoryRepository",
+      "className": "org.springframework.ai.chat.memory.repository.jdbc.JdbcChatMemoryRepository",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model-chat-memory-repository-jdbc/2.0.2/spring-ai-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/chat/memory/repository/jdbc/JdbcChatMemoryRepository.java",
+          "startLine": 49,
+          "startColumn": 1,
+          "endLine": 278,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-chat-memory-repository-jdbc/2.0.2/spring-ai-autoconfigure-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/model/chat/memory/repository/jdbc/autoconfigure/JdbcChatMemoryRepositoryAutoConfiguration.java",
+          "startLine": 33,
+          "startColumn": 1,
+          "endLine": 69,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model-chat-memory-repository-jdbc/2.0.2/spring-ai-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/chat/memory/repository/jdbc/JdbcChatMemoryRepositoryDialect.java",
+          "startLine": 28,
+          "startColumn": 1,
+          "endLine": 92,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-chat-memory-repository-jdbc/2.0.2/spring-ai-autoconfigure-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/model/chat/memory/repository/jdbc/autoconfigure/JdbcChatMemoryRepositoryProperties.java",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 40,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model-chat-memory-repository-jdbc/2.0.2/spring-ai-model-chat-memory-repository-jdbc-2.0.2-sources.jar!/org/springframework/ai/chat/memory/repository/jdbc/aot/hint/JdbcChatMemoryRepositoryRuntimeHints.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 42,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ToolCallingManager",
+      "className": "org.springframework.ai.model.tool.ToolCallingManager",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/tool/ToolCallingManager.java",
+          "startLine": 25,
+          "startColumn": 1,
+          "endLine": 50,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/tool/DefaultToolCallingManager.java",
+          "startLine": 57,
+          "startColumn": 1,
+          "endLine": 507,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-tool/2.0.2/spring-ai-autoconfigure-model-tool-2.0.2-sources.jar!/org/springframework/ai/model/tool/autoconfigure/ToolCallingAutoConfiguration.java",
+          "startLine": 135,
+          "startColumn": 2,
+          "endLine": 187,
+          "endColumn": 3
+        }
+      ]
+    },
+    {
+      "name": "DefaultToolCallingManager",
+      "className": "org.springframework.ai.model.tool.DefaultToolCallingManager",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/model/tool/DefaultToolCallingManager.java",
+          "startLine": 57,
+          "startColumn": 1,
+          "endLine": 507,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ToolCallback",
+      "className": "org.springframework.ai.tool.ToolCallback",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/tool/ToolCallback.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 70,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-mcp-server-common/2.0.2/spring-ai-autoconfigure-mcp-server-common-2.0.2-sources.jar!/org/springframework/ai/mcp/server/common/autoconfigure/ToolCallbackConverterAutoConfiguration.java",
+          "startLine": 127,
+          "startColumn": 3,
+          "endLine": 131,
+          "endColumn": 4
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-mcp-server-common/2.0.2/spring-ai-autoconfigure-mcp-server-common-2.0.2-sources.jar!/org/springframework/ai/mcp/server/common/autoconfigure/StatelessToolCallbackConverterAutoConfiguration.java",
+          "startLine": 121,
+          "startColumn": 3,
+          "endLine": 125,
+          "endColumn": 4
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-mcp-server-common/2.0.2/spring-ai-autoconfigure-mcp-server-common-2.0.2-sources.jar!/org/springframework/ai/mcp/server/common/autoconfigure/ToolCallbackConverterAutoConfiguration.java",
+          "startLine": 115,
+          "startColumn": 2,
+          "endLine": 133,
+          "endColumn": 3
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-mcp-server-common/2.0.2/spring-ai-autoconfigure-mcp-server-common-2.0.2-sources.jar!/org/springframework/ai/mcp/server/common/autoconfigure/StatelessToolCallbackConverterAutoConfiguration.java",
+          "startLine": 109,
+          "startColumn": 2,
+          "endLine": 127,
+          "endColumn": 3
+        }
+      ]
+    },
+    {
+      "name": "MethodToolCallback",
+      "className": "org.springframework.ai.tool.method.MethodToolCallback",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/tool/method/MethodToolCallback.java",
+          "startLine": 44,
+          "startColumn": 1,
+          "endLine": 265,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/tool/method/MethodToolCallbackProvider.java",
+          "startLine": 45,
+          "startColumn": 1,
+          "endLine": 162,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "FunctionToolCallback",
+      "className": "org.springframework.ai.tool.function.FunctionToolCallback",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/tool/function/FunctionToolCallback.java",
+          "startLine": 44,
+          "startColumn": 1,
+          "endLine": 243,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "SyncMcpToolCallback",
+      "className": "org.springframework.ai.mcp.SyncMcpToolCallback",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-mcp/2.0.2/spring-ai-mcp-2.0.2-sources.jar!/org/springframework/ai/mcp/SyncMcpToolCallback.java",
+          "startLine": 38,
+          "startColumn": 1,
+          "endLine": 244,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-mcp/2.0.2/spring-ai-mcp-2.0.2-sources.jar!/org/springframework/ai/mcp/SyncMcpToolCallbackProvider.java",
+          "startLine": 33,
+          "startColumn": 1,
+          "endLine": 308,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-mcp-annotations/2.0.2/spring-ai-mcp-annotations-2.0.2-sources.jar!/org/springframework/ai/mcp/annotation/method/tool/SyncMcpToolMethodCallback.java",
+          "startLine": 32,
+          "startColumn": 1,
+          "endLine": 119,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-mcp-annotations/2.0.2/spring-ai-mcp-annotations-2.0.2-sources.jar!/org/springframework/ai/mcp/annotation/method/tool/SyncStatelessMcpToolMethodCallback.java",
+          "startLine": 30,
+          "startColumn": 1,
+          "endLine": 110,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-mcp-annotations/2.0.2/spring-ai-mcp-annotations-2.0.2-sources.jar!/org/springframework/ai/mcp/annotation/method/changed/tool/SyncMcpToolListChangedMethodCallback.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 116,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "ToolDefinition",
+      "className": "org.springframework.ai.tool.definition.ToolDefinition",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/tool/definition/ToolDefinition.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 49,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/tool/definition/DefaultToolDefinition.java",
+          "startLine": 25,
+          "startColumn": 1,
+          "endLine": 81,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "DocumentWriter",
+      "className": "org.springframework.ai.document.DocumentWriter",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2-sources.jar!/org/springframework/ai/document/DocumentWriter.java",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 33,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "VectorStoreRetriever",
+      "className": "org.springframework.ai.vectorstore.VectorStoreRetriever",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/VectorStoreRetriever.java",
+          "startLine": 23,
+          "startColumn": 1,
+          "endLine": 58,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "VectorStore",
+      "className": "org.springframework.ai.vectorstore.VectorStore",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/VectorStore.java",
+          "startLine": 32,
+          "startColumn": 1,
+          "endLine": 144,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/vectorstore/VectorStoreChatMemoryAdvisor.java",
+          "startLine": 52,
+          "startColumn": 1,
+          "endLine": 309,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-vector-store-observation/2.0.2/spring-ai-autoconfigure-vector-store-observation-2.0.2-sources.jar!/org/springframework/ai/vectorstore/observation/autoconfigure/VectorStoreObservationAutoConfiguration.java",
+          "startLine": 37,
+          "startColumn": 1,
+          "endLine": 91,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/observation/VectorStoreObservationContext.java",
+          "startLine": 28,
+          "startColumn": 1,
+          "endLine": 215,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/observation/VectorStoreObservationConvention.java",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 36,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "AbstractObservationVectorStore",
+      "className": "org.springframework.ai.vectorstore.observation.AbstractObservationVectorStore",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/observation/AbstractObservationVectorStore.java",
+          "startLine": 32,
+          "startColumn": 1,
+          "endLine": 183,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "PgVectorStore",
+      "className": "org.springframework.ai.vectorstore.pgvector.PgVectorStore",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-pgvector-store/2.0.2/spring-ai-pgvector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/pgvector/PgVectorStore.java",
+          "startLine": 57,
+          "startColumn": 1,
+          "endLine": 743,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-vector-store-pgvector/2.0.2/spring-ai-autoconfigure-vector-store-pgvector-2.0.2-sources.jar!/org/springframework/ai/vectorstore/pgvector/autoconfigure/PgVectorStoreAutoConfiguration.java",
+          "startLine": 38,
+          "startColumn": 1,
+          "endLine": 85,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-pgvector-store/2.0.2/spring-ai-pgvector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/pgvector/PgVectorStore.java",
+          "startLine": 657,
+          "startColumn": 2,
+          "endLine": 741,
+          "endColumn": 3
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-vector-store-pgvector/2.0.2/spring-ai-autoconfigure-vector-store-pgvector-2.0.2-sources.jar!/org/springframework/ai/vectorstore/pgvector/autoconfigure/PgVectorStoreProperties.java",
+          "startLine": 25,
+          "startColumn": 1,
+          "endLine": 128,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-autoconfigure-vector-store-pgvector/2.0.2/spring-ai-autoconfigure-vector-store-pgvector-2.0.2-sources.jar!/org/springframework/ai/vectorstore/pgvector/autoconfigure/PgVectorStoreAutoConfiguration.java",
+          "startLine": 53,
+          "startColumn": 2,
+          "endLine": 57,
+          "endColumn": 3
+        }
+      ]
+    },
+    {
+      "name": "EmbeddingModel",
+      "className": "org.springframework.ai.embedding.EmbeddingModel",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/embedding/EmbeddingModel.java",
+          "startLine": 28,
+          "startColumn": 1,
+          "endLine": 141,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/embedding/observation/EmbeddingModelMeterObservationHandler.java",
+          "startLine": 25,
+          "startColumn": 1,
+          "endLine": 53,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/embedding/observation/EmbeddingModelObservationContext.java",
+          "startLine": 28,
+          "startColumn": 1,
+          "endLine": 76,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/embedding/observation/EmbeddingModelObservationConvention.java",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 35,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2-sources.jar!/org/springframework/ai/embedding/observation/EmbeddingModelObservationDocumentation.java",
+          "startLine": 27,
+          "startColumn": 1,
+          "endLine": 141,
+          "endColumn": 2
+        }
+      ]
+    },
+    {
+      "name": "SearchRequest",
+      "className": "org.springframework.ai.vectorstore.SearchRequest",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/SearchRequest.java",
+          "startLine": 29,
+          "startColumn": 1,
+          "endLine": 295,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2-sources.jar!/org/springframework/ai/vectorstore/SearchRequest.java",
+          "startLine": 142,
+          "startColumn": 3,
+          "endLine": 142,
+          "endColumn": 67
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.java",
+          "startLine": 81,
+          "startColumn": 2,
+          "endLine": 81,
+          "endColumn": 44
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.java",
+          "startLine": 175,
+          "startColumn": 3,
+          "endLine": 175,
+          "endColumn": 73
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2-sources.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.java",
+          "startLine": 194,
+          "startColumn": 3,
+          "endLine": 198,
+          "endColumn": 4
+        }
+      ]
+    },
+    {
+      "name": "Document",
+      "className": "org.springframework.ai.document.Document",
+      "found": [
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2-sources.jar!/org/springframework/ai/document/Document.java",
+          "startLine": 36,
+          "startColumn": 1,
+          "endLine": 536,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2-sources.jar!/org/springframework/ai/document/DocumentMetadata.java",
+          "startLine": 19,
+          "startColumn": 1,
+          "endLine": 54,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2-sources.jar!/org/springframework/ai/document/DocumentReader.java",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 28,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2-sources.jar!/org/springframework/ai/document/DocumentTransformer.java",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 28,
+          "endColumn": 2
+        },
+        {
+          "filePath": "../../.m2/repository/org/springframework/ai/spring-ai-anthropic/2.0.2/spring-ai-anthropic-2.0.2-sources.jar!/org/springframework/ai/anthropic/AnthropicCitationDocument.java",
+          "startLine": 92,
+          "startColumn": 2,
+          "endLine": 106,
+          "endColumn": 3
+        }
+      ]
+    }
+  ]
+}

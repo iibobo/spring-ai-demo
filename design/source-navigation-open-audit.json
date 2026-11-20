@@ -1,0 +1,2365 @@
+{
+  "createdAt": "2026-11-20T11:44:42.705Z",
+  "diagrams": 6,
+  "total": 177,
+  "opened": 177,
+  "results": [
+    {
+      "diagram": "1. 核心调用",
+      "label": "ChatClient",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+builder(ChatModel)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient",
+        "methodName": "builder",
+        "parameterTypes": [
+          "org.springframework.ai.chat.model.ChatModel"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient#builder(org.springframework.ai.chat.model.ChatModel) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+prompt()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient",
+        "methodName": "prompt",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient#prompt() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+prompt(String)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient",
+        "methodName": "prompt",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient#prompt(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+prompt(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient",
+        "methodName": "prompt",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient#prompt(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+mutate()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient",
+        "methodName": "mutate",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient#mutate() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "DefaultChatClient",
+      "request": {
+        "className": "org.springframework.ai.chat.client.DefaultChatClient"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.DefaultChatClient — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/DefaultChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+prompt()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.DefaultChatClient",
+        "methodName": "prompt",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.DefaultChatClient#prompt() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/DefaultChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+mutate()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.DefaultChatClient",
+        "methodName": "mutate",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.DefaultChatClient#mutate() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/DefaultChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "ChatClientRequestSpec",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+system(String)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "system",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec#system(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+user(String)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "user",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec#user(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+options(...)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "options",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.ChatOptions.Builder"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec#options(org.springframework.ai.chat.prompt.ChatOptions.Builder) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+advisors(...)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "advisors",
+        "parameterTypes": [
+          "java.util.function.Consumer"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec#advisors(java.util.function.Consumer) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+tools(...)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "tools",
+        "parameterTypes": [
+          "java.lang.Object[]"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec#tools(java.lang.Object...) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+call()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "call",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec#call() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+stream()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "stream",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec#stream() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "CallResponseSpec",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+content()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+        "methodName": "content",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec#content() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+chatResponse()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+        "methodName": "chatResponse",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec#chatResponse() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+entity(Class)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+        "methodName": "entity",
+        "parameterTypes": [
+          "java.lang.Class"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec#entity(java.lang.Class) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "StreamResponseSpec",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+content()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec",
+        "methodName": "content",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec#content() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+chatResponse()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec",
+        "methodName": "chatResponse",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec#chatResponse() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/ChatClient.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "Model",
+      "request": {
+        "className": "org.springframework.ai.model.Model"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.Model — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/Model.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+call(request)",
+      "request": {
+        "className": "org.springframework.ai.model.Model",
+        "methodName": "call",
+        "parameterTypes": [
+          "org.springframework.ai.model.ModelRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.Model#call(org.springframework.ai.model.ModelRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/Model.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "StreamingModel",
+      "request": {
+        "className": "org.springframework.ai.model.StreamingModel"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.StreamingModel — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/StreamingModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+stream(request)",
+      "request": {
+        "className": "org.springframework.ai.model.StreamingModel",
+        "methodName": "stream",
+        "parameterTypes": [
+          "org.springframework.ai.model.ModelRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.StreamingModel#stream(org.springframework.ai.model.ModelRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/StreamingModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "StreamingChatModel",
+      "request": {
+        "className": "org.springframework.ai.chat.model.StreamingChatModel"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.StreamingChatModel — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/StreamingChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+stream(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.chat.model.StreamingChatModel",
+        "methodName": "stream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.StreamingChatModel#stream(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/StreamingChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "ChatModel",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatModel"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatModel — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+call(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatModel",
+        "methodName": "call",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatModel#call(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+stream(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatModel",
+        "methodName": "stream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatModel#stream(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+getOptions()",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatModel",
+        "methodName": "getOptions",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatModel#getOptions() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "OpenAiChatModel",
+      "request": {
+        "className": "org.springframework.ai.openai.OpenAiChatModel"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.openai.OpenAiChatModel — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-openai/2.0.2/spring-ai-openai-2.0.2.jar!/org/springframework/ai/openai/OpenAiChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+call(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.openai.OpenAiChatModel",
+        "methodName": "call",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.openai.OpenAiChatModel#call(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-openai/2.0.2/spring-ai-openai-2.0.2.jar!/org/springframework/ai/openai/OpenAiChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+stream(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.openai.OpenAiChatModel",
+        "methodName": "stream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.openai.OpenAiChatModel#stream(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-openai/2.0.2/spring-ai-openai-2.0.2.jar!/org/springframework/ai/openai/OpenAiChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "OllamaChatModel",
+      "request": {
+        "className": "org.springframework.ai.ollama.OllamaChatModel"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.ollama.OllamaChatModel — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-ollama/2.0.2/spring-ai-ollama-2.0.2.jar!/org/springframework/ai/ollama/OllamaChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+call(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.ollama.OllamaChatModel",
+        "methodName": "call",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.ollama.OllamaChatModel#call(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-ollama/2.0.2/spring-ai-ollama-2.0.2.jar!/org/springframework/ai/ollama/OllamaChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+stream(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.ollama.OllamaChatModel",
+        "methodName": "stream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.ollama.OllamaChatModel#stream(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-ollama/2.0.2/spring-ai-ollama-2.0.2.jar!/org/springframework/ai/ollama/OllamaChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "AnthropicChatModel",
+      "request": {
+        "className": "org.springframework.ai.anthropic.AnthropicChatModel"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.anthropic.AnthropicChatModel — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-anthropic/2.0.2/spring-ai-anthropic-2.0.2.jar!/org/springframework/ai/anthropic/AnthropicChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+call(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.anthropic.AnthropicChatModel",
+        "methodName": "call",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.anthropic.AnthropicChatModel#call(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-anthropic/2.0.2/spring-ai-anthropic-2.0.2.jar!/org/springframework/ai/anthropic/AnthropicChatModel.class"
+      }
+    },
+    {
+      "diagram": "1. 核心调用",
+      "label": "+stream(Prompt)",
+      "request": {
+        "className": "org.springframework.ai.anthropic.AnthropicChatModel",
+        "methodName": "stream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.anthropic.AnthropicChatModel#stream(org.springframework.ai.chat.prompt.Prompt) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-anthropic/2.0.2/spring-ai-anthropic-2.0.2.jar!/org/springframework/ai/anthropic/AnthropicChatModel.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "Prompt",
+      "request": {
+        "className": "org.springframework.ai.chat.prompt.Prompt"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.prompt.Prompt — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/prompt/Prompt.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getInstructions()",
+      "request": {
+        "className": "org.springframework.ai.chat.prompt.Prompt",
+        "methodName": "getInstructions",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.prompt.Prompt#getInstructions() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/prompt/Prompt.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getOptions()",
+      "request": {
+        "className": "org.springframework.ai.chat.prompt.Prompt",
+        "methodName": "getOptions",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.prompt.Prompt#getOptions() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/prompt/Prompt.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "ChatOptions",
+      "request": {
+        "className": "org.springframework.ai.chat.prompt.ChatOptions"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.prompt.ChatOptions — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/prompt/ChatOptions.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getModel()",
+      "request": {
+        "className": "org.springframework.ai.chat.prompt.ChatOptions",
+        "methodName": "getModel",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.prompt.ChatOptions#getModel() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/prompt/ChatOptions.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getTemperature()",
+      "request": {
+        "className": "org.springframework.ai.chat.prompt.ChatOptions",
+        "methodName": "getTemperature",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.prompt.ChatOptions#getTemperature() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/prompt/ChatOptions.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "Message",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.Message"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.Message — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/Message.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getMessageType()",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.Message",
+        "methodName": "getMessageType",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.Message#getMessageType() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/Message.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getText()",
+      "request": {
+        "className": "org.springframework.ai.content.Content",
+        "methodName": "getText",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.content.Content#getText() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2.jar!/org/springframework/ai/content/Content.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getMetadata()",
+      "request": {
+        "className": "org.springframework.ai.content.Content",
+        "methodName": "getMetadata",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.content.Content#getMetadata() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2.jar!/org/springframework/ai/content/Content.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "AbstractMessage",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.AbstractMessage"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.AbstractMessage — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/AbstractMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getMessageType()",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.AbstractMessage",
+        "methodName": "getMessageType",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.AbstractMessage#getMessageType() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/AbstractMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getText()",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.AbstractMessage",
+        "methodName": "getText",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.AbstractMessage#getText() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/AbstractMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getMetadata()",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.AbstractMessage",
+        "methodName": "getMetadata",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.AbstractMessage#getMetadata() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/AbstractMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "SystemMessage",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.SystemMessage"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.SystemMessage — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/SystemMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "UserMessage",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.UserMessage"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.UserMessage — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/UserMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "AssistantMessage",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.AssistantMessage"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.AssistantMessage — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/AssistantMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getToolCalls()",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.AssistantMessage",
+        "methodName": "getToolCalls",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.AssistantMessage#getToolCalls() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/AssistantMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+hasToolCalls()",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.AssistantMessage",
+        "methodName": "hasToolCalls",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.AssistantMessage#hasToolCalls() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/AssistantMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "ToolResponseMessage",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.ToolResponseMessage"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.ToolResponseMessage — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/ToolResponseMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getResponses()",
+      "request": {
+        "className": "org.springframework.ai.chat.messages.ToolResponseMessage",
+        "methodName": "getResponses",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.messages.ToolResponseMessage#getResponses() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/messages/ToolResponseMessage.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "ChatResponse",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatResponse"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatResponse — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatResponse.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getResult()",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatResponse",
+        "methodName": "getResult",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatResponse#getResult() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatResponse.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getResults()",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatResponse",
+        "methodName": "getResults",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatResponse#getResults() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatResponse.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getMetadata()",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatResponse",
+        "methodName": "getMetadata",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatResponse#getMetadata() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatResponse.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+hasToolCalls()",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatResponse",
+        "methodName": "hasToolCalls",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatResponse#hasToolCalls() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatResponse.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "Generation",
+      "request": {
+        "className": "org.springframework.ai.chat.model.Generation"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.Generation — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/Generation.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getOutput()",
+      "request": {
+        "className": "org.springframework.ai.chat.model.Generation",
+        "methodName": "getOutput",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.Generation#getOutput() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/Generation.class"
+      }
+    },
+    {
+      "diagram": "2. 数据结构",
+      "label": "+getMetadata()",
+      "request": {
+        "className": "org.springframework.ai.chat.model.Generation",
+        "methodName": "getMetadata",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.Generation#getMetadata() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/Generation.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "Advisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.Advisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.Advisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/Advisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+getName()",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.Advisor",
+        "methodName": "getName",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.Advisor#getName() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/Advisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+getOrder()",
+      "request": {
+        "className": "org.springframework.core.Ordered",
+        "methodName": "getOrder",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.core.Ordered#getOrder() — jar:///Users/lzp/.m2/repository/org/springframework/spring-core/7.0.6/spring-core-7.0.6.jar!/org/springframework/core/Ordered.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "CallAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.CallAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+adviseCall(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisor",
+        "methodName": "adviseCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.CallAdvisor#adviseCall(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.CallAdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "StreamAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/StreamAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+adviseStream(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor",
+        "methodName": "adviseStream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor#adviseStream(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/StreamAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "BaseAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/BaseAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+before(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+        "methodName": "before",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor#before(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/BaseAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+after(response, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+        "methodName": "after",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientResponse",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor#after(org.springframework.ai.chat.client.ChatClientResponse,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/BaseAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "BaseChatMemoryAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseChatMemoryAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.BaseChatMemoryAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/BaseChatMemoryAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+getConversationId(context)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseChatMemoryAdvisor",
+        "methodName": "getConversationId",
+        "parameterTypes": [
+          "java.util.Map"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.BaseChatMemoryAdvisor#getConversationId(java.util.Map) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/BaseChatMemoryAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "MessageChatMemoryAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/MessageChatMemoryAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+before(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+        "methodName": "before",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor#before(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/MessageChatMemoryAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+after(response, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+        "methodName": "after",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientResponse",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor#after(org.springframework.ai.chat.client.ChatClientResponse,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/MessageChatMemoryAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "QuestionAnswerAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+before(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+        "methodName": "before",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor#before(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+after(response, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+        "methodName": "after",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientResponse",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor#after(org.springframework.ai.chat.client.ChatClientResponse,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "ToolCallingAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ToolCallingAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+adviseCall(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+        "methodName": "adviseCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor#adviseCall(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.CallAdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ToolCallingAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+adviseStream(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+        "methodName": "adviseStream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor#adviseStream(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ToolCallingAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "ChatModelCallAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ChatModelCallAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+adviseCall(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor",
+        "methodName": "adviseCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor#adviseCall(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.CallAdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ChatModelCallAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "ChatModelStreamAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ChatModelStreamAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+adviseStream(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor",
+        "methodName": "adviseStream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor#adviseStream(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ChatModelStreamAdvisor.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "CallAdvisorChain",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisorChain.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+nextCall(request)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain",
+        "methodName": "nextCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain#nextCall(org.springframework.ai.chat.client.ChatClientRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/CallAdvisorChain.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "StreamAdvisorChain",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/StreamAdvisorChain.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "+nextStream(request)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain",
+        "methodName": "nextStream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain#nextStream(org.springframework.ai.chat.client.ChatClientRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/api/StreamAdvisorChain.class"
+      }
+    },
+    {
+      "diagram": "3. Advisor",
+      "label": "ChatModel",
+      "request": {
+        "className": "org.springframework.ai.chat.model.ChatModel"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.model.ChatModel — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/model/ChatModel.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "MessageChatMemoryAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/MessageChatMemoryAdvisor.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+before(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+        "methodName": "before",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor#before(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/MessageChatMemoryAdvisor.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+after(response, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+        "methodName": "after",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientResponse",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor#after(org.springframework.ai.chat.client.ChatClientResponse,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/MessageChatMemoryAdvisor.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "ChatMemory",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemory"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemory — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemory.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+add(conversationId, messages)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemory",
+        "methodName": "add",
+        "parameterTypes": [
+          "java.lang.String",
+          "java.util.List"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemory#add(java.lang.String,java.util.List) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemory.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+get(conversationId)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemory",
+        "methodName": "get",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemory#get(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemory.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+clear(conversationId)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemory",
+        "methodName": "clear",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemory#clear(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemory.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "MessageWindowChatMemory",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.MessageWindowChatMemory — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/MessageWindowChatMemory.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+add(conversationId, messages)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+        "methodName": "add",
+        "parameterTypes": [
+          "java.lang.String",
+          "java.util.List"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.MessageWindowChatMemory#add(java.lang.String,java.util.List) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/MessageWindowChatMemory.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+get(conversationId)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+        "methodName": "get",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.MessageWindowChatMemory#get(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/MessageWindowChatMemory.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+clear(conversationId)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+        "methodName": "clear",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.MessageWindowChatMemory#clear(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/MessageWindowChatMemory.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "ChatMemoryRepository",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemoryRepository"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemoryRepository — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemoryRepository.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+findConversationIds()",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+        "methodName": "findConversationIds",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemoryRepository#findConversationIds() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemoryRepository.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+findByConversationId(id)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+        "methodName": "findByConversationId",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemoryRepository#findByConversationId(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemoryRepository.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+saveAll(id, messages)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+        "methodName": "saveAll",
+        "parameterTypes": [
+          "java.lang.String",
+          "java.util.List"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemoryRepository#saveAll(java.lang.String,java.util.List) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemoryRepository.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "+deleteByConversationId(id)",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+        "methodName": "deleteByConversationId",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.ChatMemoryRepository#deleteByConversationId(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/ChatMemoryRepository.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "InMemoryChatMemoryRepository",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.InMemoryChatMemoryRepository"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.InMemoryChatMemoryRepository — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/chat/memory/InMemoryChatMemoryRepository.class"
+      }
+    },
+    {
+      "diagram": "4. 会话记忆",
+      "label": "JdbcChatMemoryRepository",
+      "request": {
+        "className": "org.springframework.ai.chat.memory.repository.jdbc.JdbcChatMemoryRepository"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.memory.repository.jdbc.JdbcChatMemoryRepository — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model-chat-memory-repository-jdbc/2.0.2/spring-ai-model-chat-memory-repository-jdbc-2.0.2.jar!/org/springframework/ai/chat/memory/repository/jdbc/JdbcChatMemoryRepository.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "ToolCallingAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ToolCallingAdvisor.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+adviseCall(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+        "methodName": "adviseCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor#adviseCall(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.CallAdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ToolCallingAdvisor.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+adviseStream(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+        "methodName": "adviseStream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor#adviseStream(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-client-chat/2.0.2/spring-ai-client-chat-2.0.2.jar!/org/springframework/ai/chat/client/advisor/ToolCallingAdvisor.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "ToolCallingManager",
+      "request": {
+        "className": "org.springframework.ai.model.tool.ToolCallingManager"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.tool.ToolCallingManager — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/tool/ToolCallingManager.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+resolveToolDefinitions(options)",
+      "request": {
+        "className": "org.springframework.ai.model.tool.ToolCallingManager",
+        "methodName": "resolveToolDefinitions",
+        "parameterTypes": [
+          "org.springframework.ai.model.tool.ToolCallingChatOptions"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.tool.ToolCallingManager#resolveToolDefinitions(org.springframework.ai.model.tool.ToolCallingChatOptions) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/tool/ToolCallingManager.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+executeToolCalls(prompt, response)",
+      "request": {
+        "className": "org.springframework.ai.model.tool.ToolCallingManager",
+        "methodName": "executeToolCalls",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt",
+          "org.springframework.ai.chat.model.ChatResponse"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.tool.ToolCallingManager#executeToolCalls(org.springframework.ai.chat.prompt.Prompt,org.springframework.ai.chat.model.ChatResponse) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/tool/ToolCallingManager.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "DefaultToolCallingManager",
+      "request": {
+        "className": "org.springframework.ai.model.tool.DefaultToolCallingManager"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.tool.DefaultToolCallingManager — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/tool/DefaultToolCallingManager.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+resolveToolDefinitions(options)",
+      "request": {
+        "className": "org.springframework.ai.model.tool.DefaultToolCallingManager",
+        "methodName": "resolveToolDefinitions",
+        "parameterTypes": [
+          "org.springframework.ai.model.tool.ToolCallingChatOptions"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.tool.DefaultToolCallingManager#resolveToolDefinitions(org.springframework.ai.model.tool.ToolCallingChatOptions) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/tool/DefaultToolCallingManager.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+executeToolCalls(prompt, response)",
+      "request": {
+        "className": "org.springframework.ai.model.tool.DefaultToolCallingManager",
+        "methodName": "executeToolCalls",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt",
+          "org.springframework.ai.chat.model.ChatResponse"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.model.tool.DefaultToolCallingManager#executeToolCalls(org.springframework.ai.chat.prompt.Prompt,org.springframework.ai.chat.model.ChatResponse) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/model/tool/DefaultToolCallingManager.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "ToolCallback",
+      "request": {
+        "className": "org.springframework.ai.tool.ToolCallback"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.ToolCallback — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/ToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+getToolDefinition()",
+      "request": {
+        "className": "org.springframework.ai.tool.ToolCallback",
+        "methodName": "getToolDefinition",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.ToolCallback#getToolDefinition() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/ToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+getToolMetadata()",
+      "request": {
+        "className": "org.springframework.ai.tool.ToolCallback",
+        "methodName": "getToolMetadata",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.ToolCallback#getToolMetadata() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/ToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+call(toolInput)",
+      "request": {
+        "className": "org.springframework.ai.tool.ToolCallback",
+        "methodName": "call",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.ToolCallback#call(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/ToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+call(toolInput, toolContext)",
+      "request": {
+        "className": "org.springframework.ai.tool.ToolCallback",
+        "methodName": "call",
+        "parameterTypes": [
+          "java.lang.String",
+          "org.springframework.ai.chat.model.ToolContext"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.ToolCallback#call(java.lang.String,org.springframework.ai.chat.model.ToolContext) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/ToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "MethodToolCallback",
+      "request": {
+        "className": "org.springframework.ai.tool.method.MethodToolCallback"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.method.MethodToolCallback — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/method/MethodToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+call(toolInput, toolContext)",
+      "request": {
+        "className": "org.springframework.ai.tool.method.MethodToolCallback",
+        "methodName": "call",
+        "parameterTypes": [
+          "java.lang.String",
+          "org.springframework.ai.chat.model.ToolContext"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.method.MethodToolCallback#call(java.lang.String,org.springframework.ai.chat.model.ToolContext) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/method/MethodToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "FunctionToolCallback",
+      "request": {
+        "className": "org.springframework.ai.tool.function.FunctionToolCallback"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.function.FunctionToolCallback — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/function/FunctionToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+call(toolInput, toolContext)",
+      "request": {
+        "className": "org.springframework.ai.tool.function.FunctionToolCallback",
+        "methodName": "call",
+        "parameterTypes": [
+          "java.lang.String",
+          "org.springframework.ai.chat.model.ToolContext"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.function.FunctionToolCallback#call(java.lang.String,org.springframework.ai.chat.model.ToolContext) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/function/FunctionToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "SyncMcpToolCallback",
+      "request": {
+        "className": "org.springframework.ai.mcp.SyncMcpToolCallback"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.mcp.SyncMcpToolCallback — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-mcp/2.0.2/spring-ai-mcp-2.0.2.jar!/org/springframework/ai/mcp/SyncMcpToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+call(toolInput, toolContext)",
+      "request": {
+        "className": "org.springframework.ai.mcp.SyncMcpToolCallback",
+        "methodName": "call",
+        "parameterTypes": [
+          "java.lang.String",
+          "org.springframework.ai.chat.model.ToolContext"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.mcp.SyncMcpToolCallback#call(java.lang.String,org.springframework.ai.chat.model.ToolContext) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-mcp/2.0.2/spring-ai-mcp-2.0.2.jar!/org/springframework/ai/mcp/SyncMcpToolCallback.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "ToolDefinition",
+      "request": {
+        "className": "org.springframework.ai.tool.definition.ToolDefinition"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.definition.ToolDefinition — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/definition/ToolDefinition.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+name()",
+      "request": {
+        "className": "org.springframework.ai.tool.definition.ToolDefinition",
+        "methodName": "name",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.definition.ToolDefinition#name() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/definition/ToolDefinition.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+description()",
+      "request": {
+        "className": "org.springframework.ai.tool.definition.ToolDefinition",
+        "methodName": "description",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.definition.ToolDefinition#description() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/definition/ToolDefinition.class"
+      }
+    },
+    {
+      "diagram": "5. 工具调用",
+      "label": "+inputSchema()",
+      "request": {
+        "className": "org.springframework.ai.tool.definition.ToolDefinition",
+        "methodName": "inputSchema",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.tool.definition.ToolDefinition#inputSchema() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/tool/definition/ToolDefinition.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "QuestionAnswerAdvisor",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+before(request, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+        "methodName": "before",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor#before(org.springframework.ai.chat.client.ChatClientRequest,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+after(response, chain)",
+      "request": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+        "methodName": "after",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientResponse",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor#after(org.springframework.ai.chat.client.ChatClientResponse,org.springframework.ai.chat.client.advisor.api.AdvisorChain) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store-advisor/2.0.2/spring-ai-vector-store-advisor-2.0.2.jar!/org/springframework/ai/chat/client/advisor/vectorstore/QuestionAnswerAdvisor.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "DocumentWriter",
+      "request": {
+        "className": "org.springframework.ai.document.DocumentWriter"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.document.DocumentWriter — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2.jar!/org/springframework/ai/document/DocumentWriter.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+accept(documents)",
+      "request": {
+        "className": "java.util.function.Consumer",
+        "methodName": "accept",
+        "parameterTypes": [
+          "java.lang.Object"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "java.util.function.Consumer#accept(java.lang.Object) — jrt:///Users/lzp/Library/Java/JavaVirtualMachines/ms-17.0.20.1/Contents/Home!/java.base/java/util/function/Consumer.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "VectorStoreRetriever",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.VectorStoreRetriever"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.VectorStoreRetriever — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/VectorStoreRetriever.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+similaritySearch(request)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.VectorStoreRetriever",
+        "methodName": "similaritySearch",
+        "parameterTypes": [
+          "org.springframework.ai.vectorstore.SearchRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.VectorStoreRetriever#similaritySearch(org.springframework.ai.vectorstore.SearchRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/VectorStoreRetriever.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "VectorStore",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.VectorStore"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.VectorStore — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/VectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+add(documents)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.VectorStore",
+        "methodName": "add",
+        "parameterTypes": [
+          "java.util.List"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.VectorStore#add(java.util.List) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/VectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+delete(ids)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.VectorStore",
+        "methodName": "delete",
+        "parameterTypes": [
+          "java.util.List"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.VectorStore#delete(java.util.List) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/VectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+delete(filterExpression)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.VectorStore",
+        "methodName": "delete",
+        "parameterTypes": [
+          "org.springframework.ai.vectorstore.filter.Filter.Expression"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.VectorStore#delete(org.springframework.ai.vectorstore.filter.Filter.Expression) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/VectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+similaritySearch(request)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.VectorStoreRetriever",
+        "methodName": "similaritySearch",
+        "parameterTypes": [
+          "org.springframework.ai.vectorstore.SearchRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.VectorStoreRetriever#similaritySearch(org.springframework.ai.vectorstore.SearchRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/VectorStoreRetriever.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "AbstractObservationVectorStore",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.observation.AbstractObservationVectorStore"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.observation.AbstractObservationVectorStore — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/observation/AbstractObservationVectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+add(documents)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.observation.AbstractObservationVectorStore",
+        "methodName": "add",
+        "parameterTypes": [
+          "java.util.List"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.observation.AbstractObservationVectorStore#add(java.util.List) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/observation/AbstractObservationVectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+similaritySearch(request)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.observation.AbstractObservationVectorStore",
+        "methodName": "similaritySearch",
+        "parameterTypes": [
+          "org.springframework.ai.vectorstore.SearchRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.observation.AbstractObservationVectorStore#similaritySearch(org.springframework.ai.vectorstore.SearchRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/observation/AbstractObservationVectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "PgVectorStore",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.pgvector.PgVectorStore"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.pgvector.PgVectorStore — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-pgvector-store/2.0.2/spring-ai-pgvector-store-2.0.2.jar!/org/springframework/ai/vectorstore/pgvector/PgVectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+doAdd(documents)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.pgvector.PgVectorStore",
+        "methodName": "doAdd",
+        "parameterTypes": [
+          "java.util.List"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.pgvector.PgVectorStore#doAdd(java.util.List) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-pgvector-store/2.0.2/spring-ai-pgvector-store-2.0.2.jar!/org/springframework/ai/vectorstore/pgvector/PgVectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+doSimilaritySearch(request)",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.pgvector.PgVectorStore",
+        "methodName": "doSimilaritySearch",
+        "parameterTypes": [
+          "org.springframework.ai.vectorstore.SearchRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.pgvector.PgVectorStore#doSimilaritySearch(org.springframework.ai.vectorstore.SearchRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-pgvector-store/2.0.2/spring-ai-pgvector-store-2.0.2.jar!/org/springframework/ai/vectorstore/pgvector/PgVectorStore.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "EmbeddingModel",
+      "request": {
+        "className": "org.springframework.ai.embedding.EmbeddingModel"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.embedding.EmbeddingModel — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/embedding/EmbeddingModel.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+call(EmbeddingRequest)",
+      "request": {
+        "className": "org.springframework.ai.embedding.EmbeddingModel",
+        "methodName": "call",
+        "parameterTypes": [
+          "org.springframework.ai.embedding.EmbeddingRequest"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.embedding.EmbeddingModel#call(org.springframework.ai.embedding.EmbeddingRequest) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/embedding/EmbeddingModel.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+embed(String)",
+      "request": {
+        "className": "org.springframework.ai.embedding.EmbeddingModel",
+        "methodName": "embed",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.embedding.EmbeddingModel#embed(java.lang.String) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/embedding/EmbeddingModel.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+embed(List)",
+      "request": {
+        "className": "org.springframework.ai.embedding.EmbeddingModel",
+        "methodName": "embed",
+        "parameterTypes": [
+          "java.util.List"
+        ]
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.embedding.EmbeddingModel#embed(java.util.List) — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/embedding/EmbeddingModel.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+dimensions()",
+      "request": {
+        "className": "org.springframework.ai.embedding.EmbeddingModel",
+        "methodName": "dimensions",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.embedding.EmbeddingModel#dimensions() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-model/2.0.2/spring-ai-model-2.0.2.jar!/org/springframework/ai/embedding/EmbeddingModel.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "SearchRequest",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.SearchRequest"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.SearchRequest — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/SearchRequest.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+builder()",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.SearchRequest",
+        "methodName": "builder",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.SearchRequest#builder() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/SearchRequest.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+getQuery()",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.SearchRequest",
+        "methodName": "getQuery",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.SearchRequest#getQuery() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/SearchRequest.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+getTopK()",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.SearchRequest",
+        "methodName": "getTopK",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.SearchRequest#getTopK() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/SearchRequest.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+getSimilarityThreshold()",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.SearchRequest",
+        "methodName": "getSimilarityThreshold",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.SearchRequest#getSimilarityThreshold() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/SearchRequest.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+getFilterExpression()",
+      "request": {
+        "className": "org.springframework.ai.vectorstore.SearchRequest",
+        "methodName": "getFilterExpression",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.vectorstore.SearchRequest#getFilterExpression() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-vector-store/2.0.2/spring-ai-vector-store-2.0.2.jar!/org/springframework/ai/vectorstore/SearchRequest.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "Document",
+      "request": {
+        "className": "org.springframework.ai.document.Document"
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.document.Document — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2.jar!/org/springframework/ai/document/Document.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+getId()",
+      "request": {
+        "className": "org.springframework.ai.document.Document",
+        "methodName": "getId",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.document.Document#getId() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2.jar!/org/springframework/ai/document/Document.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+getText()",
+      "request": {
+        "className": "org.springframework.ai.document.Document",
+        "methodName": "getText",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.document.Document#getText() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2.jar!/org/springframework/ai/document/Document.class"
+      }
+    },
+    {
+      "diagram": "6. RAG 与向量存储",
+      "label": "+getMetadata()",
+      "request": {
+        "className": "org.springframework.ai.document.Document",
+        "methodName": "getMetadata",
+        "parameterTypes": []
+      },
+      "result": {
+        "status": "opened",
+        "target": "org.springframework.ai.document.Document#getMetadata() — jar:///Users/lzp/.m2/repository/org/springframework/ai/spring-ai-commons/2.0.2/spring-ai-commons-2.0.2.jar!/org/springframework/ai/document/Document.class"
+      }
+    }
+  ],
+  "pluginVersion": "0.2.2"
+}
