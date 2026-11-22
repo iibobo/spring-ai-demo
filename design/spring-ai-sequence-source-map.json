@@ -1,0 +1,1808 @@
+{
+  "symbols": {
+    "ChatClient": {
+      "className": "org.springframework.ai.chat.client.ChatClient",
+      "methods": {
+        "prompt()": {
+          "className": "org.springframework.ai.chat.client.ChatClient",
+          "methodName": "prompt",
+          "parameterTypes": []
+        }
+      }
+    },
+    "ChatClientRequestSpec": {
+      "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+      "methods": {
+        "user(String)": {
+          "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+          "methodName": "user",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        "call()": {
+          "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+          "methodName": "call",
+          "parameterTypes": []
+        },
+        "user(Consumer)": {
+          "methodName": "user",
+          "parameterTypes": [
+            "java.util.function.Consumer"
+          ]
+        },
+        "system(String)": {
+          "methodName": "system",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        "stream()": {
+          "methodName": "stream",
+          "parameterTypes": []
+        }
+      }
+    },
+    "CallResponseSpec": {
+      "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+      "methods": {
+        "content()": {
+          "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+          "methodName": "content",
+          "parameterTypes": []
+        }
+      }
+    },
+    "StreamResponseSpec": {
+      "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec",
+      "methods": {
+        "content()": {
+          "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec",
+          "methodName": "content",
+          "parameterTypes": []
+        }
+      }
+    },
+    "ChatModel": {
+      "className": "org.springframework.ai.chat.model.ChatModel",
+      "methods": {
+        "call(Prompt)": {
+          "className": "org.springframework.ai.chat.model.ChatModel",
+          "methodName": "call",
+          "parameterTypes": [
+            "org.springframework.ai.chat.prompt.Prompt"
+          ]
+        },
+        "stream(Prompt)": {
+          "className": "org.springframework.ai.chat.model.ChatModel",
+          "methodName": "stream",
+          "parameterTypes": [
+            "org.springframework.ai.chat.prompt.Prompt"
+          ]
+        }
+      }
+    },
+    "Advisor": {
+      "className": "org.springframework.ai.chat.client.advisor.api.Advisor",
+      "methods": {}
+    },
+    "StreamAdvisor": {
+      "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor",
+      "methods": {
+        "adviseStream(request, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor",
+          "methodName": "adviseStream",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest",
+            "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+          ]
+        }
+      }
+    },
+    "BaseAdvisor": {
+      "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+      "methods": {
+        "before(request, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+          "methodName": "before",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest",
+            "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+          ]
+        },
+        "after(response, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+          "methodName": "after",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientResponse",
+            "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+          ]
+        },
+        "adviseCall(request, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+          "methodName": "adviseCall",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest",
+            "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+          ]
+        }
+      }
+    },
+    "MessageChatMemoryAdvisor": {
+      "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+      "methods": {
+        "after(response, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+          "methodName": "after",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientResponse",
+            "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+          ]
+        }
+      }
+    },
+    "QuestionAnswerAdvisor": {
+      "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+      "methods": {
+        "before(request, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+          "methodName": "before",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest",
+            "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+          ]
+        },
+        "after(response, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+          "methodName": "after",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientResponse",
+            "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+          ]
+        }
+      }
+    },
+    "ToolCallingAdvisor": {
+      "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+      "methods": {
+        "adviseCall(request, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+          "methodName": "adviseCall",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest",
+            "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+          ]
+        }
+      }
+    },
+    "ChatModelCallAdvisor": {
+      "className": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor",
+      "methods": {
+        "adviseCall(request, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor",
+          "methodName": "adviseCall",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest",
+            "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+          ]
+        }
+      }
+    },
+    "ChatModelStreamAdvisor": {
+      "className": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor",
+      "methods": {
+        "adviseStream(request, chain)": {
+          "className": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor",
+          "methodName": "adviseStream",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest",
+            "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+          ]
+        }
+      }
+    },
+    "CallAdvisorChain": {
+      "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain",
+      "methods": {
+        "nextCall(request)": {
+          "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain",
+          "methodName": "nextCall",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest"
+          ]
+        },
+        "copy(CallAdvisor)": {
+          "methodName": "copy",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.advisor.api.CallAdvisor"
+          ]
+        }
+      }
+    },
+    "StreamAdvisorChain": {
+      "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain",
+      "methods": {
+        "nextStream(request)": {
+          "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain",
+          "methodName": "nextStream",
+          "parameterTypes": [
+            "org.springframework.ai.chat.client.ChatClientRequest"
+          ]
+        }
+      }
+    },
+    "MessageWindowChatMemory": {
+      "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+      "methods": {
+        "add(conversationId, messages)": {
+          "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+          "methodName": "add",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.util.List"
+          ]
+        },
+        "get(conversationId)": {
+          "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+          "methodName": "get",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      }
+    },
+    "ChatMemoryRepository": {
+      "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+      "methods": {
+        "findByConversationId(id)": {
+          "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+          "methodName": "findByConversationId",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        "saveAll(id, messages)": {
+          "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+          "methodName": "saveAll",
+          "parameterTypes": [
+            "java.lang.String",
+            "java.util.List"
+          ]
+        }
+      }
+    },
+    "DefaultToolCallingManager": {
+      "className": "org.springframework.ai.model.tool.DefaultToolCallingManager",
+      "methods": {
+        "executeToolCalls(prompt, response)": {
+          "className": "org.springframework.ai.model.tool.DefaultToolCallingManager",
+          "methodName": "executeToolCalls",
+          "parameterTypes": [
+            "org.springframework.ai.chat.prompt.Prompt",
+            "org.springframework.ai.chat.model.ChatResponse"
+          ]
+        }
+      }
+    },
+    "ToolCallback": {
+      "className": "org.springframework.ai.tool.ToolCallback",
+      "methods": {
+        "call(toolInput, toolContext)": {
+          "className": "org.springframework.ai.tool.ToolCallback",
+          "methodName": "call",
+          "parameterTypes": [
+            "java.lang.String",
+            "org.springframework.ai.chat.model.ToolContext"
+          ]
+        }
+      }
+    },
+    "VectorStore": {
+      "className": "org.springframework.ai.vectorstore.VectorStore",
+      "methods": {
+        "add(documents)": {
+          "className": "org.springframework.ai.vectorstore.VectorStore",
+          "methodName": "add",
+          "parameterTypes": [
+            "java.util.List"
+          ]
+        },
+        "similaritySearch(request)": {
+          "className": "org.springframework.ai.vectorstore.VectorStoreRetriever",
+          "methodName": "similaritySearch",
+          "parameterTypes": [
+            "org.springframework.ai.vectorstore.SearchRequest"
+          ]
+        }
+      }
+    },
+    "PgVectorStore": {
+      "className": "org.springframework.ai.vectorstore.pgvector.PgVectorStore",
+      "methods": {}
+    },
+    "EmbeddingModel": {
+      "className": "org.springframework.ai.embedding.EmbeddingModel",
+      "methods": {
+        "embed(String)": {
+          "className": "org.springframework.ai.embedding.EmbeddingModel",
+          "methodName": "embed",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      }
+    },
+    "KnowledgeController": {
+      "className": "dev.learning.chapter.KnowledgeController",
+      "methods": {}
+    },
+    "TokenTextSplitter": {
+      "className": "org.springframework.ai.transformer.splitter.TokenTextSplitter",
+      "methods": {}
+    },
+    "ChatMemorySingle": {
+      "className": "org.springframework.ai.chat.memory.ChatMemory",
+      "methods": {
+        "add(String,Message)": {
+          "methodName": "add",
+          "parameterTypes": [
+            "java.lang.String",
+            "org.springframework.ai.chat.messages.Message"
+          ]
+        }
+      }
+    },
+    "TextSplitter": {
+      "className": "org.springframework.ai.transformer.splitter.TextSplitter",
+      "methods": {
+        "apply(List)": {
+          "methodName": "apply",
+          "parameterTypes": [
+            "java.util.List"
+          ]
+        }
+      }
+    },
+    "Flux": {
+      "className": "reactor.core.publisher.Flux",
+      "methods": {
+        "subscribe(Subscriber)": {
+          "methodName": "subscribe",
+          "parameterTypes": [
+            "org.reactivestreams.Subscriber"
+          ]
+        }
+      }
+    }
+  },
+  "diagrams": [
+    {
+      "sourceHash": "c7b26c525c779874157cf9cb19609272e55f5fe446bb7d56abe9fe24a716f574",
+      "participants": {
+        "App": {
+          "label": "应用",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Client": {
+          "label": "ChatClient / 请求规格",
+          "links": [
+            {
+              "text": "ChatClient",
+              "symbol": "ChatClient"
+            }
+          ]
+        },
+        "Spec": {
+          "label": "CallResponseSpec",
+          "links": [
+            {
+              "text": "CallResponseSpec",
+              "symbol": "CallResponseSpec"
+            }
+          ]
+        },
+        "Chain": {
+          "label": "CallAdvisorChain",
+          "links": [
+            {
+              "text": "CallAdvisorChain",
+              "symbol": "CallAdvisorChain"
+            }
+          ]
+        },
+        "A": {
+          "label": "BaseAdvisor A",
+          "links": [
+            {
+              "text": "BaseAdvisor",
+              "symbol": "BaseAdvisor"
+            }
+          ]
+        },
+        "B": {
+          "label": "BaseAdvisor B",
+          "links": [
+            {
+              "text": "BaseAdvisor",
+              "symbol": "BaseAdvisor"
+            }
+          ]
+        },
+        "Terminal": {
+          "label": "ChatModelCallAdvisor",
+          "links": [
+            {
+              "text": "ChatModelCallAdvisor",
+              "symbol": "ChatModelCallAdvisor"
+            }
+          ]
+        },
+        "Model": {
+          "label": "ChatModel",
+          "links": [
+            {
+              "text": "ChatModel",
+              "symbol": "ChatModel"
+            }
+          ]
+        },
+        "API": {
+          "label": "模型服务",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        }
+      },
+      "messages": [
+        {
+          "from": "App",
+          "to": "Client",
+          "label": "prompt().user(...).call()",
+          "links": [
+            {
+              "text": "prompt",
+              "symbol": "ChatClient",
+              "method": "prompt()"
+            },
+            {
+              "text": "user",
+              "symbol": "ChatClientRequestSpec",
+              "method": "user(String)"
+            },
+            {
+              "text": "call",
+              "symbol": "ChatClientRequestSpec",
+              "method": "call()"
+            }
+          ]
+        },
+        {
+          "from": "Client",
+          "to": "App",
+          "label": "CallResponseSpec",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "App",
+          "to": "Spec",
+          "label": "content()",
+          "links": [
+            {
+              "text": "content",
+              "symbol": "CallResponseSpec",
+              "method": "content()"
+            }
+          ]
+        },
+        {
+          "from": "Spec",
+          "to": "Chain",
+          "label": "nextCall(request)",
+          "links": [
+            {
+              "text": "nextCall",
+              "symbol": "CallAdvisorChain",
+              "method": "nextCall(request)"
+            }
+          ]
+        },
+        {
+          "from": "Chain",
+          "to": "A",
+          "label": "adviseCall(request, chain)",
+          "links": [
+            {
+              "text": "adviseCall",
+              "symbol": "BaseAdvisor",
+              "method": "adviseCall(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "A",
+          "to": "A",
+          "label": "before(request, chain)",
+          "links": [
+            {
+              "text": "before",
+              "symbol": "BaseAdvisor",
+              "method": "before(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "A",
+          "to": "Chain",
+          "label": "nextCall(增强后的请求)",
+          "links": [
+            {
+              "text": "nextCall",
+              "symbol": "CallAdvisorChain",
+              "method": "nextCall(request)"
+            }
+          ]
+        },
+        {
+          "from": "Chain",
+          "to": "B",
+          "label": "adviseCall(request, chain)",
+          "links": [
+            {
+              "text": "adviseCall",
+              "symbol": "BaseAdvisor",
+              "method": "adviseCall(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "B",
+          "to": "B",
+          "label": "before(request, chain)",
+          "links": [
+            {
+              "text": "before",
+              "symbol": "BaseAdvisor",
+              "method": "before(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "B",
+          "to": "Chain",
+          "label": "nextCall(增强后的请求)",
+          "links": [
+            {
+              "text": "nextCall",
+              "symbol": "CallAdvisorChain",
+              "method": "nextCall(request)"
+            }
+          ]
+        },
+        {
+          "from": "Chain",
+          "to": "Terminal",
+          "label": "adviseCall(request, chain)",
+          "links": [
+            {
+              "text": "adviseCall",
+              "symbol": "ChatModelCallAdvisor",
+              "method": "adviseCall(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "Terminal",
+          "to": "Model",
+          "label": "call(Prompt)",
+          "links": [
+            {
+              "text": "call",
+              "symbol": "ChatModel",
+              "method": "call(Prompt)"
+            }
+          ]
+        },
+        {
+          "from": "Model",
+          "to": "API",
+          "label": "发送消息与选项",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "API",
+          "to": "Model",
+          "label": "模型响应",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Model",
+          "to": "Terminal",
+          "label": "ChatResponse",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Terminal",
+          "to": "Chain",
+          "label": "ChatClientResponse",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Chain",
+          "to": "B",
+          "label": "下游响应",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "B",
+          "to": "B",
+          "label": "after(response, chain)",
+          "links": [
+            {
+              "text": "after",
+              "symbol": "BaseAdvisor",
+              "method": "after(response, chain)"
+            }
+          ]
+        },
+        {
+          "from": "B",
+          "to": "Chain",
+          "label": "处理后的响应",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Chain",
+          "to": "A",
+          "label": "下游响应",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "A",
+          "to": "A",
+          "label": "after(response, chain)",
+          "links": [
+            {
+              "text": "after",
+              "symbol": "BaseAdvisor",
+              "method": "after(response, chain)"
+            }
+          ]
+        },
+        {
+          "from": "A",
+          "to": "Chain",
+          "label": "处理后的响应",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Chain",
+          "to": "Spec",
+          "label": "ChatClientResponse",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Spec",
+          "to": "App",
+          "label": "首个 Generation 的文本",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        }
+      ]
+    },
+    {
+      "sourceHash": "e4518c89f8fab0c714188f6b95aa3483a8c579482b48f13ccc6418503c8961d6",
+      "participants": {
+        "App": {
+          "label": "应用 / Web 框架",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Spec": {
+          "label": "StreamResponseSpec",
+          "links": [
+            {
+              "text": "StreamResponseSpec",
+              "symbol": "StreamResponseSpec"
+            }
+          ]
+        },
+        "Flux": {
+          "label": "Flux / 订阅链",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Chain": {
+          "label": "StreamAdvisorChain",
+          "links": [
+            {
+              "text": "StreamAdvisorChain",
+              "symbol": "StreamAdvisorChain"
+            }
+          ]
+        },
+        "Advisor": {
+          "label": "StreamAdvisor",
+          "links": [
+            {
+              "text": "StreamAdvisor",
+              "symbol": "StreamAdvisor"
+            }
+          ]
+        },
+        "Terminal": {
+          "label": "ChatModelStreamAdvisor",
+          "links": [
+            {
+              "text": "ChatModelStreamAdvisor",
+              "symbol": "ChatModelStreamAdvisor"
+            }
+          ]
+        },
+        "Model": {
+          "label": "ChatModel",
+          "links": [
+            {
+              "text": "ChatModel",
+              "symbol": "ChatModel"
+            }
+          ]
+        },
+        "API": {
+          "label": "模型服务",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        }
+      },
+      "messages": [
+        {
+          "from": "App",
+          "to": "Spec",
+          "label": "stream().content()",
+          "links": [
+            {
+              "text": "stream",
+              "symbol": "ChatClientRequestSpec",
+              "method": "stream()"
+            },
+            {
+              "text": "content",
+              "symbol": "StreamResponseSpec",
+              "method": "content()"
+            }
+          ]
+        },
+        {
+          "from": "Spec",
+          "to": "App",
+          "label": "Flux 字符串流（此时不请求模型）",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "App",
+          "to": "Flux",
+          "label": "subscribe(subscriber)",
+          "links": [
+            {
+              "text": "subscribe",
+              "symbol": "Flux",
+              "method": "subscribe(Subscriber)"
+            }
+          ]
+        },
+        {
+          "from": "Flux",
+          "to": "Chain",
+          "label": "订阅时执行 nextStream(request)",
+          "links": [
+            {
+              "text": "nextStream",
+              "symbol": "StreamAdvisorChain",
+              "method": "nextStream(request)"
+            }
+          ]
+        },
+        {
+          "from": "Chain",
+          "to": "Advisor",
+          "label": "adviseStream(request, chain)",
+          "links": [
+            {
+              "text": "adviseStream",
+              "symbol": "StreamAdvisor",
+              "method": "adviseStream(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "Advisor",
+          "to": "Chain",
+          "label": "nextStream(增强后的请求)",
+          "links": [
+            {
+              "text": "nextStream",
+              "symbol": "StreamAdvisorChain",
+              "method": "nextStream(request)"
+            }
+          ]
+        },
+        {
+          "from": "Chain",
+          "to": "Terminal",
+          "label": "adviseStream(request, chain)",
+          "links": [
+            {
+              "text": "adviseStream",
+              "symbol": "ChatModelStreamAdvisor",
+              "method": "adviseStream(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "Terminal",
+          "to": "Model",
+          "label": "stream(Prompt)",
+          "links": [
+            {
+              "text": "stream",
+              "symbol": "ChatModel",
+              "method": "stream(Prompt)"
+            }
+          ]
+        },
+        {
+          "from": "Model",
+          "to": "API",
+          "label": "流式模型请求",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "API",
+          "to": "Model",
+          "label": "增量响应事件",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Model",
+          "to": "Terminal",
+          "label": "onNext(ChatResponse)",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Terminal",
+          "to": "Advisor",
+          "label": "onNext(ChatClientResponse，经链传播)",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Flux",
+          "label": "onNext(处理后的分块，经链传播)",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Flux",
+          "to": "App",
+          "label": "onNext(文本片段)",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "API",
+          "to": "Model",
+          "label": "流结束事件",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Model",
+          "to": "Flux",
+          "label": "onComplete（沿下游响应流传播）",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Flux",
+          "to": "App",
+          "label": "onComplete()",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        }
+      ]
+    },
+    {
+      "sourceHash": "1614c05e003fae7d192e79d718990b49e15c53d7092304902a858f20a2da714c",
+      "participants": {
+        "App": {
+          "label": "应用",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Advisor": {
+          "label": "MessageChatMemoryAdvisor",
+          "links": [
+            {
+              "text": "MessageChatMemoryAdvisor",
+              "symbol": "MessageChatMemoryAdvisor"
+            }
+          ]
+        },
+        "Memory": {
+          "label": "MessageWindowChatMemory",
+          "links": [
+            {
+              "text": "MessageWindowChatMemory",
+              "symbol": "MessageWindowChatMemory"
+            }
+          ]
+        },
+        "Repo": {
+          "label": "ChatMemoryRepository",
+          "links": [
+            {
+              "text": "ChatMemoryRepository",
+              "symbol": "ChatMemoryRepository"
+            }
+          ]
+        },
+        "Next": {
+          "label": "下游 Advisor 链 / 模型",
+          "links": [
+            {
+              "text": "Advisor",
+              "symbol": "Advisor"
+            }
+          ]
+        }
+      },
+      "messages": [
+        {
+          "from": "App",
+          "to": "Advisor",
+          "label": "请求进入 adviseCall（含 conversationId）",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Memory",
+          "label": "get(conversationId)",
+          "links": [
+            {
+              "text": "get",
+              "symbol": "MessageWindowChatMemory",
+              "method": "get(conversationId)"
+            }
+          ]
+        },
+        {
+          "from": "Memory",
+          "to": "Repo",
+          "label": "findByConversationId(id)",
+          "links": [
+            {
+              "text": "findByConversationId",
+              "symbol": "ChatMemoryRepository",
+              "method": "findByConversationId(id)"
+            }
+          ]
+        },
+        {
+          "from": "Repo",
+          "to": "Memory",
+          "label": "历史消息",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Memory",
+          "to": "Advisor",
+          "label": "历史消息",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Advisor",
+          "label": "避免重复拼接历史，系统消息移到最前",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Memory",
+          "label": "add(id, 最后用户或工具响应消息)",
+          "links": [
+            {
+              "text": "add",
+              "symbol": "ChatMemorySingle",
+              "method": "add(String,Message)"
+            }
+          ]
+        },
+        {
+          "from": "Memory",
+          "to": "Repo",
+          "label": "findByConversationId(id)",
+          "links": [
+            {
+              "text": "findByConversationId",
+              "symbol": "ChatMemoryRepository",
+              "method": "findByConversationId(id)"
+            }
+          ]
+        },
+        {
+          "from": "Repo",
+          "to": "Memory",
+          "label": "已存消息",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Memory",
+          "to": "Memory",
+          "label": "合并消息并裁剪窗口",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Memory",
+          "to": "Repo",
+          "label": "saveAll(id, processedMessages)",
+          "links": [
+            {
+              "text": "saveAll",
+              "symbol": "ChatMemoryRepository",
+              "method": "saveAll(id, messages)"
+            }
+          ]
+        },
+        {
+          "from": "Repo",
+          "to": "Memory",
+          "label": "完成",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Memory",
+          "to": "Advisor",
+          "label": "完成",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Next",
+          "label": "nextCall(带历史的请求)",
+          "links": [
+            {
+              "text": "nextCall",
+              "symbol": "CallAdvisorChain",
+              "method": "nextCall(request)"
+            }
+          ]
+        },
+        {
+          "from": "Next",
+          "to": "Advisor",
+          "label": "ChatClientResponse",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Advisor",
+          "label": "after：提取 AssistantMessage",
+          "links": [
+            {
+              "text": "after",
+              "symbol": "MessageChatMemoryAdvisor",
+              "method": "after(response, chain)"
+            }
+          ]
+        },
+        {
+          "from": "Advisor",
+          "to": "Memory",
+          "label": "add(id, assistantMessages)",
+          "links": [
+            {
+              "text": "add",
+              "symbol": "MessageWindowChatMemory",
+              "method": "add(conversationId, messages)"
+            }
+          ]
+        },
+        {
+          "from": "Memory",
+          "to": "Repo",
+          "label": "findByConversationId(id)",
+          "links": [
+            {
+              "text": "findByConversationId",
+              "symbol": "ChatMemoryRepository",
+              "method": "findByConversationId(id)"
+            }
+          ]
+        },
+        {
+          "from": "Repo",
+          "to": "Memory",
+          "label": "已存消息",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Memory",
+          "to": "Memory",
+          "label": "合并消息并裁剪窗口",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Memory",
+          "to": "Repo",
+          "label": "saveAll(id, processedMessages)",
+          "links": [
+            {
+              "text": "saveAll",
+              "symbol": "ChatMemoryRepository",
+              "method": "saveAll(id, messages)"
+            }
+          ]
+        },
+        {
+          "from": "Repo",
+          "to": "Memory",
+          "label": "完成",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Memory",
+          "to": "Advisor",
+          "label": "完成",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "App",
+          "label": "响应沿上游返回",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        }
+      ]
+    },
+    {
+      "sourceHash": "09d170d06a6a4c61c8fd18076089824a337b69564ec274924d4ad07b66f9a6f0",
+      "participants": {
+        "Up": {
+          "label": "上游 Advisor / ChatClient",
+          "links": [
+            {
+              "text": "ChatClient",
+              "symbol": "ChatClient"
+            },
+            {
+              "text": "Advisor",
+              "symbol": "Advisor"
+            }
+          ]
+        },
+        "Advisor": {
+          "label": "ToolCallingAdvisor",
+          "links": [
+            {
+              "text": "ToolCallingAdvisor",
+              "symbol": "ToolCallingAdvisor"
+            }
+          ]
+        },
+        "Next": {
+          "label": "下游链 / ChatModel",
+          "links": [
+            {
+              "text": "ChatModel",
+              "symbol": "ChatModel"
+            }
+          ]
+        },
+        "API": {
+          "label": "模型服务",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Manager": {
+          "label": "DefaultToolCallingManager",
+          "links": [
+            {
+              "text": "DefaultToolCallingManager",
+              "symbol": "DefaultToolCallingManager"
+            }
+          ]
+        },
+        "Callback": {
+          "label": "ToolCallback",
+          "links": [
+            {
+              "text": "ToolCallback",
+              "symbol": "ToolCallback"
+            }
+          ]
+        },
+        "Tool": {
+          "label": "Java 方法 / 函数 / MCP 服务",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        }
+      },
+      "messages": [
+        {
+          "from": "Up",
+          "to": "Advisor",
+          "label": "adviseCall(request, chain)",
+          "links": [
+            {
+              "text": "adviseCall",
+              "symbol": "ToolCallingAdvisor",
+              "method": "adviseCall(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "Advisor",
+          "to": "Next",
+          "label": "chain.copy(this).nextCall(request)",
+          "links": [
+            {
+              "text": "copy",
+              "symbol": "CallAdvisorChain",
+              "method": "copy(CallAdvisor)"
+            },
+            {
+              "text": "nextCall",
+              "symbol": "CallAdvisorChain",
+              "method": "nextCall(request)"
+            }
+          ]
+        },
+        {
+          "from": "Next",
+          "to": "API",
+          "label": "Prompt + 工具定义",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "API",
+          "to": "Next",
+          "label": "文本或工具调用（名称、参数）",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Next",
+          "to": "Advisor",
+          "label": "ChatClientResponse",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Manager",
+          "label": "executeToolCalls(完整轮次历史, response)",
+          "links": [
+            {
+              "text": "executeToolCalls",
+              "symbol": "DefaultToolCallingManager",
+              "method": "executeToolCalls(prompt, response)"
+            }
+          ]
+        },
+        {
+          "from": "Manager",
+          "to": "Callback",
+          "label": "call(toolInput, toolContext)",
+          "links": [
+            {
+              "text": "call",
+              "symbol": "ToolCallback",
+              "method": "call(toolInput, toolContext)"
+            }
+          ]
+        },
+        {
+          "from": "Callback",
+          "to": "Tool",
+          "label": "执行本地逻辑或远端调用",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Tool",
+          "to": "Callback",
+          "label": "执行结果",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Callback",
+          "to": "Manager",
+          "label": "序列化结果",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Manager",
+          "to": "Advisor",
+          "label": "ToolExecutionResult",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Advisor",
+          "label": "用工具结果构造响应并结束循环",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Advisor",
+          "label": "更新历史，包含助手工具调用与 ToolResponseMessage",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Advisor",
+          "label": "结束循环",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Advisor",
+          "to": "Up",
+          "label": "汇总 usage 后返回最终响应",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        }
+      ]
+    },
+    {
+      "sourceHash": "5be7becfebac7be146c842564032d920a341240275cc1f436bdcc97a88090423",
+      "participants": {
+        "Up": {
+          "label": "ChatClient / 上游链",
+          "links": [
+            {
+              "text": "ChatClient",
+              "symbol": "ChatClient"
+            }
+          ]
+        },
+        "QA": {
+          "label": "QuestionAnswerAdvisor",
+          "links": [
+            {
+              "text": "QuestionAnswerAdvisor",
+              "symbol": "QuestionAnswerAdvisor"
+            }
+          ]
+        },
+        "Store": {
+          "label": "PgVectorStore",
+          "links": [
+            {
+              "text": "PgVectorStore",
+              "symbol": "PgVectorStore"
+            }
+          ]
+        },
+        "Embed": {
+          "label": "EmbeddingModel",
+          "links": [
+            {
+              "text": "EmbeddingModel",
+              "symbol": "EmbeddingModel"
+            }
+          ]
+        },
+        "DB": {
+          "label": "PostgreSQL + pgvector",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Next": {
+          "label": "下游链 / ChatModel",
+          "links": [
+            {
+              "text": "ChatModel",
+              "symbol": "ChatModel"
+            }
+          ]
+        }
+      },
+      "messages": [
+        {
+          "from": "Up",
+          "to": "QA",
+          "label": "adviseCall(request, chain)",
+          "links": [
+            {
+              "text": "adviseCall",
+              "symbol": "BaseAdvisor",
+              "method": "adviseCall(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "QA",
+          "to": "QA",
+          "label": "before(request, chain)",
+          "links": [
+            {
+              "text": "before",
+              "symbol": "QuestionAnswerAdvisor",
+              "method": "before(request, chain)"
+            }
+          ]
+        },
+        {
+          "from": "QA",
+          "to": "QA",
+          "label": "从用户问题与过滤条件构建 SearchRequest",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "QA",
+          "to": "Store",
+          "label": "similaritySearch(searchRequest)",
+          "links": [
+            {
+              "text": "similaritySearch",
+              "symbol": "VectorStore",
+              "method": "similaritySearch(request)"
+            }
+          ]
+        },
+        {
+          "from": "Store",
+          "to": "Embed",
+          "label": "embed(query)",
+          "links": [
+            {
+              "text": "embed",
+              "symbol": "EmbeddingModel",
+              "method": "embed(String)"
+            }
+          ]
+        },
+        {
+          "from": "Embed",
+          "to": "Store",
+          "label": "查询向量",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Store",
+          "to": "DB",
+          "label": "向量相似度检索 + 元数据过滤",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "DB",
+          "to": "Store",
+          "label": "匹配记录",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Store",
+          "to": "QA",
+          "label": "List of Document",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "QA",
+          "to": "QA",
+          "label": "拼接上下文，增强用户消息",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "QA",
+          "to": "QA",
+          "label": "context 保存 qa_retrieved_documents",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "QA",
+          "to": "Next",
+          "label": "nextCall(增强后的请求)",
+          "links": [
+            {
+              "text": "nextCall",
+              "symbol": "CallAdvisorChain",
+              "method": "nextCall(request)"
+            }
+          ]
+        },
+        {
+          "from": "Next",
+          "to": "QA",
+          "label": "ChatClientResponse",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "QA",
+          "to": "QA",
+          "label": "after：文档写入 ChatResponse metadata",
+          "links": [
+            {
+              "text": "after",
+              "symbol": "QuestionAnswerAdvisor",
+              "method": "after(response, chain)"
+            }
+          ]
+        },
+        {
+          "from": "QA",
+          "to": "Up",
+          "label": "带检索文档 metadata 的响应",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        }
+      ]
+    },
+    {
+      "sourceHash": "efe9cf6fa8b8404548324300c4ec74431259398cf97cd55f0b1f833c43742ddb",
+      "participants": {
+        "User": {
+          "label": "调用方",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Controller": {
+          "label": "KnowledgeController",
+          "links": [
+            {
+              "text": "KnowledgeController",
+              "symbol": "KnowledgeController"
+            }
+          ]
+        },
+        "Splitter": {
+          "label": "TokenTextSplitter",
+          "links": [
+            {
+              "text": "TokenTextSplitter",
+              "symbol": "TokenTextSplitter"
+            }
+          ]
+        },
+        "Store": {
+          "label": "PgVectorStore",
+          "links": [
+            {
+              "text": "PgVectorStore",
+              "symbol": "PgVectorStore"
+            }
+          ]
+        },
+        "Embed": {
+          "label": "EmbeddingModel",
+          "links": [
+            {
+              "text": "EmbeddingModel",
+              "symbol": "EmbeddingModel"
+            }
+          ]
+        },
+        "DB": {
+          "label": "PostgreSQL + pgvector",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        }
+      },
+      "messages": [
+        {
+          "from": "User",
+          "to": "Controller",
+          "label": "POST /knowledge/ingest",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "Splitter",
+          "label": "apply(documents)",
+          "links": [
+            {
+              "text": "apply",
+              "symbol": "TextSplitter",
+              "method": "apply(List)"
+            }
+          ]
+        },
+        {
+          "from": "Splitter",
+          "to": "Controller",
+          "label": "文档片段",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "Controller",
+          "label": "设置固定 UUID 与元数据",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "Store",
+          "label": "add(chunks)",
+          "links": [
+            {
+              "text": "add",
+              "symbol": "VectorStore",
+              "method": "add(documents)"
+            }
+          ]
+        },
+        {
+          "from": "Store",
+          "to": "Embed",
+          "label": "文档批量向量化",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Embed",
+          "to": "Store",
+          "label": "文档向量",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Store",
+          "to": "DB",
+          "label": "upsert 片段、元数据与向量",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "DB",
+          "to": "Store",
+          "label": "完成",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Store",
+          "to": "Controller",
+          "label": "完成",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "User",
+          "label": "chunks 数量",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        }
+      ]
+    },
+    {
+      "sourceHash": "7acbb30796f043e39c537b705dd27a1ade69f66c536426c150c507ffa473de7a",
+      "participants": {
+        "User": {
+          "label": "调用方",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Controller": {
+          "label": "KnowledgeController",
+          "links": [
+            {
+              "text": "KnowledgeController",
+              "symbol": "KnowledgeController"
+            }
+          ]
+        },
+        "Store": {
+          "label": "PgVectorStore",
+          "links": [
+            {
+              "text": "PgVectorStore",
+              "symbol": "PgVectorStore"
+            }
+          ]
+        },
+        "Embed": {
+          "label": "EmbeddingModel",
+          "links": [
+            {
+              "text": "EmbeddingModel",
+              "symbol": "EmbeddingModel"
+            }
+          ]
+        },
+        "DB": {
+          "label": "PostgreSQL + pgvector",
+          "reason": "外部服务、调用方或聚合流程；不是独立 Java 类型"
+        },
+        "Client": {
+          "label": "ChatClient / Advisor 链 / 模型",
+          "links": [
+            {
+              "text": "ChatClient",
+              "symbol": "ChatClient"
+            },
+            {
+              "text": "Advisor",
+              "symbol": "Advisor"
+            }
+          ]
+        }
+      },
+      "messages": [
+        {
+          "from": "User",
+          "to": "Controller",
+          "label": "POST /knowledge/ask",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "Store",
+          "label": "similaritySearch(query, topK, threshold=0.3)",
+          "links": [
+            {
+              "text": "similaritySearch",
+              "symbol": "VectorStore",
+              "method": "similaritySearch(request)"
+            }
+          ]
+        },
+        {
+          "from": "Store",
+          "to": "Embed",
+          "label": "embed(query)",
+          "links": [
+            {
+              "text": "embed",
+              "symbol": "EmbeddingModel",
+              "method": "embed(String)"
+            }
+          ]
+        },
+        {
+          "from": "Embed",
+          "to": "Store",
+          "label": "查询向量",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Store",
+          "to": "DB",
+          "label": "检索相似片段",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "DB",
+          "to": "Store",
+          "label": "匹配记录",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Store",
+          "to": "Controller",
+          "label": "hits",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "User",
+          "label": "资料不足，无法回答 + 空 sources",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "Controller",
+          "label": "组装 sources 与带片段 ID 的 context",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "Client",
+          "label": "system(...).user(Consumer).call().content()",
+          "links": [
+            {
+              "text": "system",
+              "symbol": "ChatClientRequestSpec",
+              "method": "system(String)"
+            },
+            {
+              "text": "user",
+              "symbol": "ChatClientRequestSpec",
+              "method": "user(Consumer)"
+            },
+            {
+              "text": "call",
+              "symbol": "ChatClientRequestSpec",
+              "method": "call()"
+            },
+            {
+              "text": "content",
+              "symbol": "CallResponseSpec",
+              "method": "content()"
+            }
+          ]
+        },
+        {
+          "from": "Client",
+          "to": "Controller",
+          "label": "answer",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        },
+        {
+          "from": "Controller",
+          "to": "User",
+          "label": "Answer(answer, sources)",
+          "reason": "返回值、事件或概念步骤；未显示可精确映射的方法调用"
+        }
+      ]
+    }
+  ]
+}

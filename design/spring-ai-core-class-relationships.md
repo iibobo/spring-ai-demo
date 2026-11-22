@@ -2,6 +2,8 @@
 
 本文以本仓库使用的 **Spring AI 2.0.2** 为基础，展示核心接口、实现类之间的关系，以及各自的主要职责和核心方法。
 
+配套阅读：[核心调用时序图](spring-ai-core-sequences.md) · [时序图交互页面](spring-ai-core-sequences.html)。
+
 ## 查看彩色类图
 
 用浏览器打开同目录的 [Mermaid.js 类图展示页面](spring-ai-core-class-relationships.html)，可切换六张类图、缩放、循环切换展示模式、导出带样式的 SVG。页面使用本地 Mermaid.js 12.3.0 运行库，无需联网；分享页面时请同时保留 `assets/` 文件夹。

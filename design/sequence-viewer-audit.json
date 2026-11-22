@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-22",
+  "htmlSha256": "a03864cf9aa33f34f1e45f9b3db1e3faa22a573455bf3c6807db45fedf8f6ea4",
+  "regeneration": "byte-identical with installed skill",
+  "sourceMap": "spring-ai-sequence-source-map.json",
+  "renderedDiagrams": 7,
+  "expectedLinks": [
+    29,
+    18,
+    18,
+    17,
+    16,
+    10,
+    16
+  ],
+  "observedLinks": [
+    29,
+    18,
+    18,
+    17,
+    16,
+    10,
+    16
+  ],
+  "totalLinks": 124,
+  "initialScale": "71%",
+  "actorHeightSvg": 65,
+  "mirroredActors": true,
+  "portableResources": "verified from separate directory",
+  "exportedSvgLinks": 16,
+  "generatorTests": 9,
+  "pluginHttpChecks": 325,
+  "pluginBrowserScenarios": 13,
+  "jvmDeclarationsVerified": 61,
+  "projectClassSourceVerified": "dev.learning.chapter.KnowledgeController",
+  "ideaOpenedAcceptance": {
+    "automaticOpened": 120,
+    "automaticTotal": 124,
+    "ambiguous": 4,
+    "notFound": 0,
+    "manualOpenedAfterCandidateSelection": 4,
+    "automaticReport": "sequence-source-open-audit.json",
+    "manualReport": "sequence-source-manual-open-audit.json",
+    "navigationDependencyImport": "Imported existing source-navigation/pom.xml into IDEA Maven projects"
+  },
+  "canonicalSkillSource": "/Users/lzp/Projects/skills/skills/engineering/render-sequence-diagrams",
+  "navigationGestures": {
+    "mode": "native touch/trackpad scroll; frame-based mouse drag inertia",
+    "mouseDrag": "both directions verified in browser, scene remains selected while browsing labels",
+    "touchAndTrackpad": "native browser handling; physical devices not exercised",
+    "reducedMotion": "extra inertia disabled; regression tested"
+  }
+}

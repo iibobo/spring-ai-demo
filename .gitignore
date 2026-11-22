@@ -7,3 +7,4 @@
 **/__pycache__/
 logs/
 .agents/
+diagram-source-navigator/

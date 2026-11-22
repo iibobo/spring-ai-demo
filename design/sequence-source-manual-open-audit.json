@@ -1,0 +1,43 @@
+{
+  "verification": "Observed via native Chrome and IDEA UI",
+  "selectedSource": "chapter-07-rag/src/main/java/dev/learning/chapter/KnowledgeController.java",
+  "automaticReport": "sequence-source-open-audit.json",
+  "results": [
+    {
+      "scene": 6,
+      "position": "top",
+      "className": "dev.learning.chapter.KnowledgeController",
+      "initialStatus": "ambiguous",
+      "selectedCandidate": "chapter-07-rag",
+      "finalStatus": "opened",
+      "evidence": "Chrome showed 已在 IDEA 打开; IDEA editor window identified chapter-07-rag"
+    },
+    {
+      "scene": 6,
+      "position": "bottom",
+      "className": "dev.learning.chapter.KnowledgeController",
+      "initialStatus": "ambiguous",
+      "selectedCandidate": "chapter-07-rag",
+      "finalStatus": "opened",
+      "evidence": "Chrome showed 已在 IDEA 打开; IDEA editor window identified chapter-07-rag"
+    },
+    {
+      "scene": 7,
+      "position": "top",
+      "className": "dev.learning.chapter.KnowledgeController",
+      "initialStatus": "ambiguous",
+      "selectedCandidate": "chapter-07-rag",
+      "finalStatus": "opened",
+      "evidence": "Chrome showed 已在 IDEA 打开; IDEA editor window identified chapter-07-rag"
+    },
+    {
+      "scene": 7,
+      "position": "bottom",
+      "className": "dev.learning.chapter.KnowledgeController",
+      "initialStatus": "ambiguous",
+      "selectedCandidate": "chapter-07-rag",
+      "finalStatus": "opened",
+      "evidence": "Chrome showed 已在 IDEA 打开; IDEA editor window identified chapter-07-rag"
+    }
+  ]
+}

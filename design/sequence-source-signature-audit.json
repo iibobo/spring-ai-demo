@@ -1,0 +1,871 @@
+{
+  "verification": "JVM declarations only; does not establish IDEA indexing or actual navigation",
+  "total": 61,
+  "verified": 61,
+  "results": [
+    {
+      "label": "ChatClient",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient",
+        "methods": {
+          "prompt()": {
+            "className": "org.springframework.ai.chat.client.ChatClient",
+            "methodName": "prompt",
+            "parameterTypes": []
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatClient.prompt()",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient",
+        "methodName": "prompt",
+        "parameterTypes": []
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatClientRequestSpec",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methods": {
+          "user(String)": {
+            "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+            "methodName": "user",
+            "parameterTypes": [
+              "java.lang.String"
+            ]
+          },
+          "call()": {
+            "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+            "methodName": "call",
+            "parameterTypes": []
+          },
+          "user(Consumer)": {
+            "methodName": "user",
+            "parameterTypes": [
+              "java.util.function.Consumer"
+            ]
+          },
+          "system(String)": {
+            "methodName": "system",
+            "parameterTypes": [
+              "java.lang.String"
+            ]
+          },
+          "stream()": {
+            "methodName": "stream",
+            "parameterTypes": []
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatClientRequestSpec.user(String)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "user",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatClientRequestSpec.call()",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "call",
+        "parameterTypes": []
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatClientRequestSpec.user(Consumer)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "user",
+        "parameterTypes": [
+          "java.util.function.Consumer"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatClientRequestSpec.system(String)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "system",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatClientRequestSpec.stream()",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.ChatClientRequestSpec",
+        "methodName": "stream",
+        "parameterTypes": []
+      },
+      "status": "verified"
+    },
+    {
+      "label": "CallResponseSpec",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+        "methods": {
+          "content()": {
+            "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+            "methodName": "content",
+            "parameterTypes": []
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "CallResponseSpec.content()",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.CallResponseSpec",
+        "methodName": "content",
+        "parameterTypes": []
+      },
+      "status": "verified"
+    },
+    {
+      "label": "StreamResponseSpec",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec",
+        "methods": {
+          "content()": {
+            "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec",
+            "methodName": "content",
+            "parameterTypes": []
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "StreamResponseSpec.content()",
+      "target": {
+        "className": "org.springframework.ai.chat.client.ChatClient.StreamResponseSpec",
+        "methodName": "content",
+        "parameterTypes": []
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatModel",
+      "target": {
+        "className": "org.springframework.ai.chat.model.ChatModel",
+        "methods": {
+          "call(Prompt)": {
+            "className": "org.springframework.ai.chat.model.ChatModel",
+            "methodName": "call",
+            "parameterTypes": [
+              "org.springframework.ai.chat.prompt.Prompt"
+            ]
+          },
+          "stream(Prompt)": {
+            "className": "org.springframework.ai.chat.model.ChatModel",
+            "methodName": "stream",
+            "parameterTypes": [
+              "org.springframework.ai.chat.prompt.Prompt"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatModel.call(Prompt)",
+      "target": {
+        "className": "org.springframework.ai.chat.model.ChatModel",
+        "methodName": "call",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatModel.stream(Prompt)",
+      "target": {
+        "className": "org.springframework.ai.chat.model.ChatModel",
+        "methodName": "stream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "Advisor",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.Advisor",
+        "methods": {}
+      },
+      "status": "verified"
+    },
+    {
+      "label": "StreamAdvisor",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor",
+        "methods": {
+          "adviseStream(request, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor",
+            "methodName": "adviseStream",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest",
+              "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "StreamAdvisor.adviseStream(request, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisor",
+        "methodName": "adviseStream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "BaseAdvisor",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+        "methods": {
+          "before(request, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+            "methodName": "before",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest",
+              "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+            ]
+          },
+          "after(response, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+            "methodName": "after",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientResponse",
+              "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+            ]
+          },
+          "adviseCall(request, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+            "methodName": "adviseCall",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest",
+              "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "BaseAdvisor.before(request, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+        "methodName": "before",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "BaseAdvisor.after(response, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+        "methodName": "after",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientResponse",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "BaseAdvisor.adviseCall(request, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.BaseAdvisor",
+        "methodName": "adviseCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "MessageChatMemoryAdvisor",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+        "methods": {
+          "after(response, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+            "methodName": "after",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientResponse",
+              "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "MessageChatMemoryAdvisor.after(response, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor",
+        "methodName": "after",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientResponse",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "QuestionAnswerAdvisor",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+        "methods": {
+          "before(request, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+            "methodName": "before",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest",
+              "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+            ]
+          },
+          "after(response, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+            "methodName": "after",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientResponse",
+              "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "QuestionAnswerAdvisor.before(request, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+        "methodName": "before",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "QuestionAnswerAdvisor.after(response, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor",
+        "methodName": "after",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientResponse",
+          "org.springframework.ai.chat.client.advisor.api.AdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ToolCallingAdvisor",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+        "methods": {
+          "adviseCall(request, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+            "methodName": "adviseCall",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest",
+              "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ToolCallingAdvisor.adviseCall(request, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.ToolCallingAdvisor",
+        "methodName": "adviseCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatModelCallAdvisor",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor",
+        "methods": {
+          "adviseCall(request, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor",
+            "methodName": "adviseCall",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest",
+              "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatModelCallAdvisor.adviseCall(request, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor",
+        "methodName": "adviseCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatModelStreamAdvisor",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor",
+        "methods": {
+          "adviseStream(request, chain)": {
+            "className": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor",
+            "methodName": "adviseStream",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest",
+              "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatModelStreamAdvisor.adviseStream(request, chain)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor",
+        "methodName": "adviseStream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest",
+          "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "CallAdvisorChain",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain",
+        "methods": {
+          "nextCall(request)": {
+            "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain",
+            "methodName": "nextCall",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest"
+            ]
+          },
+          "copy(CallAdvisor)": {
+            "methodName": "copy",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.advisor.api.CallAdvisor"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "CallAdvisorChain.nextCall(request)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain",
+        "methodName": "nextCall",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "CallAdvisorChain.copy(CallAdvisor)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.CallAdvisorChain",
+        "methodName": "copy",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.advisor.api.CallAdvisor"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "StreamAdvisorChain",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain",
+        "methods": {
+          "nextStream(request)": {
+            "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain",
+            "methodName": "nextStream",
+            "parameterTypes": [
+              "org.springframework.ai.chat.client.ChatClientRequest"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "StreamAdvisorChain.nextStream(request)",
+      "target": {
+        "className": "org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain",
+        "methodName": "nextStream",
+        "parameterTypes": [
+          "org.springframework.ai.chat.client.ChatClientRequest"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "MessageWindowChatMemory",
+      "target": {
+        "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+        "methods": {
+          "add(conversationId, messages)": {
+            "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+            "methodName": "add",
+            "parameterTypes": [
+              "java.lang.String",
+              "java.util.List"
+            ]
+          },
+          "get(conversationId)": {
+            "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+            "methodName": "get",
+            "parameterTypes": [
+              "java.lang.String"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "MessageWindowChatMemory.add(conversationId, messages)",
+      "target": {
+        "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+        "methodName": "add",
+        "parameterTypes": [
+          "java.lang.String",
+          "java.util.List"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "MessageWindowChatMemory.get(conversationId)",
+      "target": {
+        "className": "org.springframework.ai.chat.memory.MessageWindowChatMemory",
+        "methodName": "get",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatMemoryRepository",
+      "target": {
+        "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+        "methods": {
+          "findByConversationId(id)": {
+            "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+            "methodName": "findByConversationId",
+            "parameterTypes": [
+              "java.lang.String"
+            ]
+          },
+          "saveAll(id, messages)": {
+            "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+            "methodName": "saveAll",
+            "parameterTypes": [
+              "java.lang.String",
+              "java.util.List"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatMemoryRepository.findByConversationId(id)",
+      "target": {
+        "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+        "methodName": "findByConversationId",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatMemoryRepository.saveAll(id, messages)",
+      "target": {
+        "className": "org.springframework.ai.chat.memory.ChatMemoryRepository",
+        "methodName": "saveAll",
+        "parameterTypes": [
+          "java.lang.String",
+          "java.util.List"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "DefaultToolCallingManager",
+      "target": {
+        "className": "org.springframework.ai.model.tool.DefaultToolCallingManager",
+        "methods": {
+          "executeToolCalls(prompt, response)": {
+            "className": "org.springframework.ai.model.tool.DefaultToolCallingManager",
+            "methodName": "executeToolCalls",
+            "parameterTypes": [
+              "org.springframework.ai.chat.prompt.Prompt",
+              "org.springframework.ai.chat.model.ChatResponse"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "DefaultToolCallingManager.executeToolCalls(prompt, response)",
+      "target": {
+        "className": "org.springframework.ai.model.tool.DefaultToolCallingManager",
+        "methodName": "executeToolCalls",
+        "parameterTypes": [
+          "org.springframework.ai.chat.prompt.Prompt",
+          "org.springframework.ai.chat.model.ChatResponse"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ToolCallback",
+      "target": {
+        "className": "org.springframework.ai.tool.ToolCallback",
+        "methods": {
+          "call(toolInput, toolContext)": {
+            "className": "org.springframework.ai.tool.ToolCallback",
+            "methodName": "call",
+            "parameterTypes": [
+              "java.lang.String",
+              "org.springframework.ai.chat.model.ToolContext"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ToolCallback.call(toolInput, toolContext)",
+      "target": {
+        "className": "org.springframework.ai.tool.ToolCallback",
+        "methodName": "call",
+        "parameterTypes": [
+          "java.lang.String",
+          "org.springframework.ai.chat.model.ToolContext"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "VectorStore",
+      "target": {
+        "className": "org.springframework.ai.vectorstore.VectorStore",
+        "methods": {
+          "add(documents)": {
+            "className": "org.springframework.ai.vectorstore.VectorStore",
+            "methodName": "add",
+            "parameterTypes": [
+              "java.util.List"
+            ]
+          },
+          "similaritySearch(request)": {
+            "className": "org.springframework.ai.vectorstore.VectorStoreRetriever",
+            "methodName": "similaritySearch",
+            "parameterTypes": [
+              "org.springframework.ai.vectorstore.SearchRequest"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "VectorStore.add(documents)",
+      "target": {
+        "className": "org.springframework.ai.vectorstore.VectorStore",
+        "methodName": "add",
+        "parameterTypes": [
+          "java.util.List"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "VectorStore.similaritySearch(request)",
+      "target": {
+        "className": "org.springframework.ai.vectorstore.VectorStoreRetriever",
+        "methodName": "similaritySearch",
+        "parameterTypes": [
+          "org.springframework.ai.vectorstore.SearchRequest"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "PgVectorStore",
+      "target": {
+        "className": "org.springframework.ai.vectorstore.pgvector.PgVectorStore",
+        "methods": {}
+      },
+      "status": "verified"
+    },
+    {
+      "label": "EmbeddingModel",
+      "target": {
+        "className": "org.springframework.ai.embedding.EmbeddingModel",
+        "methods": {
+          "embed(String)": {
+            "className": "org.springframework.ai.embedding.EmbeddingModel",
+            "methodName": "embed",
+            "parameterTypes": [
+              "java.lang.String"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "EmbeddingModel.embed(String)",
+      "target": {
+        "className": "org.springframework.ai.embedding.EmbeddingModel",
+        "methodName": "embed",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "TokenTextSplitter",
+      "target": {
+        "className": "org.springframework.ai.transformer.splitter.TokenTextSplitter",
+        "methods": {}
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatMemorySingle",
+      "target": {
+        "className": "org.springframework.ai.chat.memory.ChatMemory",
+        "methods": {
+          "add(String,Message)": {
+            "methodName": "add",
+            "parameterTypes": [
+              "java.lang.String",
+              "org.springframework.ai.chat.messages.Message"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "ChatMemorySingle.add(String,Message)",
+      "target": {
+        "className": "org.springframework.ai.chat.memory.ChatMemory",
+        "methodName": "add",
+        "parameterTypes": [
+          "java.lang.String",
+          "org.springframework.ai.chat.messages.Message"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "TextSplitter",
+      "target": {
+        "className": "org.springframework.ai.transformer.splitter.TextSplitter",
+        "methods": {
+          "apply(List)": {
+            "methodName": "apply",
+            "parameterTypes": [
+              "java.util.List"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "TextSplitter.apply(List)",
+      "target": {
+        "className": "org.springframework.ai.transformer.splitter.TextSplitter",
+        "methodName": "apply",
+        "parameterTypes": [
+          "java.util.List"
+        ]
+      },
+      "status": "verified"
+    },
+    {
+      "label": "Flux",
+      "target": {
+        "className": "reactor.core.publisher.Flux",
+        "methods": {
+          "subscribe(Subscriber)": {
+            "methodName": "subscribe",
+            "parameterTypes": [
+              "org.reactivestreams.Subscriber"
+            ]
+          }
+        }
+      },
+      "status": "verified"
+    },
+    {
+      "label": "Flux.subscribe(Subscriber)",
+      "target": {
+        "className": "reactor.core.publisher.Flux",
+        "methodName": "subscribe",
+        "parameterTypes": [
+          "org.reactivestreams.Subscriber"
+        ]
+      },
+      "status": "verified"
+    }
+  ]
+}
