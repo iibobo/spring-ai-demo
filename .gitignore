@@ -6,5 +6,11 @@
 .mvn/apache-maven-*/
 **/__pycache__/
 logs/
+# Track the project skill while keeping other local agent files private.
 .agents/
-diagram-source-navigator/
+!.agents/
+.agents/*
+!.agents/skills/
+.agents/skills/*
+!.agents/skills/render-class-diagrams/
+!.agents/skills/render-class-diagrams/**

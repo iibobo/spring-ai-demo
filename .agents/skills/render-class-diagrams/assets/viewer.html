@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>订单处理类图</title>
+<style>
+:root{color-scheme:light;--ink:#292735;--muted:#696575;--line:#d9d5e5;--accent:#6949a3;--surface:#f6f5fa}
+*{box-sizing:border-box}body{margin:0;background:var(--surface);color:var(--ink);font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px}
+header{padding:28px 32px 22px;background:#fff;border-bottom:1px solid var(--line)}h1{font-size:26px;line-height:1.4;margin:0 0 8px;font-weight:650}header p{color:var(--muted);margin:0;line-height:1.7}header a{color:var(--accent)}
+main{overflow-anchor:none;padding:20px 24px 28px;max-width:2000px;margin:auto}nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}button{font:inherit;color:inherit;border:1px solid var(--line);background:#fff;padding:9px 13px;border-radius:5px;cursor:pointer}button:hover{border-color:var(--accent);background:#f2eef9}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #6949a3;outline-offset:3px}button[aria-selected="true"]{background:#6949a3;border-color:#6949a3;color:white}button:disabled{opacity:.45;cursor:wait}
+.panel{background:white;border:1px solid var(--line);border-radius:7px;overflow:hidden}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:16px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}h2{font-size:18px;margin:0}.controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.controls button{padding:6px 10px;font-size:14px}output{min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
+.legend{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eeecf3;color:#565161;font-size:13px}.legend span{display:inline-flex;align-items:center;gap:7px}.legend svg{width:52px;height:18px;overflow:visible}.legend .swatch{height:13px;width:18px;border:1px solid #8055ba;background:#dcd0f3}.legend .interface{background:#e7f2ff;border-color:#3d78a8}.legend .abstract{background:#fff0dd;border-color:#b67526}.legend .note{background:#fff5ad;border-color:#b5a842}
+.viewport{height:70vh;min-height:440px;overflow:auto;padding:24px;background:#fff;overscroll-behavior:contain}.canvas{margin:auto}.canvas>svg{display:block;max-width:none!important;height:100%;width:100%}#status{color:var(--muted);padding:22px;text-align:center;line-height:1.8}details{margin-top:16px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:12px 16px}summary{cursor:pointer;color:var(--accent)}pre{overflow:auto;line-height:1.6;font-size:13px;tab-size:4;padding:12px 0;margin-bottom:0}footer{padding-top:14px;font-size:13px;color:var(--muted);line-height:1.8}footer a{color:var(--accent)}[hidden]{display:none!important}
+@media(max-width:640px){header{padding:20px 16px}h1{font-size:22px}main{padding:14px 10px}nav button{font-size:13px;padding:8px}.toolbar{padding:12px}.viewport{padding:12px;min-height:380px;height:65vh}.legend{padding:10px 12px;gap:10px}h2{font-size:16px}}
+@media print{body{background:white}header{padding:10px}nav,.controls,details,footer{display:none}.panel{border:0}.viewport{height:auto;min-height:0;padding:0;overflow:visible}.canvas{max-width:100%}.canvas>svg{height:auto}.legend{font-size:10px}}
+.method-legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;padding:10px 18px;border-bottom:1px solid #eeecf3;font-size:13px}.method-legend span{display:inline-flex;align-items:center;gap:7px}.method-legend i{font-style:normal;font-weight:700;font-family:monospace}.method-legend .build{color:#7C1CC4}.method-legend .configure{color:#946000}.method-legend .execute{color:#C21E32}.method-legend .read{color:#0057D9}.method-legend .write{color:#08753B}
+.viewport:fullscreen,.viewport.is-fullscreen{width:100vw;height:100dvh;min-height:0;max-height:none;border:0;border-radius:0;background:#fff}.viewport.is-fullscreen{position:fixed;inset:0;z-index:1000}.diagram-expanded{overflow:hidden}
+.collapsible-row{gap:12px;flex-wrap:nowrap}.row-content{display:flex;align-items:center;flex-wrap:wrap;gap:inherit;flex:1;min-width:0}.toolbar .row-content{justify-content:space-between;gap:12px}.row-toggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px;width:28px;height:28px;padding:4px;color:var(--muted);background:transparent;border-color:transparent}.row-toggle svg{width:16px;height:16px;overflow:visible}.row-toggle path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.row-toggle[aria-expanded="false"] svg{transform:rotate(180deg)}.collapsible-row.is-collapsed{padding:3px 12px;min-height:34px;justify-content:space-between}.row-summary{font-size:12px;color:var(--muted);font-weight:400}@media print{.row-toggle,.row-summary{display:none}}
+.fullscreen-zoom{display:none;max-width:calc(100vw - 24px);flex-wrap:wrap;justify-content:flex-end;position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:1100;align-items:center;gap:6px;padding:7px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 3px 16px #29273520}.fullscreen-zoom button{padding:7px 11px;font-size:14px}.viewport:fullscreen .fullscreen-zoom,.viewport.is-fullscreen .fullscreen-zoom{display:flex}@media(max-width:640px){.fullscreen-zoom{right:12px;bottom:12px;gap:4px;padding:5px}.fullscreen-zoom button{padding:8px 10px}}
+@media print{}
+.diagram-navigation{display:flex;align-items:center;gap:8px;margin-bottom:18px}.diagram-navigation nav{flex:1;min-width:0;margin:0}.nav-arrow{display:flex;align-items:center;justify-content:center;flex:0 0 32px;width:32px;height:32px;padding:6px;color:var(--accent)}.nav-arrow svg{width:16px;height:16px}.nav-arrow path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.viewport:fullscreen,.viewport.is-fullscreen{padding-top:80px}.viewport:fullscreen .diagram-navigation,.viewport.is-fullscreen .diagram-navigation{position:fixed;top:16px;left:20px;z-index:1100;max-width:calc(100vw - 40px);padding:6px;gap:5px;margin:0;border:1px solid var(--line);border-radius:8px;background:#fff;box-shadow:0 3px 16px #29273520}.viewport:fullscreen .diagram-navigation nav,.viewport.is-fullscreen .diagram-navigation nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;gap:4px}.viewport:fullscreen .diagram-navigation nav button,.viewport.is-fullscreen .diagram-navigation nav button{flex-shrink:0;padding:6px 8px;font-size:12px;white-space:nowrap}.viewport:fullscreen .nav-arrow,.viewport.is-fullscreen .nav-arrow{flex-basis:28px;width:28px;height:28px;padding:5px}@media(max-width:640px){.viewport:fullscreen,.viewport.is-fullscreen{padding-top:80px}.viewport:fullscreen .diagram-navigation,.viewport.is-fullscreen .diagram-navigation{top:12px;left:12px;max-width:calc(100vw - 24px)}}@media print{.diagram-navigation{display:none}}
+.method-legend .row-content>span{padding:3px 7px;border-radius:4px;background:#f7f6fb;border-bottom:3px solid currentColor;font-weight:600}
+main{padding-top:8px}.diagram-navigation{margin-bottom:8px}.viewport{position:relative}#legend-dock{position:sticky;top:0;z-index:20;height:0;width:min(300px,100%);margin-left:auto}#legend-dock>.collapsible-row{margin-bottom:6px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 2px 8px #29273512;max-height:50vh;overflow:auto}#legend-dock .row-summary{font-size:12px}#legend-dock .row-content{gap:12px}#legend-dock .row-toggle{align-self:flex-start}#legend-dock .collapsible-row:not(.is-collapsed){padding:12px}#legend-dock .legend{font-size:12px}#legend-dock .method-legend{font-size:12px}.viewport:fullscreen #legend-dock,.viewport.is-fullscreen #legend-dock{display:none}@media(max-width:640px){main{padding-top:6px}.diagram-navigation{margin-bottom:6px}#legend-dock{width:min(260px,100%)}}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}.header-copy{flex:1;min-width:0}header #legend-dock{position:static;height:auto;flex:0 0 420px;width:420px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0;align-items:start}header #legend-dock>.collapsible-row{margin:0}.toolbar{padding-top:6px;padding-bottom:6px}.toolbar .row-content{gap:8px}@media(max-width:800px){header{flex-direction:column;gap:12px}header #legend-dock{flex:0 0 auto;width:100%;max-width:none}.toolbar{padding-top:6px;padding-bottom:6px}}@media print{header #legend-dock{display:none}}
+header{padding:12px 24px;gap:16px}header h1{font-size:21px;line-height:1.3;margin-bottom:4px}header p{font-size:12px;line-height:1.5}#tabs button{font-size:12px;line-height:1.3;padding:5px 8px}.nav-arrow{width:26px;height:26px;flex-basis:26px;padding:4px}.toolbar{padding:4px 14px}.toolbar h2{font-size:14px;line-height:1.4}.toolbar .controls button{font-size:12px;line-height:1.3;padding:4px 8px}.toolbar output{font-size:12px;min-width:44px}.toolbar .row-content{gap:6px}header #legend-dock{position:relative;z-index:100}header #legend-dock>.collapsible-row,header #legend-dock>.collapsible-row.is-collapsed,header #legend-dock>.collapsible-row:not(.is-collapsed){position:relative;height:28px;min-height:28px;padding:0 7px;overflow:visible;align-items:center;justify-content:space-between;gap:4px;max-height:none}header #legend-dock .row-summary{display:block;font-size:11px}header #legend-dock .row-toggle{height:26px;width:26px;flex-basis:26px;align-self:center}header #legend-dock .row-content{position:absolute;right:0;top:calc(100% + 6px);z-index:101;width:min(360px,calc(100vw - 32px));max-height:60vh;overflow:auto;display:flex;padding:14px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 24px #29273526;gap:12px}@media(max-width:800px){header{gap:8px}header #legend-dock>.collapsible-row:first-child .row-content{left:0;right:auto}}@media(max-width:640px){header{padding:10px 16px}header h1{font-size:19px}.toolbar{padding:4px 10px}}
+html,body{height:100%;min-height:0}body{height:100dvh;display:flex;flex-direction:column;overflow:hidden}body>header{flex-shrink:0}main{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;padding-bottom:12px}.diagram-navigation{flex-shrink:0}.panel{flex:1;min-height:0;display:flex;flex-direction:column}.panel>.toolbar{flex-shrink:0}#viewport:not(:fullscreen):not(.is-fullscreen){flex:1;min-height:0;height:auto}@media(max-width:640px){main{padding-bottom:8px}}@media print{body{height:auto;overflow:visible;display:block}main,.panel{display:block}#viewport:not(:fullscreen):not(.is-fullscreen){height:auto}}
+</style>
+</head>
+<body>
+<header><div class="header-copy"><h1>订单处理类图</h1><p>类与接口关系图 · 主要职责与核心方法 <a href="example.md">阅读完整指南</a></p></div><aside id="legend-dock" aria-label="图例面板"><div class="legend collapsible-row is-collapsed" aria-label="关系线图例"><div class="row-content" id="relationship-legend-content" hidden>
+<span><svg viewBox="0 0 52 18" aria-hidden="true"><path d="M1 9H37M37 3L49 9 37 15Z" fill="white" stroke="#333" stroke-width="2.8"/></svg>继承</span>
+<span><svg viewBox="0 0 52 18" aria-hidden="true"><path d="M1 9H37" fill="none" stroke="#333" stroke-width="2.8" stroke-dasharray="4 3"/><path d="M37 3L49 9 37 15Z" fill="white" stroke="#333" stroke-width="2.8"/></svg>实现</span>
+<span><svg viewBox="0 0 52 18" aria-hidden="true"><path d="M1 9H49M42 3L49 9 42 15" fill="none" stroke="#333" stroke-width="2.8" stroke-dasharray="4 3"/></svg>使用 / 调用</span>
+<span><svg viewBox="0 0 52 18" aria-hidden="true"><path d="M1 9H49M42 3L49 9 42 15" fill="none" stroke="#333" stroke-width="2.8"/></svg>持有 / 关联</span>
+<span><svg viewBox="0 0 52 18" aria-hidden="true"><path d="M1 9L10 3 19 9 10 15ZM19 9H49" fill="white" stroke="#333" stroke-width="2.8"/></svg>包含</span>
+<span><i class="swatch interface"></i>接口</span><span><i class="swatch"></i>具体类</span><span><i class="swatch abstract"></i>抽象类</span><span><i class="swatch note"></i>职责注释</span>
+</div><span class="row-summary">关系线图例</span><button type="button" class="row-toggle" data-label="关系线图例" aria-label="展开关系线图例" title="展开关系线图例" aria-expanded="false" aria-controls="relationship-legend-content"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 10 8 6 12 10"/></svg></button></div>
+<div class="method-legend collapsible-row is-collapsed" aria-label="方法用途颜色图例"><div class="row-content" id="method-legend-content" hidden><span class="build"><i>ƒ</i>创建 / 构建</span><span class="configure"><i>ƒ</i>配置 / 增强</span><span class="execute"><i>ƒ</i>执行 / 调用</span><span class="read"><i>ƒ</i>读取 / 查询</span><span class="write"><i>ƒ</i>写入 / 清理</span></div><span class="row-summary">方法用途颜色图例</span><button type="button" class="row-toggle" data-label="方法用途颜色图例" aria-label="展开方法用途颜色图例" title="展开方法用途颜色图例" aria-expanded="false" aria-controls="method-legend-content"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 10 8 6 12 10"/></svg></button></div>
+</aside></header>
+<main>
+<div class="diagram-navigation" id="diagram-navigation" aria-label="类图导航"><button type="button" class="nav-arrow" id="previous-diagram" aria-label="上一张类图" aria-keyshortcuts="ArrowLeft" title="上一张类图（←）"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8 10 13"/></svg></button><nav aria-label="选择类图" role="tablist" id="tabs"></nav><button type="button" class="nav-arrow" id="next-diagram" aria-label="下一张类图" aria-keyshortcuts="ArrowRight" title="下一张类图（→）"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3 11 8 6 13"/></svg></button></div>
+<section class="panel" id="diagram-panel" role="tabpanel" aria-labelledby="tab-0">
+<div class="toolbar collapsible-row"><div class="row-content" id="toolbar-content"><h2 id="title"></h2><div class="controls" aria-label="图形工具">
+<button id="zoom-out" aria-label="缩小" disabled>−</button><output id="scale" aria-live="polite">—</output><button id="zoom-in" aria-label="放大" disabled>＋</button><button id="fit" disabled>适应画布</button><button id="actual" disabled>100%</button><button id="fullscreen" data-display-cycle aria-pressed="false" aria-label="当前默认视图，切换到浏览器全屏" title="默认视图 → 浏览器全屏 → 屏幕全屏 → 默认视图；Esc 返回默认" disabled>浏览器全屏</button><button id="export" disabled>导出 SVG</button>
+</div></div><span class="row-summary" hidden>图形工具栏</span><button type="button" class="row-toggle" data-label="图形工具栏" aria-label="收起图形工具栏" title="收起图形工具栏" aria-expanded="true" aria-controls="toolbar-content"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 10 8 6 12 10"/></svg></button></div>
+<div class="viewport" id="viewport" tabindex="0" aria-label="类图，可滚动查看"><p id="status" role="status">正在加载 Mermaid.js…</p><div class="canvas" id="canvas"></div><div class="fullscreen-zoom" role="group" aria-label="全屏缩放控制"><button type="button" data-zoom-target="zoom-out" aria-label="缩小全屏类图" disabled>−</button><output id="fullscreen-scale" aria-live="polite">—</output><button type="button" data-zoom-target="zoom-in" aria-label="放大全屏类图" disabled>＋</button><button type="button" data-zoom-target="fit" disabled>适应画布</button><button type="button" data-display-cycle aria-pressed="false" title="循环切换展示模式；Esc 返回默认" disabled>屏幕全屏</button></div></div>
+</section>
+</main>
+<script id="diagram-data" type="application/json">[{"title": "1. 执行模块", "source": "classDiagram\n    direction TB\n    class Job {\n        \u003c\u003cinterface>>\n        +call(request)\n    }\n    class AbstractWorker {\n        \u003c\u003cabstract>>\n        +call(request)\n    }\n    class Worker {\n        +call(request)\n        +getStatus()\n    }\n    Job \u003c|.. AbstractWorker : 实现\n    AbstractWorker \u003c|-- Worker : 继承\n    note for Worker \"执行订单任务\"\n    style Job fill:#E7F2FF,stroke:#3D78A8,color:#173A58\n    style AbstractWorker fill:#FFF0DD,stroke:#B67526,color:#694011\n    style Worker fill:#DCD0F3,stroke:#8055BA,color:#292735"}, {"title": "2. 缓存模块", "source": "classDiagram\n    direction TB\n    class Store {\n        \u003c\u003cinterface>>\n        +add(data)\n        +get(id)\n        +clear()\n    }\n    class LocalCache {\n        +add(data)\n        +get(id)\n        +clear()\n    }\n    Store \u003c|.. LocalCache : 实现\n    note for LocalCache \"保存本地缓存\"\n    style Store fill:#E7F2FF,stroke:#3D78A8,color:#173A58\n    style LocalCache fill:#DCD0F3,stroke:#8055BA,color:#292735"}]</script>
+<script src="mermaid-12.3.0.min.js"></script>
+<script src="class-diagram-layout.js"></script>
+<script>
+'use strict';
+const diagrams=JSON.parse(document.getElementById('diagram-data').textContent);
+const tabs=document.getElementById('tabs'), canvas=document.getElementById('canvas'), viewport=document.getElementById('viewport'), status=document.getElementById('status');
+const controls=[...document.querySelectorAll('.controls button,.fullscreen-zoom button')];
+const cache=new Map();
+const navigation=document.getElementById('diagram-navigation'),navigationHome=document.createComment('类图导航原始位置');
+navigation.before(navigationHome);
+let selected=0, zoom=1, naturalWidth=0, naturalHeight=0, renderSequence=0, fitMode=true;
+function setZoom(value){zoom=Math.max(.1,Math.min(3,value));canvas.style.width=(naturalWidth*zoom)+'px';canvas.style.height=(naturalHeight*zoom)+'px';const label=Math.round(zoom*100)+'%';document.getElementById('scale').textContent=label;document.getElementById('fullscreen-scale').textContent=label;}
+function fit(){
+  fitMode=true;
+  if(!naturalWidth||!naturalHeight)return;
+  const style=getComputedStyle(viewport);
+  const availableWidth=viewport.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+  let availableHeight=viewport.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
+  const zoomBar=document.querySelector('.fullscreen-zoom');
+  if(getComputedStyle(zoomBar).display!=='none'){
+    const bar=zoomBar.getBoundingClientRect(),frame=viewport.getBoundingClientRect();
+    availableHeight-=Math.max(0,frame.bottom-bar.top+12-parseFloat(style.paddingBottom));
+  }
+  setZoom(Math.min(1,availableWidth/naturalWidth,availableHeight/naturalHeight));
+  viewport.scrollTo(0,0);
+}
+const methodKinds={
+  build:{label:'创建 / 构建',color:'#7C1CC4',names:new Set(['builder','mutate','prompt'])},
+  configure:{label:'配置 / 增强',color:'#946000',names:new Set(['system','user','options','advisors','tools','before','after'])},
+  execute:{label:'执行 / 调用',color:'#C21E32',names:new Set(['call','stream','content','chatResponse','entity','adviseCall','adviseStream','nextCall','nextStream','embed','executeToolCalls'])},
+  read:{label:'读取 / 查询',color:'#0057D9',names:new Set(['name','description','inputSchema','dimensions','similaritySearch','doSimilaritySearch','resolveToolDefinitions'])},
+  write:{label:'写入 / 清理',color:'#08753B',names:new Set(['add','doAdd','accept','saveAll','delete','deleteByConversationId','clear'])}
+};
+function colorMethods(svg){
+  for(const text of svg.querySelectorAll('.methods-group text')){
+    const match=text.textContent.trim().match(/^[+\-#~]?\s*(\w+)\s*\(/);if(!match)continue;
+    const method=match[1];const entry=Object.entries(methodKinds).find(([kind,info])=>info.names.has(method)||(kind==='read'&&/^(get|has|find)/.test(method)));
+    if(!entry)continue;
+    const [kind,info]=entry;text.dataset.methodKind=kind;text.dataset.methodName=method;text.setAttribute('aria-label',method+'，'+info.label);
+    for(const element of [text,...text.querySelectorAll('tspan')]){element.style.setProperty('fill',info.color,'important');element.style.setProperty('font-weight','600','important');}
+  }
+}
+function showResult(result,index){canvas.innerHTML=result.svg;const svg=canvas.querySelector('svg');colorMethods(svg);alignClassLevels(svg);svg.setAttribute('role','img');svg.setAttribute('aria-label',diagrams[index].title);const viewBox=svg.viewBox.baseVal;naturalWidth=viewBox.width;naturalHeight=viewBox.height;status.hidden=true;fit();viewport.scrollTo(0,0);controls.forEach(b=>b.disabled=false);}
+async function select(index){
+  selected=index;const sequence=++renderSequence;document.getElementById('title').textContent=diagrams[index].title;
+  tabs.querySelectorAll('button').forEach((b,i)=>{b.setAttribute('aria-selected',String(i===index));b.tabIndex=i===index?0:-1;});
+  requestAnimationFrame(()=>{const button=tabs.children[selected],area=tabs.getBoundingClientRect(),item=button.getBoundingClientRect();if(item.left<area.left)tabs.scrollLeft+=item.left-area.left;else if(item.right>area.right)tabs.scrollLeft+=item.right-area.right;});document.getElementById('diagram-panel').setAttribute('aria-labelledby','tab-'+index);
+  controls.forEach(b=>b.disabled=true);canvas.innerHTML='';canvas.style.width='';canvas.style.height='';status.hidden=false;status.textContent='正在绘制类图…';
+  try{if(!cache.has(index)){cache.set(index,await mermaid.render('class-diagram-'+index,diagrams[index].source));}if(sequence===renderSequence)showResult(cache.get(index),index);}
+  catch(error){if(sequence===renderSequence){status.textContent='类图渲染失败：'+error.message;document.body.dataset.renderError='true';}console.error(error);}
+}
+diagrams.forEach((d,i)=>{const b=document.createElement('button');b.id='tab-'+i;b.type='button';b.role='tab';b.setAttribute('aria-controls','diagram-panel');b.textContent=d.title.split('：')[0];b.addEventListener('click',()=>select(i));b.addEventListener('keydown',e=>{let next;if(e.key==='ArrowRight')next=(i+1)%diagrams.length;if(e.key==='ArrowLeft')next=(i+diagrams.length-1)%diagrams.length;if(e.key==='Home')next=0;if(e.key==='End')next=diagrams.length-1;if(next!==undefined){e.preventDefault();tabs.children[next].focus({preventScroll:true});select(next);}});tabs.append(b);});
+function changeDiagram(direction){select((selected+direction+diagrams.length)%diagrams.length);}
+ document.getElementById('previous-diagram').addEventListener('click',()=>changeDiagram(-1));
+ document.getElementById('next-diagram').addEventListener('click',()=>changeDiagram(1));
+ document.addEventListener('keydown',event=>{
+   if(event.defaultPrevented||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||tabs.contains(event.target)||event.target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"])'))return;
+   if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();changeDiagram(event.key==='ArrowLeft'?-1:1);}
+ });
+document.getElementById('zoom-in').onclick=()=>{fitMode=false;setZoom(zoom*1.2);};document.getElementById('zoom-out').onclick=()=>{fitMode=false;setZoom(zoom/1.2);};document.getElementById('actual').onclick=()=>{fitMode=false;setZoom(1);};document.getElementById('fit').onclick=fit;
+document.querySelectorAll('[data-zoom-target]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.zoomTarget).click()));
+new ResizeObserver(()=>{if(fitMode)fit();}).observe(viewport);
+document.querySelectorAll('.row-toggle').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const row=button.closest('.collapsible-row'),content=document.getElementById(button.getAttribute('aria-controls'));
+    const collapsed=row.classList.toggle('is-collapsed');
+    content.hidden=collapsed;const summary=row.querySelector('.row-summary');if(summary)summary.hidden=row.closest('#legend-dock')?false:!collapsed;
+    if(row.closest('#legend-dock')&&!collapsed){document.querySelectorAll('#legend-dock .row-toggle').forEach(other=>{if(other!==button&&other.getAttribute('aria-expanded')==='true')other.click();});}
+    button.setAttribute('aria-expanded',String(!collapsed));
+    const label=(collapsed?'展开':'收起')+button.dataset.label;button.setAttribute('aria-label',label);button.title=label;
+    requestAnimationFrame(()=>{if(fitMode)fit();});
+  });
+});
+function closeLegendPopups(){document.querySelectorAll('#legend-dock .row-toggle[aria-expanded="true"]').forEach(button=>button.click());}
+document.addEventListener('click',event=>{if(!event.target.closest('#legend-dock'))closeLegendPopups();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeLegendPopups();});
+const fullscreenButton=document.getElementById('fullscreen');
+viewport.addEventListener('wheel',event=>{
+  if(!event.shiftKey||event.ctrlKey||event.metaKey||!naturalWidth)return;
+  const delta=(event.deltaY||event.deltaX)*(event.deltaMode===1?16:event.deltaMode===2?viewport.clientHeight:1);
+  if(!delta)return;
+  event.preventDefault();
+  const before=canvas.getBoundingClientRect();
+  const pointX=(event.clientX-before.left)/zoom,pointY=(event.clientY-before.top)/zoom;
+  fitMode=false;
+  setZoom(zoom*Math.exp(-Math.max(-240,Math.min(240,delta))*.002));
+  const after=canvas.getBoundingClientRect();
+  viewport.scrollLeft+=after.left+pointX*zoom-event.clientX;
+  viewport.scrollTop+=after.top+pointY*zoom-event.clientY;
+},{passive:false});
+document.querySelector('.fullscreen-zoom').title='按住 Shift + 鼠标滚轮缩放：向上放大，向下缩小';
+viewport.setAttribute('aria-description','按住 Shift 并滚动鼠标滚轮缩放类图，普通模式与全屏模式均支持');
+let changingDisplayMode=false;
+viewport.dataset.displayMode='default';
+function displayMode(){return document.fullscreenElement===viewport?'screen':viewport.classList.contains('is-fullscreen')?'browser':'default';}
+function syncFullscreen(){
+  const mode=displayMode(),active=mode!=='default';
+  const labels={default:'默认视图',browser:'浏览器全屏',screen:'屏幕全屏'};
+  const next={default:'browser',browser:'screen',screen:'default'}[mode];
+  viewport.dataset.displayMode=mode;
+  document.querySelectorAll('[data-display-cycle]').forEach(button=>{
+    button.textContent=labels[next];button.setAttribute('aria-pressed',String(active));
+    button.setAttribute('aria-label','当前'+labels[mode]+'，切换到'+labels[next]);
+    button.title='当前：'+labels[mode]+'；点击切换到'+labels[next]+'；Esc 返回默认视图';
+  });
+  document.body.classList.toggle('diagram-expanded',active);
+  if(active){if(navigation.parentElement!==viewport)viewport.prepend(navigation);}else navigationHome.after(navigation);
+  if(active)viewport.focus({preventScroll:true});else fullscreenButton.focus({preventScroll:true});
+  requestAnimationFrame(fit);
+}
+async function cycleDisplayMode(){
+  if(changingDisplayMode)return;
+  changingDisplayMode=true;
+  try{
+    const mode=displayMode();
+    if(mode==='default')viewport.classList.add('is-fullscreen');
+    else if(mode==='browser'){
+      if(!viewport.requestFullscreen||!document.fullscreenEnabled)throw new Error('Screen fullscreen unavailable');
+      await viewport.requestFullscreen();viewport.classList.remove('is-fullscreen');
+    }else await document.exitFullscreen();
+  }catch{
+    // 屏幕全屏受限时跳过该模式，返回默认视图。
+    if(document.fullscreenElement!==viewport)viewport.classList.remove('is-fullscreen');
+  }finally{changingDisplayMode=false;syncFullscreen();}
+}
+document.querySelectorAll('[data-display-cycle]').forEach(button=>button.addEventListener('click',cycleDisplayMode));
+document.addEventListener('fullscreenchange',syncFullscreen);
+document.addEventListener('keydown',event=>{
+  if(event.key!=='Escape')return;
+  if(document.fullscreenElement===viewport)document.exitFullscreen().catch(()=>{});
+  else if(viewport.classList.contains('is-fullscreen')){viewport.classList.remove('is-fullscreen');syncFullscreen();}
+});
+document.getElementById('export').onclick=()=>{
+  const svg=canvas.querySelector('svg').cloneNode(true);svg.setAttribute('xmlns','http://www.w3.org/2000/svg');svg.setAttribute('width',naturalWidth);svg.setAttribute('height',naturalHeight);svg.style.maxWidth='none';svg.style.backgroundColor='#ffffff';
+  const blob=new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n',new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml;charset=utf-8'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='class-diagram-'+(selected+1)+'.svg';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+if(typeof mermaid==='undefined'){status.textContent='Mermaid.js 加载失败，请确认 assets 文件夹与本页面保存在同一目录。';document.body.dataset.renderError='true';}
+else{mermaid.initialize({startOnLoad:false,securityLevel:'strict',theme:'base',themeCSS:'.methods-group text,.methods-group tspan{font-weight:600 !important;}path.relation{stroke-width:2px !important;}',htmlLabels:false,fontFamily:'Arial, "PingFang SC", "Microsoft YaHei", sans-serif',themeVariables:{background:'#ffffff',primaryColor:'#dcd0f3',primaryTextColor:'#292735',primaryBorderColor:'#8055ba',secondaryColor:'#ffffde',tertiaryColor:'#ffffff',lineColor:'#333333',textColor:'#292735',mainBkg:'#dcd0f3',nodeBorder:'#8055ba',noteBkgColor:'#fff5ad',noteBorderColor:'#b5a842',noteTextColor:'#333333',fontSize:'16px'},class:{useMaxWidth:false,hideEmptyMembersBox:false}});select(0);}
+</script>
+</body>
+</html>
