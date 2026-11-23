@@ -4,12 +4,15 @@
 
 [打开离线交互页面](../spring-ai-core-flowcharts.html)。移动页面时，请同时保留`flowcharts/` 模块目录。浏览器内可切图、收起工具栏、适应画布、用 Shift + 滚轮缩放、全屏查看和导出 SVG。放大后可用滚轮、触控板或触屏滚动画布，也可按住鼠标左键拖动。
 
+在 IDEA 导入本项目并完成索引后，用 **Diagram Source Navigator → Open HTML Diagrams…** 打开此 HTML。带源码映射的节点支持点击或用 Tab 和 Enter 定位到 Java 文件的指定行。Spring AI 依赖需关联 2.0.2 源码。RAG 图如出现同名 `KnowledgeController`，选择第 14 章的候选。 [依赖源码导入说明](../../source-navigation/README.md)
+
 ## 1. 总览 · 从 HTTP 请求到模型响应
 
 第 1 章 `POST /chat` 从 `ChatResponse` 提取正文和 Token 用量。第 3 章 `POST /plan` 使用 `entity(StudyPlan.class)` 转换结果，再检查业务约束。ChatClient 将系统指令、用户消息和模型选项合入请求。Advisor 按顺序进入，参与响应处理的 Advisor 按嵌套顺序退出。配置了自动工具调用时，响应返回前会走图 3 的工具循环。模型适配器负责把 Prompt 转成供应商请求；本课程配置的是 OpenAI 兼容接口。下图省略供方请求转换、重试和指标采集细节。[第 1 章源码](../../chapter-01-chat/src/main/java/dev/learning/chapter/LessonController.java) · [第 3 章源码](../../chapter-03-structured/src/main/java/dev/learning/chapter/LessonController.java) · [默认配置](../../course-common/src/main/resources/course-defaults.properties) · [Advisor 参考文档](https://docs.spring.io/spring-ai/reference/api/advisors.html)
 
 ```mermaid
 flowchart TB
+    %% source-map: {"Valid":{"className":"dev.learning.common.Question","line":6},"Bad":{"className":"dev.learning.common.ApiErrors","line":12},"Prompt":{"className":"org.springframework.ai.chat.client.DefaultChatClientUtils","line":50},"Chain":{"className":"org.springframework.ai.chat.client.DefaultChatClient","line":658},"Model":{"className":"org.springframework.ai.openai.OpenAiChatModel","line":230},"Response":{"className":"org.springframework.ai.chat.client.DefaultChatClient","line":659},"Err":{"className":"dev.learning.common.ApiErrors","line":23}}
     %% aligned-layout: {"columns":{"Start":250,"Valid":250,"Bad":65,"Prompt":250,"Mode":250,"Stream":130,"StreamEnd":130,"Chain":370,"Model":370,"Response":370,"Map":370,"Done":205,"Err":535},"edges":[["Start","Valid","bottom","top"],["Valid","Bad","bottom","top"],["Valid","Prompt","bottom","top"],["Prompt","Mode","bottom","top"],["Mode","Stream","bottom","top"],["Stream","StreamEnd","bottom","top"],["Mode","Chain","bottom","top"],["Chain","Model","bottom","top"],["Model","Response","bottom","top"],["Response","Map","bottom","top"],["Map","Done","bottom","top",-30],["Chain","Err","right","top",0,72],["Model","Err","right","top",0,19],["Map","Err","bottom","top",30]]}
     Start(["收到聊天请求"]) --> Valid{"问题参数有效？"}
     Valid -->|否| Bad(["返回 HTTP 400"])
@@ -39,6 +42,7 @@ flowchart TB
 
 ```mermaid
 flowchart TB
+    %% source-map: {"Start":{"className":"dev.learning.chapter.StreamingController","line":16},"Flux":{"className":"dev.learning.chapter.StreamingController","line":22},"Stream":{"className":"org.springframework.ai.chat.client.advisor.ChatModelStreamAdvisor","line":53},"Token":{"className":"dev.learning.chapter.StreamingController","line":24},"Done":{"className":"dev.learning.chapter.StreamingController","line":26},"Fail":{"className":"dev.learning.chapter.StreamingController","line":27}}
     %% aligned-layout: {"columns":{"Start":300,"Flux":300,"Subscribe":300,"Stream":300,"Signal":300,"Token":158,"Ending":442,"Fail":252,"Done":442,"Cancel":632},"alignTop":{"Token":"Ending"},"edges":[["Start","Flux","bottom","top"],["Flux","Subscribe","bottom","top"],["Subscribe","Stream","bottom","top"],["Stream","Signal","bottom","top"],["Signal","Token","bottom","top"],["Token","Signal","left","left",0,0,25],["Signal","Ending","bottom","top"],["Ending","Fail","bottom","top"],["Ending","Done","bottom","top"],["Ending","Cancel","bottom","top"]]}
     Start(["收到流式请求"]) --> Flux["组装文本 Flux"]
     Flux --> Subscribe["Web 层订阅 Flux"]
@@ -64,6 +68,7 @@ flowchart TB
 
 ```mermaid
 flowchart TB
+    %% source-map: {"Init":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":153},"Round":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":167},"Check":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":174},"Execute":{"className":"org.springframework.ai.model.tool.DefaultToolCallingManager","line":328},"Direct":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":198},"Limit":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":190},"AsResponse":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":205},"History":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":211},"Finish":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":218},"Return":{"className":"org.springframework.ai.chat.client.advisor.ToolCallingAdvisor","line":219}}
     %% aligned-layout: {"columns":{"Start":320,"Init":320,"Round":320,"Check":320,"Execute":320,"Result":320,"Direct":320,"AsResponse":320,"Finish":320,"Return":320,"Limit":100,"Fail":535,"History":550},"rows":{"Start":28,"Init":105,"Round":204,"Check":315,"Execute":424,"Result":533,"Direct":674,"Limit":674,"Fail":674,"AsResponse":785,"History":785,"Finish":882,"Return":964},"decisionHeight":{"Check":0.55,"Result":0.55,"Direct":0.55},"edges":[["Start","Init","bottom","top"],["Init","Round","bottom","top"],["Round","Check","bottom","top"],["Check","Finish","left","left",0,0,-18],["Check","Execute","bottom","top"],["Execute","Result","bottom","top"],["Result","Direct","bottom","top"],["Result","Limit","left","top"],["Limit","Finish","bottom","top",0,-45],["Result","Fail","bottom","top",0,-27],["Direct","AsResponse","bottom","top"],["AsResponse","Finish","bottom","top"],["Direct","History","right","top"],["History","Round","right","right",0,-18,690],["Round","Fail","right","top",0,27],["Finish","Return","bottom","top"]]}
     Start(["开始工具调用流程"]) --> Init["载入 Prompt<br/>初始化上下文"]
     Init --> Round["调用下游模型<br/>发送工具定义"]
@@ -95,6 +100,7 @@ flowchart TB
 
 ```mermaid
 flowchart TB
+    %% source-map: {"Start":{"className":"dev.learning.chapter.MemoryController","line":33},"Load":{"className":"org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor","line":78},"Present":{"className":"org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor","line":83},"Prepend":{"className":"org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor","line":84},"Arrange":{"className":"org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor","line":92},"SaveQuestion":{"className":"org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor","line":104},"SaveAnswer":{"className":"org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor","line":146},"Return":{"className":"org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor","line":147}}
     %% aligned-layout: {"columns":{"Start":300,"Load":300,"Present":300,"Prepend":300,"Arrange":300,"SaveQuestion":300,"Call":300,"Outcome":300,"SaveAnswer":300,"Return":300,"Fail":500},"edges":[["Start","Load","bottom","top"],["Load","Present","bottom","top"],["Present","Prepend","bottom","top"],["Present","Arrange","right","right",0,0,420],["Prepend","Arrange","bottom","top"],["Arrange","SaveQuestion","bottom","top"],["SaveQuestion","Call","bottom","top"],["Call","Outcome","bottom","top"],["Outcome","SaveAnswer","bottom","top"],["Outcome","Fail","right","top",0,-15],["SaveAnswer","Return","bottom","top"],["Load","Fail","right","top",0,45],["SaveQuestion","Fail","right","top",0,15],["SaveAnswer","Fail","right","top",0,-45]]}
     Start(["进入记忆流程"]) --> Load["读取会话历史"]
     Load --> Present{"已有相同历史？"}
@@ -124,6 +130,7 @@ flowchart TB
 
 ```mermaid
 flowchart TB
+    %% source-map: {"Start":{"className":"dev.learning.chapter.KnowledgeController","line":89},"Search":{"className":"dev.learning.chapter.KnowledgeController","line":92},"Hits":{"className":"dev.learning.chapter.KnowledgeController","line":94},"Empty":{"className":"dev.learning.chapter.KnowledgeController","line":94},"Context":{"className":"dev.learning.chapter.KnowledgeController","line":102},"Model":{"className":"dev.learning.chapter.KnowledgeController","line":115},"Done":{"className":"dev.learning.chapter.KnowledgeController","line":117},"Fail":{"className":"dev.learning.common.ApiErrors","line":23}}
     %% aligned-layout: {"columns":{"Start":260,"Search":260,"Hits":260,"Empty":72,"Context":260,"Model":260,"Done":260,"Fail":465},"rows":{"Start":28,"Search":105,"Hits":208,"Empty":322,"Context":322,"Model":416,"Done":510,"Fail":510},"decisionHeight":{"Hits":0.55},"edges":[["Start","Search","bottom","top"],["Search","Hits","bottom","top"],["Hits","Empty","left","top"],["Hits","Context","bottom","top"],["Context","Model","bottom","top"],["Model","Done","bottom","top"],["Search","Fail","right","top",0,10],["Model","Fail","bottom","top",28,-28]]}
     Start(["收到知识库问题"]) --> Search[["问题向量化<br/>检索最多 3 个片段"]]
     Search --> Hits{"有合格片段？"}
