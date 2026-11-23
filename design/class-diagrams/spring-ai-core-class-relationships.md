@@ -38,7 +38,7 @@
 
 ## 本地源码跳转
 
-通过 [Diagram Source Navigator 插件](../../diagram-source-navigator/README.md) 的 **Tools → Open Class Diagram with Source Navigation…** 打开本页 HTML，然后点击类名或方法名。插件使用类全限定名及精确方法签名查找 IDEA 项目与第三方 JAR 中的声明；有 sources JAR 时打开源码，否则使用 IDEA 反编译视图。直接用 `file://` 打开不建立插件连接。
+通过 [Diagram Source Navigator 插件](https://github.com/iibobo/diagram-source-navigator) 的 **Tools → Open Class Diagram with Source Navigation…** 打开本页 HTML，然后点击类名或方法名。插件使用类全限定名及精确方法签名查找 IDEA 项目与第三方 JAR 中的声明；有 sources JAR 时打开源码，否则使用 IDEA 反编译视图。直接用 `file://` 打开不建立插件连接。
 
 映射见 [`spring-ai-source-map.json`](spring-ai-source-map.json)，不依赖源码副本或机器上的绝对路径。嵌套类型使用完整外部类路径，继承方法标明实际声明类，重载方法使用擦除泛型后的完整参数类型。
 
