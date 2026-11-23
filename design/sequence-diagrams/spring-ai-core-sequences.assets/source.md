@@ -2,9 +2,9 @@
 
 <!-- sequence-viewer: {"initialZoom": 0.71, "sourceMap": "spring-ai-sequence-source-map.json"} -->
 
-基于本仓库 Spring AI **2.0.2**，与[核心类图](spring-ai-core-class-relationships.md)配套阅读。
+基于本仓库 Spring AI **2.0.2**，与[核心类图](../class-diagrams/spring-ai-core-class-relationships.md)配套阅读。
 
-打开[离线交互页面](spring-ai-core-sequences.html)，采用与类图一致的紧凑布局：场景横向平铺，超出部分隐藏；通过左右按钮或方向键切换；导航标签支持连续拖动、惯性滚动，点击标签选择场景，选中标签自动移入可见范围。画布填满剩余高度，支持适应整图、100%、Shift + 滚轮缩放、工具栏折叠、浏览器全屏、屏幕全屏和 SVG 导出；分享时保留相邻的完整 `spring-ai-core-sequences.assets/` 目录（包含运行库、许可证与 Markdown 快照）。以下 Mermaid 源码可直接编辑。
+打开[离线交互页面](../spring-ai-core-sequences.html)，采用与类图一致的紧凑布局：场景横向平铺，超出部分隐藏；通过左右按钮或方向键切换；导航标签支持连续拖动、惯性滚动，点击标签选择场景，选中标签自动移入可见范围。画布填满剩余高度，支持适应整图、100%、Shift + 滚轮缩放、工具栏折叠、浏览器全屏、屏幕全屏和 SVG 导出；分享时保留完整的 `sequence-diagrams/` 模块目录（包含运行库、许可证与 Markdown 快照）。以下 Mermaid 源码可直接编辑。
 
 参与者保留完整类名，按文字自然宽度扩展，避免单词中间断行；使用标准 65 SVG 单位框高，随页面缩放同比例显示。初始统一按参考图的 71% 展示，场景切换保留当前比例，较长图通过画布滚动查看；需要查看全图时主动点击“适应画布”。
 
@@ -266,7 +266,7 @@ sequenceDiagram
 
 框架流程核对本机 Maven 缓存中的 2.0.2 sources JAR：`spring-ai-client-chat`（DefaultChatClient、BaseAdvisor、ChatModelCallAdvisor、ChatModelStreamAdvisor、MessageChatMemoryAdvisor、ToolCallingAdvisor）、`spring-ai-model`（MessageWindowChatMemory）、`spring-ai-vector-store-advisor`（QuestionAnswerAdvisor）。另核对 `spring-ai-model` 的 `DefaultToolCallingManager.executeToolCalls/executeToolCall`（按响应中的工具顺序执行），以及 `spring-ai-pgvector-store` 的 `PgVectorStore.doAdd/doSimilaritySearch/getQueryEmbedding`。向量存储图省略观测包装和 JDBC 细节。
 
-仓库入口：[第 1 章同步调用](../chapter-01-chat/src/main/java/dev/learning/chapter/LessonController.java)、[第 4 章流式调用](../chapter-04-streaming/src/main/java/dev/learning/chapter/LessonController.java)、[第 5 章窗口配置](../chapter-05-memory/src/main/java/dev/learning/chapter/MemoryConfiguration.java)、[第 6 章工具入口](../chapter-06-tools/src/main/java/dev/learning/chapter/LessonController.java)、[第 7 章 RAG](../chapter-07-rag/src/main/java/dev/learning/chapter/KnowledgeController.java)。
+仓库入口：[第 1 章同步调用](../../chapter-01-chat/src/main/java/dev/learning/chapter/LessonController.java)、[第 4 章流式调用](../../chapter-04-streaming/src/main/java/dev/learning/chapter/LessonController.java)、[第 5 章窗口配置](../../chapter-05-memory/src/main/java/dev/learning/chapter/MemoryConfiguration.java)、[第 6 章工具入口](../../chapter-06-tools/src/main/java/dev/learning/chapter/LessonController.java)、[第 7 章 RAG](../../chapter-07-rag/src/main/java/dev/learning/chapter/KnowledgeController.java)。
 
 ## 类与方法源码导航
 

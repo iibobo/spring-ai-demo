@@ -2,11 +2,11 @@
 
 本文以本仓库使用的 **Spring AI 2.0.2** 为基础，展示核心接口、实现类之间的关系，以及各自的主要职责和核心方法。
 
-配套阅读：[核心调用时序图](spring-ai-core-sequences.md) · [时序图交互页面](spring-ai-core-sequences.html)。
+配套阅读：[核心调用时序图](../sequence-diagrams/spring-ai-core-sequences.md) · [时序图交互页面](../spring-ai-core-sequences.html)。
 
 ## 查看彩色类图
 
-用浏览器打开同目录的 [Mermaid.js 类图展示页面](spring-ai-core-class-relationships.html)，可切换六张类图、缩放、循环切换展示模式、导出带样式的 SVG。页面使用本地 Mermaid.js 12.3.0 运行库，无需联网；分享页面时请同时保留 `assets/` 文件夹。
+用浏览器打开上一级目录的 [Mermaid.js 类图展示页面](../spring-ai-core-class-relationships.html)，可切换六张类图、缩放、循环切换展示模式、导出带样式的 SVG。页面使用本地 Mermaid.js 12.3.0 运行库，无需联网；分享页面时请同时保留 `class-diagrams/` 模块目录。
 
 展示模式按 **默认视图 → 浏览器全屏 → 屏幕全屏 → 默认视图** 循环。浏览器全屏指铺满当前浏览器内容区域，屏幕全屏使用浏览器原生 Fullscreen API 占满屏幕。工具栏和全屏右下角均提供切换按钮，按钮文字表示下一种模式；按 `Esc` 可直接回到默认视图。屏幕全屏不可用时跳过该模式返回默认视图。
 
@@ -38,11 +38,11 @@
 
 ## 本地源码跳转
 
-通过 [Diagram Source Navigator 插件](../diagram-source-navigator/README.md) 的 **Tools → Open Class Diagram with Source Navigation…** 打开本页 HTML，然后点击类名或方法名。插件使用类全限定名及精确方法签名查找 IDEA 项目与第三方 JAR 中的声明；有 sources JAR 时打开源码，否则使用 IDEA 反编译视图。直接用 `file://` 打开不建立插件连接。
+通过 [Diagram Source Navigator 插件](../../diagram-source-navigator/README.md) 的 **Tools → Open Class Diagram with Source Navigation…** 打开本页 HTML，然后点击类名或方法名。插件使用类全限定名及精确方法签名查找 IDEA 项目与第三方 JAR 中的声明；有 sources JAR 时打开源码，否则使用 IDEA 反编译视图。直接用 `file://` 打开不建立插件连接。
 
 映射见 [`spring-ai-source-map.json`](spring-ai-source-map.json)，不依赖源码副本或机器上的绝对路径。嵌套类型使用完整外部类路径，继承方法标明实际声明类，重载方法使用擦除泛型后的完整参数类型。
 
-在 IDEA Maven 面板启用可选 `source-navigation` profile 并重新导入，可索引 Ollama、Anthropic 等图中依赖；详见 [导航模块](../source-navigation/README.md)。工具栏“检查全部跳转”会实际打开六张图的每个入口，完成后下载 JSON 报告。当前验收状态见 [检查报告](source-navigation-audit.md)。
+在 IDEA Maven 面板启用可选 `source-navigation` profile 并重新导入，可索引 Ollama、Anthropic 等图中依赖；详见 [导航模块](../../source-navigation/README.md)。工具栏“检查全部跳转”会实际打开六张图的每个入口，完成后下载 JSON 报告。当前验收状态见 [检查报告](source-navigation-audit.md)。
 
 ## 关系线图例
 
@@ -178,7 +178,7 @@ classDiagram
 - `content()`、`chatResponse()`、`entity(...)` 分别对应文本、完整响应、Java 对象等结果读取方式。
 - 图中的“流式 API”指链式配置风格；持续返回响应片段由 `stream()` 表示。
 
-本仓库入口：[`AiConfiguration.java`](../course-common/src/main/java/dev/learning/common/AiConfiguration.java)、[`第 1 章 LessonController.java`](../chapter-01-chat/src/main/java/dev/learning/chapter/LessonController.java)。
+本仓库入口：[`AiConfiguration.java`](../../course-common/src/main/java/dev/learning/common/AiConfiguration.java)、[`第 1 章 LessonController.java`](../../chapter-01-chat/src/main/java/dev/learning/chapter/LessonController.java)。
 
 参考：[ChatClient API](https://docs.spring.io/spring-ai/docs/current/api/org/springframework/ai/chat/client/ChatClient.html)、[ChatModel API](https://docs.spring.io/spring-ai/docs/current/api/org/springframework/ai/chat/model/ChatModel.html)、[2.0.2 DefaultChatClient 源码](https://github.com/spring-projects/spring-ai/blob/v2.0.2/spring-ai-client-chat/src/main/java/org/springframework/ai/chat/client/DefaultChatClient.java)。
 
@@ -471,8 +471,8 @@ classDiagram
 
 对应本仓库：
 
-- 第 5 章：消息窗口与内存存储，参见 [`MemoryConfiguration.java`](../chapter-05-memory/src/main/java/dev/learning/chapter/MemoryConfiguration.java) 和 [`MemoryController.java`](../chapter-05-memory/src/main/java/dev/learning/chapter/MemoryController.java)。
-- 第 8 章：消息窗口与 JDBC 存储，参见 [`MemoryConfiguration.java`](../chapter-08-persistence/src/main/java/dev/learning/chapter/MemoryConfiguration.java)。
+- 第 5 章：消息窗口与内存存储，参见 [`MemoryConfiguration.java`](../../chapter-05-memory/src/main/java/dev/learning/chapter/MemoryConfiguration.java) 和 [`MemoryController.java`](../../chapter-05-memory/src/main/java/dev/learning/chapter/MemoryController.java)。
+- 第 8 章：消息窗口与 JDBC 存储，参见 [`MemoryConfiguration.java`](../../chapter-08-persistence/src/main/java/dev/learning/chapter/MemoryConfiguration.java)。
 
 **`ChatMemory` 与 `ChatMemoryRepository` 是委托关系，没有继承关系。** 前者决定保留什么，后者负责保存和读取。`saveAll(...)` 的语义是替换指定会话当前保存的全部消息。
 
@@ -566,7 +566,7 @@ Callback：适配实际工具
 
 在 **2.0.2** 中，框架提供的工具循环位于 `ToolCallingAdvisor`；直接调用 `ChatModel` 不会自动执行工具请求。阅读 1.x 教程时，需要注意工具循环位置的变化。
 
-本仓库入口：[`第 6 章 LessonController.java`](../chapter-06-tools/src/main/java/dev/learning/chapter/LessonController.java)、[`LearningTools.java`](../course-common/src/main/java/dev/learning/common/LearningTools.java)。第 13 章手写的有限步 Agent 决策循环属于应用层编排，与这里的框架工具调用循环分别阅读。
+本仓库入口：[`第 6 章 LessonController.java`](../../chapter-06-tools/src/main/java/dev/learning/chapter/LessonController.java)、[`LearningTools.java`](../../course-common/src/main/java/dev/learning/common/LearningTools.java)。第 13 章手写的有限步 Agent 决策循环属于应用层编排，与这里的框架工具调用循环分别阅读。
 
 参考：[工具调用流程](https://docs.spring.io/spring-ai/reference/api/tools.html)、[ToolCallingManager](https://docs.spring.io/spring-ai/docs/current/api/org/springframework/ai/model/tool/ToolCallingManager.html)、[ToolCallback](https://docs.spring.io/spring-ai/docs/current/api/org/springframework/ai/tool/ToolCallback.html)。
 
@@ -663,7 +663,7 @@ classDiagram
     style Document fill:#DCD0F3,stroke:#8055BA,color:#292735
 ```
 
-本仓库第 7 章在 [`KnowledgeController.java`](../chapter-07-rag/src/main/java/dev/learning/chapter/KnowledgeController.java) 中显式执行检索和上下文拼接，便于看清流程；图中的 `QuestionAnswerAdvisor` 展示如何把这段过程封装成可复用扩展。
+本仓库第 7 章在 [`KnowledgeController.java`](../../chapter-07-rag/src/main/java/dev/learning/chapter/KnowledgeController.java) 中显式执行检索和上下文拼接，便于看清流程；图中的 `QuestionAnswerAdvisor` 展示如何把这段过程封装成可复用扩展。
 
 ```text
 入库：Document → 切块 → VectorStore.add → 向量化与存储

@@ -29,9 +29,9 @@
 
 ## 证据与使用条件
 
-- [实际打开记录（0.2.2）](source-navigation-open-audit.json)
-- [JVM 声明报告](source-navigation-jvm-audit.json)
-- [IDEA 索引报告](source-navigation-index-audit.json)
+- [实际打开记录（0.2.2）](audits/source-navigation-open-audit.json)
+- [JVM 声明报告](audits/source-navigation-jvm-audit.json)
+- [IDEA 索引报告](audits/source-navigation-index-audit.json)
 - [符号映射](spring-ai-source-map.json)
 
 从 IDEA Tools 菜单的插件入口打开 HTML；普通 file 页面没有插件配对连接。其他项目须先导入对应版本依赖并完成索引，有 sources JAR 时打开源码，否则可进入反编译视图。本次结论仅针对已核对的项目、版本和映射。
