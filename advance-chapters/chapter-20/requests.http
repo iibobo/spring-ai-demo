@@ -1,0 +1,35 @@
+### 准备语料
+POST http://127.0.0.1:8120/knowledge/ingest
+Authorization: Basic alice alice-local
+
+### 创建任务
+POST http://127.0.0.1:8120/reports
+Authorization: Basic alice alice-local
+Content-Type: application/json
+
+{"jobId":"{{$uuid}}","mode":"FIXED","question":"RAG 的基本流程是什么？","maxSteps":8,"maxSeconds":120}
+
+> {% client.global.set("advancedJob20", response.body.job.id); %}
+
+### 观察同一次请求的 traceId、步骤、耗时和用量
+POST http://127.0.0.1:8120/reports/{{advancedJob20}}/run
+Authorization: Basic alice alice-local
+
+### 验证任务归属
+GET http://127.0.0.1:8120/reports/{{advancedJob20}}
+Authorization: Basic bob bob-local
+
+### 本地汇总指标
+GET http://127.0.0.1:8120/actuator/metrics/advanced.workflow.step
+
+### 选做，先将文件路径替换为本地截图
+POST http://127.0.0.1:8120/knowledge/screenshot
+Authorization: Basic alice alice-local
+Content-Type: multipart/form-data; boundary=course-screenshot
+
+--course-screenshot
+Content-Disposition: form-data; name="image"; filename="rag.png"
+Content-Type: image/png
+
+< /absolute/path/to/rag.png
+--course-screenshot--

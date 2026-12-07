@@ -1,0 +1,26 @@
+@session = context-demo
+
+### Advisor 顺序
+GET http://127.0.0.1:8117/sessions/advisors
+Authorization: Basic alice alice-local
+
+### Alice 的会话
+POST http://127.0.0.1:8117/sessions/{{session}}/chat
+Authorization: Basic alice alice-local
+Content-Type: application/json
+
+{"question":"记住我的学习标记是 pgvector。"}
+
+### 对同一会话进行后续流式调用
+POST http://127.0.0.1:8117/sessions/{{session}}/stream
+Authorization: Basic alice alice-local
+Content-Type: application/json
+
+{"question":"我的学习标记是什么？"}
+
+### Bob 使用同一个会话 ID
+POST http://127.0.0.1:8117/sessions/{{session}}/chat
+Authorization: Basic bob bob-local
+Content-Type: application/json
+
+{"question":"我的学习标记是什么？"}

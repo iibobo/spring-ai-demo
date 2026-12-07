@@ -1,8 +1,9 @@
 # 版本与官方资料
 
-核对日期：2026-11-01。课程固定版本，不跟随参考文档自动漂移；升级时重新编译与验证。
+核对日期：2026-12-07。课程固定版本，不跟随参考文档自动漂移；升级时重新编译与验证。
 
-- [Spring AI 入门与兼容关系](https://docs.spring.io/spring-ai/reference/getting-started.html)：2.0.x 配套 Boot 4.0/4.1。
+- [Spring AI 项目配置](https://docs.spring.io/spring-ai/reference/get-started/project-setup.html)：2.1.x 需要 Java 17+ 和 Spring Boot 4.2.x。
+- [Spring Boot 系统要求](https://docs.spring.io/spring-boot/system-requirements.html)：4.2.0 支持 Java 17–27，Maven 需要 3.6.3+。
 - [ChatClient](https://docs.spring.io/spring-ai/reference/api/chatclient.html)
 - [OpenAI 兼容客户端](https://docs.spring.io/spring-ai/reference/api/chat/openai-chat.html)：2.0 使用官方 Java SDK，配置名称与旧教程有差异。
 - [ChatMemory](https://docs.spring.io/spring-ai/reference/api/chat-memory.html)

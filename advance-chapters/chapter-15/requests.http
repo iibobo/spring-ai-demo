@@ -1,0 +1,14 @@
+### 初始化课程资料
+POST http://127.0.0.1:8115/knowledge/ingest
+
+### 检查真实命中文档及片段引用
+POST http://127.0.0.1:8115/knowledge/ask
+Content-Type: application/json
+
+{"question":"RAG 的基本流程是什么？","topK":3}
+
+### 库外题，检查是否拒答
+POST http://127.0.0.1:8115/knowledge/ask
+Content-Type: application/json
+
+{"question":"今天北京天气如何？","topK":3}

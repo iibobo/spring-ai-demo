@@ -1,6 +1,6 @@
 # 环境准备与排错
 
-1. `java -version` 确认 JDK>=17；本项目固定 Spring Boot 4.0.5 + Spring AI 2.0.2。
+1. `java -version` 确认 JDK 17 或更高版本，并用 `mvn -version` 确认 Maven 3.6.3 或更高版本。本项目固定 Spring Boot 4.2.0 + Spring AI 2.1.0。进阶模块以 Java 25 为编译目标。
 2. `MAVEN_CMD=/绝对路径/bin/mvn ./scripts/run.sh chapter-01-chat` 可显式指定 Maven。
 3. 在智谱开放平台确认通用 API 有余额、目标模型可用，复制 `.env.example` 为 `.env`，只在本地填写密钥。
 4. 默认 base URL 是完整 API 根地址 `https://open.bigmodel.cn/api/paas/v4`；2.0 客户端会追加 `/chat/completions` 或 `/embeddings`，不要额外添加 `/v1`。
@@ -20,8 +20,8 @@
 - 会话重启后丢失：第5章使用内存窗口，第8、14章使用 JDBC。三者都不是完整聊天历史。
 - MCP Client 启动失败：先启动第10章，确认8110端口可达。
 
-所有接口用于本机单人教学。若扩展到多人场景，应先为会话和知识库增加用户认证与归属校验。
+初级篇接口用于本机单人教学。高级篇第17–20章使用本机示例身份验证会话、进度与任务归属。高级模块的构建、端口和本地协议桩见[高级篇启动说明](../advance-chapters/README.md)。
 
 ## Spring AI 2.0 与旧教程的差异
 
-本项目使用 2.0.2：OpenAI 兼容客户端基于官方 Java SDK，聊天模型配置为 `spring.ai.openai.chat.model`，不是旧教程中的 `chat.options.model`。运行时 `.options(...)` 接收选项 Builder；综合章视觉接口展示了独立切换模型的方法。公共配置不设置各章的模型开关，避免 `spring.config.import` 的优先级覆盖章节配置。
+本项目使用 2.1.0：OpenAI 兼容客户端基于官方 Java SDK，聊天模型配置为 `spring.ai.openai.chat.model`，不是旧教程中的 `chat.options.model`。运行时 `.options(...)` 接收选项 Builder；综合章视觉接口展示了独立切换模型的方法。公共配置不设置各章的模型开关，避免 `spring.config.import` 的优先级覆盖章节配置。

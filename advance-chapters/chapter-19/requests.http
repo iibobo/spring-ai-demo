@@ -1,0 +1,37 @@
+### 先准备一个受确认的动作
+POST http://127.0.0.1:8119/progress/actions
+Authorization: Basic alice alice-local
+Content-Type: application/json
+
+{"requestId":"{{$uuid}}","percent":55}
+
+> {% client.global.set("advancedApproval19", response.body.id); %}
+
+### 确认动作
+POST http://127.0.0.1:8119/progress/actions/{{advancedApproval19}}/confirm
+Authorization: Basic alice alice-local
+
+### 创建固定任务，mode 换成 AGENT 可试自主选择
+POST http://127.0.0.1:8119/reports
+Authorization: Basic alice alice-local
+Content-Type: application/json
+
+{"jobId":"{{$uuid}}","mode":"FIXED","question":"为 RAG 写学习报告","approvalId":"{{advancedApproval19}}","maxSteps":8,"maxSeconds":300}
+
+> {% client.global.set("advancedJob19", response.body.job.id); %}
+
+### 每次执行一步，重复到 APPLY
+POST http://127.0.0.1:8119/reports/{{advancedJob19}}/advance
+Authorization: Basic alice alice-local
+
+### APPLY 阶段提交动作后中断，需 ADVANCED_LAB_FAULTS=true
+POST http://127.0.0.1:8119/reports/{{advancedJob19}}/advance?interrupt=true
+Authorization: Basic alice alice-local
+
+### 重启应用后恢复
+POST http://127.0.0.1:8119/reports/{{advancedJob19}}/run
+Authorization: Basic alice alice-local
+
+### 检查任务记录
+GET http://127.0.0.1:8119/reports/{{advancedJob19}}
+Authorization: Basic alice alice-local

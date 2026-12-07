@@ -4,7 +4,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.0.5</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
     <groupId>dev.learning</groupId>
@@ -13,7 +13,7 @@
     <packaging>pom</packaging>
     <properties>
         <java.version>17</java.version>
-        <spring-ai.version>2.0.2</spring-ai.version>
+        <spring-ai.version>2.1.0</spring-ai.version>
     </properties>
     <modules>
         <module>course-common</module>
@@ -32,6 +32,15 @@
         <module>chapter-13-agent</module>
         <module>chapter-14-assistant</module>
     </modules>
+    <profiles>
+        <profile>
+            <id>advanced</id>
+            <activation><jdk>[25,)</jdk></activation>
+            <modules>
+                <module>advance-chapters</module>
+            </modules>
+        </profile>
+    </profiles>
     <dependencyManagement>
         <dependencies>
             <dependency>

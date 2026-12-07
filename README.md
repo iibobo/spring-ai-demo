@@ -4,7 +4,7 @@
 
 ## 快速开始
 
-需要 JDK 17+（建议21）、Maven 3.6.3+。已适配当前 Maven 路径 `/Users/simon/Developer/apache-maven-3.6.3/bin/mvn`，也可用 `MAVEN_CMD` 覆盖。
+课程使用 Spring AI 2.1.0 和 Spring Boot 4.2.0。第 1–14 章需要 JDK 17+，Maven 需要 3.6.3+。编译进阶模块的 Java 源码需要 JDK 25 或更高版本。已适配当前 Maven 路径 `/Users/simon/Developer/apache-maven-3.6.3/bin/mvn`，也可用 `MAVEN_CMD` 覆盖。
 
 ```bash
 cp .env.example .env
@@ -39,6 +39,8 @@ curl http://localhost:8101/chat -H 'Content-Type: application/json' \
 14. [综合知识助手](chapter-14-assistant/README.md) — 端口 8114
 
 建议每次只运行正在学习的章节；第11章需同时运行第10章。端口均绑定本机。
+
+学完第14章后，可继续运行[高级篇第15–20章](advance-chapters/README.md)，练习 RAG 评估、会话上下文、工具权限、工作流恢复和可观测性。各章的前置知识与验收目标见[高级教程路线图](docs/advanced-learning-plan.md)。
 
 ## 数据库与模型配置
 

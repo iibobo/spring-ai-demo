@@ -1,0 +1,41 @@
+### 未验证身份的 MCP 请求返回 401
+POST http://127.0.0.1:8118/mcp
+Content-Type: application/json
+
+{}
+
+### 已认证的普通用户直接访问 MCP，预期 403
+POST http://127.0.0.1:8118/mcp
+Authorization: Basic alice alice-local
+Content-Type: application/json
+
+{}
+
+### 通过真实 MCP 协议读取课程
+GET http://127.0.0.1:8118/catalog/rag
+Authorization: Basic alice alice-local
+
+### 提出进度更新
+POST http://127.0.0.1:8118/progress/actions
+Authorization: Basic alice alice-local
+Content-Type: application/json
+
+{"requestId":"{{$uuid}}","percent":40}
+
+> {% client.global.set("advancedApproval18", response.body.id); %}
+
+### 确认前执行，预期 409
+POST http://127.0.0.1:8118/progress/actions/{{advancedApproval18}}/apply
+Authorization: Basic alice alice-local
+
+### 确认动作
+POST http://127.0.0.1:8118/progress/actions/{{advancedApproval18}}/confirm
+Authorization: Basic alice alice-local
+
+### 执行两次，审计只有一次 applied
+POST http://127.0.0.1:8118/progress/actions/{{advancedApproval18}}/apply
+Authorization: Basic alice alice-local
+
+### 审计
+GET http://127.0.0.1:8118/progress/audit
+Authorization: Basic alice alice-local
