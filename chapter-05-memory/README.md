@@ -22,7 +22,7 @@
 2. 阅读 `src/main/resources/application.properties`，与共享的 `course-defaults.properties` 对照。
 3. 从 `src/main/java/dev/learning/chapter/MemoryController.java` 的 HTTP 入口开始，跟踪到 Spring AI 调用。
 
-MessageWindowChatMemory 保留最近12条消息，通过 Advisor 注入上下文。此章使用内存仓库，重启后丢失。conversationId 不是用户认证，示例仅供本机单人学习。
+SessionAdvisors 从会话事件读取上下文。EventFilter.lastN(12) 选择最近的窗口，边界可向前扩展以保留完整轮次。此章使用内存仓库，进程重启后会话清空。DELETE 通过 SessionService 删除会话。示例仅供本机单人学习，会话 ID 用于选取会话。
 
 ## 运行与观察
 

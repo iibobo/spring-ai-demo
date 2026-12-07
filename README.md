@@ -52,7 +52,7 @@ docker compose up -d --wait
 docker compose down
 ```
 
-数据库在 localhost:5433。密码仅供本机学习，可用 DB_PASSWORD 覆盖；Compose 与应用必须使用相同值。第7、14章分别使用独立向量表，第8章使用 JDBC 记忆表。
+数据库在 localhost:5433。密码仅供本机学习，可用 DB_PASSWORD 覆盖；Compose 与应用必须使用相同值。第7、14章分别使用独立向量表，第8、14章使用 JDBC 会话事件表。
 
 聊天默认 `glm-5.3-flash`，向量默认 `embedding-3`（1024维），视觉默认 `glm-4.6v`。它们都可以通过 `.env` 改为账户实际开放的模型。通用 API 调用单独计费，不使用 Coding Plan 额度。项目通过 Spring AI 的 OpenAI 兼容客户端连接智谱，并没有向 OpenAI 发请求。
 

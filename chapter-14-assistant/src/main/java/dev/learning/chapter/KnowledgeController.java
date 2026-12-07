@@ -36,7 +36,7 @@ class KnowledgeController {
             "mcp", "MCP Server 暴露工具，MCP Client 发现并调用工具。这里使用 Streamable HTTP 连接本地服务。");
     corpus.forEach(
         (title, text) -> {
-          var chunks = new TokenTextSplitter().apply(List.of(new Document(text)));
+          var chunks = TokenTextSplitter.builder().build().apply(List.of(new Document(text)));
           for (int n = 0; n < chunks.size(); n++) {
             String id =
                 UUID.nameUUIDFromBytes(
@@ -64,7 +64,7 @@ class KnowledgeController {
   @PostMapping("/knowledge/documents")
   synchronized Map<String, Integer> importDocument(@Valid @RequestBody ImportDocument input) {
     String source = "user/" + input.documentId();
-    var split = new TokenTextSplitter().apply(List.of(new Document(input.text())));
+    var split = TokenTextSplitter.builder().build().apply(List.of(new Document(input.text())));
     List<Document> chunks = new ArrayList<>();
     for (int n = 0; n < split.size(); n++) {
       String id =

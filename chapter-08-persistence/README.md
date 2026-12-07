@@ -6,7 +6,7 @@
 
 ## 准备与启动
 
-先从仓库根目录启动数据库：`docker compose up -d --wait`。数据库用于保存窗口记忆。
+先从仓库根目录启动数据库：`docker compose up -d --wait`。数据库用于保存会话事件。
 
 在仓库根目录运行：
 
@@ -22,7 +22,9 @@
 2. 阅读 `src/main/resources/application.properties`，与共享的 `course-defaults.properties` 对照。
 3. 从 `src/main/java/dev/learning/chapter/MemoryController.java` 的 HTTP 入口开始，跟踪到 Spring AI 调用。
 
-沿用第5章的 ChatMemory 抽象，仅将仓库替换为 JDBC。数据库持久化的是窗口记忆，超出窗口的旧消息仍会淘汰；这不是完整审计历史。
+沿用第5章的 Session API，通过 JDBC 持久化会话事件。模型请求仍使用 EventFilter.lastN(12) 选择上下文。DELETE 删除新会话及其事件。
+
+从旧版切换时，先停止旧版进程。启动导入器按原会话 ID 和 sequence_id 一次性复制旧表中的系统、用户和助手文本。旧 JDBC 实现只保存已有文本，完整工具往返无法从中恢复。导入在 PostgreSQL 事务内完成，保留旧表供回退，并通过迁移记录避免重启后重新导入已删除的会话。
 
 ## 运行与观察
 

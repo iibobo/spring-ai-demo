@@ -61,7 +61,7 @@ curl -sS http://localhost:8114/conversations/demo/chat \
 - `/vision`：上传截图，单独使用 ZHIPU_VISION_MODEL。
 - `/mcp/tools`、`/mcp/chat`：启用 mcp profile 后可用，先启动第10章。
 - `/actuator/health`、`/actuator/metrics`：健康与运行指标。
-- 会话通过 JDBC 保存窗口记忆；重启后仍保留最近上下文。
+- 会话通过 JDBC 持久化事件，重启后仍可恢复模型上下文。旧表导入策略沿用[第8章](../chapter-08-persistence/README.md)。
 
 网页提供核心对话与检索入口，流式及截图也可分别打开第4、12章页面体验，或通过本章 requests.http 调用。
 

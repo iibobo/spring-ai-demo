@@ -21,7 +21,13 @@ class Model(http.server.BaseHTTPRequestHandler):
         pass
 
     def do_POST(self):
-        self.rfile.read(int(self.headers['Content-Length']))
+        body = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+        if any(m.get('content') == 'stream error fixture' for m in body['messages']):
+            self.send_response(400)
+            self.send_header('Content-Type', 'application/json')
+            self.end_headers()
+            self.wfile.write(b'{"error":{"message":"upstream fixture"}}')
+            return
         self.send_response(200)
         self.send_header('Content-Type', 'text/event-stream')
         self.end_headers()
@@ -71,10 +77,16 @@ with tempfile.TemporaryFile() as log:
         statuses = [t for t, e in events if 'event:status' in e and '思考' in e]
         tokens = [t for t, e in events if 'event:token' in e and 'hello' in e]
         done = [t for t, e in events if 'event:done' in e]
-        assert statuses and statuses[0] < 2, f'No thinking progress before answer: {events}'
+        assert len(statuses) == 1 and statuses[0] < 2, f'Unexpected thinking progress: {events}'
         assert tokens and done and tokens[0] < done[0] - 1, events
         assert all('private thinking' not in e for _, e in events), events
         print('PASS: thinking progress, incremental answer, done; reasoning text stays private')
+        url = f'http://127.0.0.1:{app_port}/stream?question=stream%20error%20fixture'
+        with urllib.request.urlopen(url, timeout=10) as response:
+            failed = response.read().decode()
+        assert 'event:failure' in failed and 'event:done' not in failed, failed
+        assert 'upstream fixture' not in failed, failed
+        print('PASS: failed upstream call ends with failure and hides upstream details')
     finally:
         app.terminate()
         app.wait(timeout=10)

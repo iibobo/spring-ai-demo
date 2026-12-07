@@ -5,4 +5,10 @@ import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 
 public record SearchInput(@NotBlank String question,
-                          @Min(1) @Max(10) int topK) {}
+                          @Min(1) @Max(10) Integer topK) {
+  public SearchInput {
+    if (topK == null) {
+      topK = 3;
+    }
+  }
+}

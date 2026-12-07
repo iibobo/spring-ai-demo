@@ -36,7 +36,9 @@ class RemoteCatalog {
         .build();
     try (var client = McpClient.sync(transport).requestTimeout(Duration.ofSeconds(2)).build()) {
       client.initialize();
-      var reply = client.callTool(new McpSchema.CallToolRequest("course_catalog", Map.of("topic", topic)));
+      var request = McpSchema.CallToolRequest.builder("course_catalog")
+          .arguments(Map.of("topic", topic)).build();
+      var reply = client.callTool(request);
       if (!Boolean.TRUE.equals(reply.isError()) && reply.content().getFirst() instanceof McpSchema.TextContent text) {
         return text.text();
       }

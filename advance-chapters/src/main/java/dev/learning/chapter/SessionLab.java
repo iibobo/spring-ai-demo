@@ -7,10 +7,8 @@ import jakarta.validation.constraints.Size;
 import java.util.List;
 import java.util.Map;
 import org.springframework.ai.chat.client.ChatClient;
-import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;
-import org.springframework.ai.chat.memory.ChatMemory;
-import org.springframework.ai.chat.memory.MessageWindowChatMemory;
 import org.springframework.ai.session.DefaultSessionService;
+import org.springframework.ai.session.EventFilter;
 import org.springframework.ai.session.InMemorySessionRepository;
 import org.springframework.ai.session.advisor.SessionAdvisors;
 import org.springframework.ai.session.compaction.TurnCountTrigger;
@@ -37,8 +35,10 @@ class SessionLab {
         .asyncCompaction(false)
         .build();
     this.session = builder.clone().defaultAdvisors(advisors).build();
-    this.window = builder.clone().defaultAdvisors(MessageChatMemoryAdvisor.builder(
-        MessageWindowChatMemory.builder().maxMessages(4).build()).build()).build();
+    var windowService = DefaultSessionService.builder()
+        .sessionRepository(InMemorySessionRepository.builder().build()).build();
+    this.window = builder.clone().defaultAdvisors(SessionAdvisors.builder(windowService)
+        .memory(advisor -> advisor.eventFilter(EventFilter.lastN(4))).build()).build();
     this.advisorOrder = advisors.stream()
         .sorted(java.util.Comparator.comparingInt(org.springframework.ai.chat.client.advisor.api.Advisor::getOrder))
         .map(a -> a.getName() + " (" + a.getOrder() + ")").toList();
@@ -57,9 +57,7 @@ class SessionLab {
                            @Valid @RequestBody Turn input,
                            @RequestParam(defaultValue = "false") boolean legacy) {
     String key = user + ":" + id;
-    var request = legacy
-        ? window.prompt().advisors(a -> a.param(ChatMemory.CONVERSATION_ID, key))
-        : session.prompt().advisors(SessionAdvisors.session(key));
+    var request = (legacy ? window : session).prompt().advisors(SessionAdvisors.session(key));
     return Map.of("answer", request.user(input.question()).call().content());
   }
 

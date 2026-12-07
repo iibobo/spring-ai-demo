@@ -1,15 +1,17 @@
 package dev.learning.chapter;
 
-import org.springframework.ai.chat.memory.*;
-import org.springframework.context.annotation.*;
+import org.springframework.ai.session.DefaultSessionService;
+import org.springframework.ai.session.InMemorySessionRepository;
+import org.springframework.ai.session.SessionService;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
 
 @Configuration
 class MemoryConfiguration {
   @Bean
-  ChatMemory chatMemory(ChatMemoryRepository repository) {
-    return MessageWindowChatMemory.builder()
-        .chatMemoryRepository(repository)
-        .maxMessages(12)
+  SessionService sessionService() {
+    return DefaultSessionService.builder()
+        .sessionRepository(InMemorySessionRepository.builder().build())
         .build();
   }
 }

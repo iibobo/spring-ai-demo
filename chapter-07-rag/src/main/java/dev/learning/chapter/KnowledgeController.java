@@ -91,8 +91,7 @@ class KnowledgeController {
   Answer ask(@Valid @RequestBody SearchInput q) {
     List<Document> hits =
         store.similaritySearch(
-              SearchRequest.builder().query(q.question()).topK(q.topK()).similarityThreshold(0.3).build());
-//            SearchRequest.builder().query(q.question()).topK(3).similarityThreshold(0.3).build());
+            SearchRequest.builder().query(q.question()).topK(q.topK()).similarityThreshold(0.3).build());
     if (hits == null || hits.isEmpty()) return new Answer("资料不足，无法回答。", List.of());
     var sources =
         hits.stream()

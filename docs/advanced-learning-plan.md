@@ -26,7 +26,7 @@
 
 **前置**：[第5章会话记忆](../chapter-05-memory/README.md)、[第8章 JDBC 持久化记忆](../chapter-08-persistence/README.md)。
 
-- **实验**：对照初级篇的 `MessageChatMemoryAdvisor`，用 Spring AI 2.1 的 `SessionAdvisors` 组装会话上下文。观察同步和流式调用的 Advisor 顺序，并用长对话检查当前模型请求选取了哪些事件。 [Spring AI Advisor 文档](https://docs.spring.io/spring-ai/reference/api/advisors.html)
+- **实验**：用 Spring AI 2.1 的 `SessionAdvisors` 比较初级篇的消息窗口与轮次压缩。观察同步和流式调用的 Advisor 顺序，并用长对话检查当前模型请求选取了哪些事件。 [Spring AI Advisor 文档](https://docs.spring.io/spring-ai/reference/api/advisors.html)
 - **验收**：通过本地模型桩检查实际发送的消息和顺序；超过上下文预算的旧内容按策略裁剪，两个用户或会话的内容互不串入。课程说明会话事件与单次模型上下文的生命周期。
 
 ## 第18章 · 受控工具调用与 MCP

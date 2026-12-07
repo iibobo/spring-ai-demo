@@ -27,7 +27,7 @@ class McpController {
     return client
         .prompt()
         .user(q.question())
-        .toolCallbacks(tools.getToolCallbacks())
+        .tools(tools)
         .call()
         .content();
   }

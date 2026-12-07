@@ -24,7 +24,7 @@
 
 stream().chatResponse() 返回 Flux；MVC 可将 Flux 编码为 SSE，无须把所有 Controller 改成 WebFlux。status、token、done、failure 分别表示连接/思考进度、正文片段、完成和失败。
 
-推理模型可能先输出 reasoningContent，再输出正文。仅使用 stream().content() 会忽略思考阶段；本章使用 chatResponse() 识别这一阶段，只发送状态提示，不展示思考原文。模型调用总超时为 180 秒，MVC 异步超时为 190 秒。状态提示不会缩短模型实际生成耗时。
+推理模型可能先输出推理部件，再输出正文。仅使用 stream().content() 会忽略思考阶段。本章用 chatResponse() 获取消息，再用 getReasoning() 判断是否发送一次状态提示。模型调用总超时为 180 秒，MVC 异步超时为 190 秒。
 
 ## 运行与观察
 

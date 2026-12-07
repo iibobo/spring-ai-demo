@@ -21,7 +21,7 @@ public class LessonController {
       throw new org.springframework.web.server.ResponseStatusException(
           org.springframework.http.HttpStatus.BAD_REQUEST, "问题长度须为1至4000");
     return Flux.defer(() -> {
-          // GLM 等推理模型先输出 reasoningContent；content() 会丢弃这些阶段的进度。
+          // content() 仅暴露正文；推理部件只用于显示阶段状态。
           var thinkingReported = new java.util.concurrent.atomic.AtomicBoolean();
           return client.prompt().user(question).stream().chatResponse()
               .concatMap(response -> {
@@ -31,9 +31,7 @@ public class LessonController {
                 if (text != null && !text.isEmpty()) {
                   return Flux.just(ServerSentEvent.builder(text).event("token").build());
                 }
-                Object reasoning = output.getMetadata().get("reasoningContent");
-                if (reasoning instanceof String value && !value.isEmpty()
-                    && thinkingReported.compareAndSet(false, true)) {
+                if (!output.getReasoning().isEmpty() && thinkingReported.compareAndSet(false, true)) {
                   return Flux.just(ServerSentEvent.builder("模型正在思考，等待正文…")
                       .event("status").build());
                 }

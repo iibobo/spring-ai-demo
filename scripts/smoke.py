@@ -77,6 +77,7 @@ try:
      assert '小林' in call(18200+n,'/conversations/a/chat',{'question':'我叫什么'})[1]
      assert '不知道' in call(18200+n,'/conversations/b/chat',{'question':'我叫什么'})[1]
      assert call(18200+n,'/conversations/a',method='DELETE')[0]==200
+     assert '不知道' in call(18200+n,'/conversations/a/chat',{'question':'我叫什么'})[1]
     if n==5:assert any(m.get('role')=='tool' for m in requests[-1][1]['messages'])
     if n==6:
      assert call(18200+n,'/actuator/health')[0]==200
@@ -98,6 +99,8 @@ try:
     assert call(port,'/knowledge/documents',{'documentId':'invalid id','text':'测试'})[0]==400
     status,text=call(port,'/knowledge/ask',{'question':'什么是RAG'});assert status==200,(status,text)
     assert len(json.loads(text)['sources'])>0
+    if module=='chapter-07-rag':
+     assert call(port,'/knowledge/ask',{'question':'什么是RAG','topK':0})[0]==400
     if module=='chapter-14-assistant':
      assert call(port,'/workflow',{'question':'学习RAG'})[0]==200
      assert call(port,'/agent',{'question':'学习RAG'})[0]==200
@@ -107,15 +110,18 @@ try:
   for module,port in [('chapter-08-persistence',18232),('chapter-14-assistant',18233)]:
    p,log=start(module,port)
    try:
-    call(port,'/conversations/smoke-persistence',method='DELETE')
+    assert call(port,'/conversations/smoke-persistence',method='DELETE')[0]==200
     assert call(port,'/conversations/smoke-persistence/chat',{'question':'我叫小林'})[0]==200
    finally:stop(p,log)
    p,log=start(module,port)
    try:
     status,text=call(port,'/conversations/smoke-persistence/chat',{'question':'我叫什么'})
     assert status==200 and '小林' in text,(status,text)
-    call(port,'/conversations/smoke-persistence',method='DELETE')
-    print('PASS',module,'JDBC memory survives application restart',flush=True)
+    assert call(port,'/conversations/smoke-persistence',method='DELETE')[0]==200
+    status,text=call(port,'/conversations/smoke-persistence/chat',{'question':'我叫什么'})
+    assert status==200 and '不知道' in text,(status,text)
+    assert call(port,'/conversations/smoke-persistence',method='DELETE')[0]==200
+    print('PASS',module,'JDBC session survives application restart and clears on DELETE',flush=True)
    finally:stop(p,log)
  # MCP 两端使用真实协议握手、工具发现与远程执行。
  p,log=start('chapter-10-mcp-server',8110)
